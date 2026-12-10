@@ -6,7 +6,7 @@
  "crates": [
   "serde_json"
  ],
- "ran_at": "2026-12-10T04:53:50Z",
+ "ran_at": "2026-12-10T05:06:25Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -199,11 +199,24 @@
     "fns_cognitive_over": 4,
     "fns_cyclomatic_over": 21,
     "fns_cognitive_over_pct": 0.37,
+    "fns_cyclomatic_over_pct": 1.93,
+    "nargs_mean": 1.9,
+    "nargs_max": 27.0,
     "fns_many_args": 3,
+    "nexits_mean": 1.07,
+    "nexits_max": 12.0,
+    "fns_many_exits": 5,
     "mi_mean": 22.05,
+    "mi_min": 0.0,
+    "mi_p10": 0.0,
     "files_low_mi": 19,
+    "fns_low_mi": 0,
     "halstead_bugs": 58.8,
-    "halstead_effort_p90": 7182.42
+    "halstead_volume_p90": 415.86,
+    "halstead_difficulty_p90": 16.56,
+    "halstead_effort_p90": 7182.42,
+    "halstead_effort_max": 144503,
+    "worst_fn": "ignore_raw_value (src/de.rs:1295)"
    },
    "top": {
     "cognitive": [
@@ -214,7 +227,8 @@
       "cognitive": 27.0,
       "cyclomatic": 45.0,
       "sloc": 117.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 12.0
      },
      {
       "file": "src/de.rs",
@@ -223,7 +237,8 @@
       "cognitive": 20.0,
       "cyclomatic": 41.0,
       "sloc": 111.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 11.0
      },
      {
       "file": "src/read.rs",
@@ -232,7 +247,8 @@
       "cognitive": 18.0,
       "cyclomatic": 14.0,
       "sloc": 74.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 7.0
      },
      {
       "file": "src/de.rs",
@@ -241,7 +257,8 @@
       "cognitive": 16.0,
       "cyclomatic": 13.0,
       "sloc": 40.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 1.0
      },
      {
       "file": "src/de.rs",
@@ -250,7 +267,8 @@
       "cognitive": 14.0,
       "cyclomatic": 11.0,
       "sloc": 29.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 2.0
      },
      {
       "file": "src/de.rs",
@@ -259,7 +277,8 @@
       "cognitive": 13.0,
       "cyclomatic": 19.0,
       "sloc": 49.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 7.0
      },
      {
       "file": "src/de.rs",
@@ -268,7 +287,8 @@
       "cognitive": 13.0,
       "cyclomatic": 9.0,
       "sloc": 34.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 3.0
      },
      {
       "file": "src/de.rs",
@@ -277,7 +297,8 @@
       "cognitive": 12.0,
       "cyclomatic": 11.0,
       "sloc": 37.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 1.0
      },
      {
       "file": "src/read.rs",
@@ -286,7 +307,8 @@
       "cognitive": 12.0,
       "cyclomatic": 6.0,
       "sloc": 28.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 5.0
      },
      {
       "file": "src/de.rs",
@@ -295,7 +317,8 @@
       "cognitive": 11.0,
       "cyclomatic": 12.0,
       "sloc": 45.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 2.0
      },
      {
       "file": "src/lexical/algorithm.rs",
@@ -304,7 +327,8 @@
       "cognitive": 11.0,
       "cyclomatic": 9.0,
       "sloc": 53.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 2.0
      },
      {
       "file": "src/de.rs",
@@ -313,7 +337,8 @@
       "cognitive": 10.0,
       "cyclomatic": 9.0,
       "sloc": 26.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 2.0
      },
      {
       "file": "src/lexical/math.rs",
@@ -322,7 +347,8 @@
       "cognitive": 10.0,
       "cyclomatic": 6.0,
       "sloc": 53.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/de.rs",
@@ -331,7 +357,8 @@
       "cognitive": 9.0,
       "cyclomatic": 20.0,
       "sloc": 75.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 2.0
      },
      {
       "file": "src/de.rs",
@@ -340,7 +367,426 @@
       "cognitive": 9.0,
       "cyclomatic": 12.0,
       "sloc": 46.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 4.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "src/de.rs",
+      "line": 1295,
+      "name": "ignore_raw_value",
+      "cognitive": 27.0,
+      "cyclomatic": 45.0,
+      "sloc": 117.0,
+      "nargs": 1.0,
+      "nexits": 12.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 1102,
+      "name": "ignore_value",
+      "cognitive": 20.0,
+      "cyclomatic": 41.0,
+      "sloc": 111.0,
+      "nargs": 1.0,
+      "nexits": 11.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 360,
+      "name": "fmt",
+      "cognitive": 1.0,
+      "cyclomatic": 28.0,
+      "sloc": 43.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/value/de.rs",
+      "line": 24,
+      "name": "deserialize",
+      "cognitive": 7.0,
+      "cyclomatic": 23.0,
+      "sloc": 129.0,
+      "nargs": 27.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 1511,
+      "name": "deserialize_any",
+      "cognitive": 9.0,
+      "cyclomatic": 20.0,
+      "sloc": 75.0,
+      "nargs": 2.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 269,
+      "name": "peek_invalid_type",
+      "cognitive": 13.0,
+      "cyclomatic": 19.0,
+      "sloc": 49.0,
+      "nargs": 2.0,
+      "nexits": 7.0
+     },
+     {
+      "file": "src/ser.rs",
+      "line": 2079,
+      "name": "format_escaped_str_contents",
+      "cognitive": 8.0,
+      "cyclomatic": 16.0,
+      "sloc": 55.0,
+      "nargs": 3.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/number.rs",
+      "line": 406,
+      "name": "deserialize",
+      "cognitive": 2.0,
+      "cyclomatic": 14.0,
+      "sloc": 60.0,
+      "nargs": 15.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/read.rs",
+      "line": 981,
+      "name": "parse_unicode_escape",
+      "cognitive": 18.0,
+      "cyclomatic": 14.0,
+      "sloc": 74.0,
+      "nargs": 3.0,
+      "nexits": 7.0
+     },
+     {
+      "file": "src/ser.rs",
+      "line": 1766,
+      "name": "write_char_escape",
+      "cognitive": 2.0,
+      "cyclomatic": 13.0,
+      "sloc": 34.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "src/de.rs",
+      "line": 1295,
+      "name": "ignore_raw_value",
+      "cognitive": 27.0,
+      "cyclomatic": 45.0,
+      "sloc": 117.0,
+      "nargs": 1.0,
+      "nexits": 12.0,
+      "effort": 144503.2
+     },
+     {
+      "file": "src/de.rs",
+      "line": 1102,
+      "name": "ignore_value",
+      "cognitive": 20.0,
+      "cyclomatic": 41.0,
+      "sloc": 111.0,
+      "nargs": 1.0,
+      "nexits": 11.0,
+      "effort": 122518.8
+     },
+     {
+      "file": "src/value/de.rs",
+      "line": 24,
+      "name": "deserialize",
+      "cognitive": 7.0,
+      "cyclomatic": 23.0,
+      "sloc": 129.0,
+      "nargs": 27.0,
+      "nexits": 1.0,
+      "effort": 118726.0
+     },
+     {
+      "file": "src/value/mod.rs",
+      "line": 222,
+      "name": "fmt",
+      "cognitive": 7.0,
+      "cyclomatic": 12.0,
+      "sloc": 62.0,
+      "nargs": 10.0,
+      "nexits": 1.0,
+      "effort": 76376.8
+     },
+     {
+      "file": "src/read.rs",
+      "line": 981,
+      "name": "parse_unicode_escape",
+      "cognitive": 18.0,
+      "cyclomatic": 14.0,
+      "sloc": 74.0,
+      "nargs": 3.0,
+      "nexits": 7.0,
+      "effort": 70215.4
+     },
+     {
+      "file": "src/read.rs",
+      "line": 459,
+      "name": "skip_to_escape",
+      "cognitive": 6.0,
+      "cyclomatic": 6.0,
+      "sloc": 50.0,
+      "nargs": 2.0,
+      "nexits": 3.0,
+      "effort": 53091.5
+     },
+     {
+      "file": "src/de.rs",
+      "line": 1511,
+      "name": "deserialize_any",
+      "cognitive": 9.0,
+      "cyclomatic": 20.0,
+      "sloc": 75.0,
+      "nargs": 2.0,
+      "nexits": 2.0,
+      "effort": 51448.4
+     },
+     {
+      "file": "src/read.rs",
+      "line": 521,
+      "name": "parse_str_bytes",
+      "cognitive": 5.0,
+      "cyclomatic": 9.0,
+      "sloc": 45.0,
+      "nargs": 4.0,
+      "nexits": 5.0,
+      "effort": 50326.5
+     },
+     {
+      "file": "src/lexical/math.rs",
+      "line": 388,
+      "name": "imul_pow5",
+      "cognitive": 10.0,
+      "cyclomatic": 6.0,
+      "sloc": 53.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 48241.6
+     },
+     {
+      "file": "src/ser.rs",
+      "line": 2079,
+      "name": "format_escaped_str_contents",
+      "cognitive": 8.0,
+      "cyclomatic": 16.0,
+      "sloc": 55.0,
+      "nargs": 3.0,
+      "nexits": 2.0,
+      "effort": 41185.4
+     }
+    ],
+    "args": [
+     {
+      "file": "src/value/de.rs",
+      "line": 24,
+      "name": "deserialize",
+      "cognitive": 7.0,
+      "cyclomatic": 23.0,
+      "sloc": 129.0,
+      "nargs": 27.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/number.rs",
+      "line": 406,
+      "name": "deserialize",
+      "cognitive": 2.0,
+      "cyclomatic": 14.0,
+      "sloc": 60.0,
+      "nargs": 15.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/value/mod.rs",
+      "line": 222,
+      "name": "fmt",
+      "cognitive": 7.0,
+      "cyclomatic": 12.0,
+      "sloc": 62.0,
+      "nargs": 10.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/map.rs",
+      "line": 516,
+      "name": "deserialize",
+      "cognitive": 2.0,
+      "cyclomatic": 7.0,
+      "sloc": 39.0,
+      "nargs": 6.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lexical/algorithm.rs",
+      "line": 170,
+      "name": "fallback_path",
+      "cognitive": 3.0,
+      "cyclomatic": 3.0,
+      "sloc": 26.0,
+      "nargs": 6.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/ser.rs",
+      "line": 233,
+      "name": "serialize_newtype_variant",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 36.0,
+      "nargs": 5.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/ser.rs",
+      "line": 321,
+      "name": "serialize_tuple_variant",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 26.0,
+      "nargs": 5.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/ser.rs",
+      "line": 383,
+      "name": "serialize_struct_variant",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 26.0,
+      "nargs": 5.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/ser.rs",
+      "line": 1079,
+      "name": "serialize_newtype_variant",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 12.0,
+      "nargs": 5.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/ser.rs",
+      "line": 1119,
+      "name": "serialize_tuple_variant",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 9.0,
+      "nargs": 5.0,
+      "nexits": 1.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "src/de.rs",
+      "line": 1295,
+      "name": "ignore_raw_value",
+      "cognitive": 27.0,
+      "cyclomatic": 45.0,
+      "sloc": 117.0,
+      "nargs": 1.0,
+      "nexits": 12.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 1102,
+      "name": "ignore_value",
+      "cognitive": 20.0,
+      "cyclomatic": 41.0,
+      "sloc": 111.0,
+      "nargs": 1.0,
+      "nexits": 11.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 269,
+      "name": "peek_invalid_type",
+      "cognitive": 13.0,
+      "cyclomatic": 19.0,
+      "sloc": 49.0,
+      "nargs": 2.0,
+      "nexits": 7.0
+     },
+     {
+      "file": "src/read.rs",
+      "line": 981,
+      "name": "parse_unicode_escape",
+      "cognitive": 18.0,
+      "cyclomatic": 14.0,
+      "sloc": 74.0,
+      "nargs": 3.0,
+      "nexits": 7.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 510,
+      "name": "parse_line_col",
+      "cognitive": 7.0,
+      "cyclomatic": 11.0,
+      "sloc": 41.0,
+      "nargs": 1.0,
+      "nexits": 6.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 2169,
+      "name": "variant_seed",
+      "cognitive": 2.0,
+      "cyclomatic": 7.0,
+      "sloc": 18.0,
+      "nargs": 2.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/read.rs",
+      "line": 521,
+      "name": "parse_str_bytes",
+      "cognitive": 5.0,
+      "cyclomatic": 9.0,
+      "sloc": 45.0,
+      "nargs": 4.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/read.rs",
+      "line": 714,
+      "name": "starts_with_ascii_token",
+      "cognitive": 12.0,
+      "cyclomatic": 6.0,
+      "sloc": 28.0,
+      "nargs": 2.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 388,
+      "name": "do_deserialize_u128",
+      "cognitive": 3.0,
+      "cyclomatic": 8.0,
+      "sloc": 29.0,
+      "nargs": 2.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 462,
+      "name": "parse_integer",
+      "cognitive": 9.0,
+      "cyclomatic": 12.0,
+      "sloc": 46.0,
+      "nargs": 2.0,
+      "nexits": 4.0
      }
     ],
     "low_mi_files": [
@@ -524,7 +970,7 @@
     "fan_in": [],
     "cycles": []
    },
-   "seconds": 0.5
+   "seconds": 0.7
   },
   "unused_deps": {
    "status": "ok",
@@ -538,7 +984,7 @@
     "machete": [],
     "udeps": []
    },
-   "seconds": 3.7
+   "seconds": 3.3
   },
   "clippy": {
    "status": "ok",
@@ -735,7 +1181,7 @@
      }
     ]
    },
-   "seconds": 3.8
+   "seconds": 4.1
   },
   "modules": {
    "status": "ok",
@@ -831,7 +1277,7 @@
     ],
     "failures": []
    },
-   "seconds": 8.2
+   "seconds": 8.8
   },
   "llvm_lines": {
    "status": "ok",
@@ -942,7 +1388,7 @@
     ],
     "failures": []
    },
-   "seconds": 4.5
+   "seconds": 4.6
   },
   "geiger": {
    "status": "ok",
@@ -979,7 +1425,7 @@
     ],
     "failures": []
    },
-   "seconds": 4.6
+   "seconds": 4.2
   }
  },
  "commit": "fb0e0849a5f39efdf2847519d762fd130ec9f290",
@@ -988,7 +1434,7 @@
  "analyzed_crates": [
   "serde_json"
  ],
- "duration_s": 27.4,
+ "duration_s": 27.5,
  "summary": {
   "kloc": 18.6,
   "clippy_per_kloc": 14.13,
@@ -998,13 +1444,32 @@
   "type_complexity": 0,
   "too_many_lines": 2,
   "cognitive_complexity": 0,
-  "cognitive_p90": 2.0,
+  "cyclomatic_mean": 2.28,
   "cyclomatic_p90": 5.0,
+  "cyclomatic_p99": 12.13,
+  "cyclomatic_max": 45.0,
+  "fns_cyclomatic_over_pct": 1.93,
+  "cognitive_mean": 0.83,
+  "cognitive_p90": 2.0,
+  "cognitive_p99": 10.13,
   "cognitive_max": 27.0,
   "fns_cognitive_over_pct": 0.37,
-  "mi_mean": 22.05,
-  "files_low_mi": 19,
   "max_nesting": 5,
+  "worst_fn": "ignore_raw_value (src/de.rs:1295)",
+  "mi_mean": 22.05,
+  "mi_min": 0.0,
+  "files_low_mi": 19,
+  "fns_low_mi": 0,
+  "halstead_bugs_per_kloc": 3.16,
+  "halstead_volume_p90": 415.86,
+  "halstead_difficulty_p90": 16.56,
+  "halstead_effort_p90": 7182.42,
+  "nargs_mean": 1.9,
+  "nargs_max": 27.0,
+  "fns_many_args": 3,
+  "nexits_mean": 1.07,
+  "nexits_max": 12.0,
+  "fns_many_exits": 5,
   "llvm_lines_per_kloc": 1802.19,
   "copies_per_fn": 1.35,
   "own_max_copies": 19,
@@ -1027,6 +1492,7 @@
   "geiger_own_unsafe": 75,
   "geiger_deps_unsafe": 2921,
   "hotspot_files": 0,
+  "top_hotspot": "src/de.rs (7\u00d7 churn)",
   "hidden_coupling": 0,
   "commits_1y": 38
  },

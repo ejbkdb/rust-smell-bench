@@ -6,7 +6,7 @@
  "crates": [
   "shlex"
  ],
- "ran_at": "2026-12-10T04:54:21Z",
+ "ran_at": "2026-12-10T05:06:56Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -89,11 +89,24 @@
     "fns_cognitive_over": 1,
     "fns_cyclomatic_over": 2,
     "fns_cognitive_over_pct": 2.17,
+    "fns_cyclomatic_over_pct": 4.35,
+    "nargs_mean": 0.96,
+    "nargs_max": 3.0,
     "fns_many_args": 0,
+    "nexits_mean": 0.98,
+    "nexits_max": 4.0,
+    "fns_many_exits": 0,
     "mi_mean": 5.91,
+    "mi_min": 0.0,
+    "mi_p10": 1.18,
     "files_low_mi": 2,
+    "fns_low_mi": 0,
     "halstead_bugs": 2.7,
-    "halstead_effort_p90": 12545.98
+    "halstead_volume_p90": 638.52,
+    "halstead_difficulty_p90": 21.81,
+    "halstead_effort_p90": 12545.98,
+    "halstead_effort_max": 33480,
+    "worst_fn": "quoting_strategy (src/bytes.rs:352)"
    },
    "top": {
     "cognitive": [
@@ -104,7 +117,8 @@
       "cognitive": 20.0,
       "cyclomatic": 11.0,
       "sloc": 61.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/bytes.rs",
@@ -113,7 +127,8 @@
       "cognitive": 14.0,
       "cyclomatic": 9.0,
       "sloc": 20.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 2.0
      },
      {
       "file": "src/bytes.rs",
@@ -122,7 +137,8 @@
       "cognitive": 13.0,
       "cyclomatic": 12.0,
       "sloc": 25.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 4.0
      },
      {
       "file": "src/bytes.rs",
@@ -131,7 +147,8 @@
       "cognitive": 12.0,
       "cyclomatic": 10.0,
       "sloc": 26.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 4.0
      },
      {
       "file": "src/bytes.rs",
@@ -140,7 +157,8 @@
       "cognitive": 7.0,
       "cyclomatic": 8.0,
       "sloc": 25.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 4.0
      },
      {
       "file": "src/bytes.rs",
@@ -149,7 +167,8 @@
       "cognitive": 6.0,
       "cyclomatic": 6.0,
       "sloc": 28.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 0.0
      },
      {
       "file": "src/bytes.rs",
@@ -158,7 +177,8 @@
       "cognitive": 4.0,
       "cyclomatic": 5.0,
       "sloc": 12.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 3.0
      },
      {
       "file": "src/lib.rs",
@@ -167,7 +187,8 @@
       "cognitive": 3.0,
       "cyclomatic": 4.0,
       "sloc": 56.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "src/lib.rs",
@@ -176,7 +197,8 @@
       "cognitive": 3.0,
       "cyclomatic": 3.0,
       "sloc": 8.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "src/bytes.rs",
@@ -185,7 +207,8 @@
       "cognitive": 3.0,
       "cyclomatic": 3.0,
       "sloc": 15.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/bytes.rs",
@@ -194,7 +217,8 @@
       "cognitive": 3.0,
       "cyclomatic": 3.0,
       "sloc": 8.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "src/lib.rs",
@@ -203,7 +227,8 @@
       "cognitive": 2.0,
       "cyclomatic": 2.0,
       "sloc": 5.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/bytes.rs",
@@ -212,7 +237,8 @@
       "cognitive": 2.0,
       "cyclomatic": 2.0,
       "sloc": 5.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/bytes.rs",
@@ -221,7 +247,8 @@
       "cognitive": 1.0,
       "cyclomatic": 5.0,
       "sloc": 14.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/lib.rs",
@@ -230,7 +257,426 @@
       "cognitive": 1.0,
       "cyclomatic": 4.0,
       "sloc": 12.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "src/bytes.rs",
+      "line": 58,
+      "name": "parse_word",
+      "cognitive": 13.0,
+      "cyclomatic": 12.0,
+      "sloc": 25.0,
+      "nargs": 2.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 352,
+      "name": "quoting_strategy",
+      "cognitive": 20.0,
+      "cyclomatic": 11.0,
+      "sloc": 61.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 84,
+      "name": "parse_double",
+      "cognitive": 12.0,
+      "cyclomatic": 10.0,
+      "sloc": 26.0,
+      "nargs": 2.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 133,
+      "name": "next",
+      "cognitive": 14.0,
+      "cyclomatic": 9.0,
+      "sloc": 20.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 204,
+      "name": "quote",
+      "cognitive": 7.0,
+      "cyclomatic": 8.0,
+      "sloc": 25.0,
+      "nargs": 2.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 414,
+      "name": "append_quoted_chunk",
+      "cognitive": 6.0,
+      "cyclomatic": 6.0,
+      "sloc": 28.0,
+      "nargs": 3.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 111,
+      "name": "parse_single",
+      "cognitive": 4.0,
+      "cyclomatic": 5.0,
+      "sloc": 12.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 319,
+      "name": "single_quoted_ok",
+      "cognitive": 1.0,
+      "cyclomatic": 5.0,
+      "sloc": 14.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 171,
+      "name": "quote",
+      "cognitive": 1.0,
+      "cyclomatic": 4.0,
+      "sloc": 12.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 263,
+      "name": "test_quote",
+      "cognitive": 3.0,
+      "cyclomatic": 4.0,
+      "sloc": 56.0,
+      "nargs": 0.0,
+      "nexits": 0.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "src/bytes.rs",
+      "line": 352,
+      "name": "quoting_strategy",
+      "cognitive": 20.0,
+      "cyclomatic": 11.0,
+      "sloc": 61.0,
+      "nargs": 1.0,
+      "nexits": 1.0,
+      "effort": 33480.3
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 58,
+      "name": "parse_word",
+      "cognitive": 13.0,
+      "cyclomatic": 12.0,
+      "sloc": 25.0,
+      "nargs": 2.0,
+      "nexits": 4.0,
+      "effort": 19984.5
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 204,
+      "name": "quote",
+      "cognitive": 7.0,
+      "cyclomatic": 8.0,
+      "sloc": 25.0,
+      "nargs": 2.0,
+      "nexits": 4.0,
+      "effort": 18532.9
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 414,
+      "name": "append_quoted_chunk",
+      "cognitive": 6.0,
+      "cyclomatic": 6.0,
+      "sloc": 28.0,
+      "nargs": 3.0,
+      "nexits": 0.0,
+      "effort": 15319.5
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 263,
+      "name": "test_quote",
+      "cognitive": 3.0,
+      "cyclomatic": 4.0,
+      "sloc": 56.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 12795.4
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 84,
+      "name": "parse_double",
+      "cognitive": 12.0,
+      "cyclomatic": 10.0,
+      "sloc": 26.0,
+      "nargs": 2.0,
+      "nexits": 4.0,
+      "effort": 12296.6
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 133,
+      "name": "next",
+      "cognitive": 14.0,
+      "cyclomatic": 9.0,
+      "sloc": 20.0,
+      "nargs": 1.0,
+      "nexits": 2.0,
+      "effort": 10306.4
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 302,
+      "name": "unquoted_ok_fast",
+      "cognitive": 3.0,
+      "cyclomatic": 3.0,
+      "sloc": 15.0,
+      "nargs": 1.0,
+      "nexits": 1.0,
+      "effort": 4590.8
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 111,
+      "name": "parse_single",
+      "cognitive": 4.0,
+      "cyclomatic": 5.0,
+      "sloc": 12.0,
+      "nargs": 2.0,
+      "nexits": 3.0,
+      "effort": 3958.1
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 245,
+      "name": "unquoted_ok",
+      "cognitive": 1.0,
+      "cyclomatic": 4.0,
+      "sloc": 55.0,
+      "nargs": 1.0,
+      "nexits": 1.0,
+      "effort": 3610.8
+     }
+    ],
+    "args": [
+     {
+      "file": "src/bytes.rs",
+      "line": 414,
+      "name": "append_quoted_chunk",
+      "cognitive": 6.0,
+      "cyclomatic": 6.0,
+      "sloc": 28.0,
+      "nargs": 3.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 128,
+      "name": "fmt",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 5.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 157,
+      "name": "allow_nul",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 4.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 164,
+      "name": "join",
+      "cognitive": 0.0,
+      "cyclomatic": 3.0,
+      "sloc": 5.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 171,
+      "name": "quote",
+      "cognitive": 1.0,
+      "cyclomatic": 4.0,
+      "sloc": 12.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 58,
+      "name": "parse_word",
+      "cognitive": 13.0,
+      "cyclomatic": 12.0,
+      "sloc": 25.0,
+      "nargs": 2.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 84,
+      "name": "parse_double",
+      "cognitive": 12.0,
+      "cyclomatic": 10.0,
+      "sloc": 26.0,
+      "nargs": 2.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 111,
+      "name": "parse_single",
+      "cognitive": 4.0,
+      "cyclomatic": 5.0,
+      "sloc": 12.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 184,
+      "name": "allow_nul",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 4.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 191,
+      "name": "join",
+      "cognitive": 0.0,
+      "cyclomatic": 3.0,
+      "sloc": 6.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "src/bytes.rs",
+      "line": 58,
+      "name": "parse_word",
+      "cognitive": 13.0,
+      "cyclomatic": 12.0,
+      "sloc": 25.0,
+      "nargs": 2.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 84,
+      "name": "parse_double",
+      "cognitive": 12.0,
+      "cyclomatic": 10.0,
+      "sloc": 26.0,
+      "nargs": 2.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 204,
+      "name": "quote",
+      "cognitive": 7.0,
+      "cyclomatic": 8.0,
+      "sloc": 25.0,
+      "nargs": 2.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 111,
+      "name": "parse_single",
+      "cognitive": 4.0,
+      "cyclomatic": 5.0,
+      "sloc": 12.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/bytes.rs",
+      "line": 133,
+      "name": "next",
+      "cognitive": 14.0,
+      "cyclomatic": 9.0,
+      "sloc": 20.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 61,
+      "name": "new",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 68,
+      "name": "from_bytes",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 75,
+      "name": "as_bytes_mut",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 82,
+      "name": "next",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 6.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 93,
+      "name": "deref",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 1.0,
+      "nexits": 1.0
      }
     ],
     "low_mi_files": [
@@ -384,7 +830,7 @@
     ],
     "source_allows": []
    },
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "modules": {
    "status": "ok",
@@ -517,7 +963,7 @@
     ],
     "failures": []
    },
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "geiger": {
    "status": "ok",
@@ -546,7 +992,7 @@
  "analyzed_crates": [
   "shlex"
  ],
- "duration_s": 2.6,
+ "duration_s": 2.7,
  "summary": {
   "kloc": 0.8,
   "clippy_per_kloc": 38.1,
@@ -556,13 +1002,32 @@
   "type_complexity": 0,
   "too_many_lines": 0,
   "cognitive_complexity": 0,
-  "cognitive_p90": 6.5,
+  "cyclomatic_mean": 2.89,
   "cyclomatic_p90": 7.0,
+  "cyclomatic_p99": 11.55,
+  "cyclomatic_max": 12.0,
+  "fns_cyclomatic_over_pct": 4.35,
+  "cognitive_mean": 2.17,
+  "cognitive_p90": 6.5,
+  "cognitive_p99": 17.3,
   "cognitive_max": 20.0,
   "fns_cognitive_over_pct": 2.17,
-  "mi_mean": 5.91,
-  "files_low_mi": 2,
   "max_nesting": 5,
+  "worst_fn": "quoting_strategy (src/bytes.rs:352)",
+  "mi_mean": 5.91,
+  "mi_min": 0.0,
+  "files_low_mi": 2,
+  "fns_low_mi": 0,
+  "halstead_bugs_per_kloc": 3.21,
+  "halstead_volume_p90": 638.52,
+  "halstead_difficulty_p90": 21.81,
+  "halstead_effort_p90": 12545.98,
+  "nargs_mean": 0.96,
+  "nargs_max": 3.0,
+  "fns_many_args": 0,
+  "nexits_mean": 0.98,
+  "nexits_max": 4.0,
+  "fns_many_exits": 0,
   "llvm_lines_per_kloc": 3186.9,
   "copies_per_fn": 1.2,
   "own_max_copies": 1,
@@ -585,6 +1050,7 @@
   "geiger_own_unsafe": 9,
   "geiger_deps_unsafe": 0,
   "hotspot_files": 1,
+  "top_hotspot": "src/bytes.rs (5\u00d7 churn)",
   "hidden_coupling": 0,
   "commits_1y": 6
  },

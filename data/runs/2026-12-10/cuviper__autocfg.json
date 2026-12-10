@@ -6,7 +6,7 @@
  "crates": [
   "autocfg"
  ],
- "ran_at": "2026-12-10T04:54:18Z",
+ "ran_at": "2026-12-10T05:06:53Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -84,11 +84,24 @@
     "fns_cognitive_over": 0,
     "fns_cyclomatic_over": 0,
     "fns_cognitive_over_pct": 0.0,
+    "fns_cyclomatic_over_pct": 0.0,
+    "nargs_mean": 1.27,
+    "nargs_max": 3.0,
     "fns_many_args": 0,
+    "nexits_mean": 0.64,
+    "nexits_max": 3.0,
+    "fns_many_exits": 0,
     "mi_mean": 31.54,
+    "mi_min": 0.49,
+    "mi_p10": 16.55,
     "files_low_mi": 1,
+    "fns_low_mi": 0,
     "halstead_bugs": 2.8,
-    "halstead_effort_p90": 5967.08
+    "halstead_volume_p90": 343.4,
+    "halstead_difficulty_p90": 15.23,
+    "halstead_effort_p90": 5967.08,
+    "halstead_effort_max": 35260,
+    "worst_fn": "rustflags (src/lib.rs:579)"
    },
    "top": {
     "cognitive": [
@@ -99,7 +112,8 @@
       "cognitive": 8.0,
       "cyclomatic": 7.0,
       "sloc": 40.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 3.0
      },
      {
       "file": "src/rustc.rs",
@@ -108,7 +122,8 @@
       "cognitive": 7.0,
       "cyclomatic": 6.0,
       "sloc": 23.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 3.0
      },
      {
       "file": "src/lib.rs",
@@ -117,7 +132,8 @@
       "cognitive": 6.0,
       "cyclomatic": 5.0,
       "sloc": 36.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 2.0
      },
      {
       "file": "src/rustc.rs",
@@ -126,7 +142,8 @@
       "cognitive": 4.0,
       "cyclomatic": 5.0,
       "sloc": 23.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/version.rs",
@@ -135,7 +152,8 @@
       "cognitive": 3.0,
       "cyclomatic": 7.0,
       "sloc": 41.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 3.0
      },
      {
       "file": "src/lib.rs",
@@ -144,7 +162,8 @@
       "cognitive": 3.0,
       "cyclomatic": 7.0,
       "sloc": 43.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/lib.rs",
@@ -153,7 +172,8 @@
       "cognitive": 2.0,
       "cyclomatic": 4.0,
       "sloc": 8.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/lib.rs",
@@ -162,7 +182,8 @@
       "cognitive": 2.0,
       "cyclomatic": 3.0,
       "sloc": 4.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "src/lib.rs",
@@ -171,7 +192,8 @@
       "cognitive": 2.0,
       "cyclomatic": 2.0,
       "sloc": 8.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/error.rs",
@@ -180,7 +202,8 @@
       "cognitive": 1.0,
       "cyclomatic": 6.0,
       "sloc": 12.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/error.rs",
@@ -189,7 +212,8 @@
       "cognitive": 1.0,
       "cyclomatic": 5.0,
       "sloc": 8.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/lib.rs",
@@ -198,7 +222,8 @@
       "cognitive": 1.0,
       "cyclomatic": 3.0,
       "sloc": 6.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 1.0
      },
      {
       "file": "src/lib.rs",
@@ -207,7 +232,8 @@
       "cognitive": 1.0,
       "cyclomatic": 3.0,
       "sloc": 6.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/rustc.rs",
@@ -216,7 +242,8 @@
       "cognitive": 1.0,
       "cyclomatic": 2.0,
       "sloc": 12.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/lib.rs",
@@ -225,7 +252,426 @@
       "cognitive": 1.0,
       "cyclomatic": 2.0,
       "sloc": 7.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 0.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "src/version.rs",
+      "line": 24,
+      "name": "from_command",
+      "cognitive": 3.0,
+      "cyclomatic": 7.0,
+      "sloc": 41.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 306,
+      "name": "probe_fmt",
+      "cognitive": 3.0,
+      "cyclomatic": 7.0,
+      "sloc": 43.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 579,
+      "name": "rustflags",
+      "cognitive": 8.0,
+      "cyclomatic": 7.0,
+      "sloc": 40.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 30,
+      "name": "fmt",
+      "cognitive": 1.0,
+      "cyclomatic": 6.0,
+      "sloc": 12.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/rustc.rs",
+      "line": 67,
+      "name": "get_rustc_wrapper",
+      "cognitive": 7.0,
+      "cyclomatic": 6.0,
+      "sloc": 23.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 19,
+      "name": "cause",
+      "cognitive": 1.0,
+      "cyclomatic": 5.0,
+      "sloc": 8.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/rustc.rs",
+      "line": 42,
+      "name": "version",
+      "cognitive": 4.0,
+      "cyclomatic": 5.0,
+      "sloc": 23.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 187,
+      "name": "with_dir",
+      "cognitive": 6.0,
+      "cyclomatic": 5.0,
+      "sloc": 36.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 557,
+      "name": "dir_contains_target",
+      "cognitive": 0.0,
+      "cyclomatic": 5.0,
+      "sloc": 21.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 548,
+      "name": "mangle",
+      "cognitive": 2.0,
+      "cyclomatic": 4.0,
+      "sloc": 8.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "src/version.rs",
+      "line": 24,
+      "name": "from_command",
+      "cognitive": 3.0,
+      "cyclomatic": 7.0,
+      "sloc": 41.0,
+      "nargs": 1.0,
+      "nexits": 3.0,
+      "effort": 35259.9
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 306,
+      "name": "probe_fmt",
+      "cognitive": 3.0,
+      "cyclomatic": 7.0,
+      "sloc": 43.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 22768.7
+     },
+     {
+      "file": "src/rustc.rs",
+      "line": 42,
+      "name": "version",
+      "cognitive": 4.0,
+      "cyclomatic": 5.0,
+      "sloc": 23.0,
+      "nargs": 1.0,
+      "nexits": 1.0,
+      "effort": 14249.4
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 187,
+      "name": "with_dir",
+      "cognitive": 6.0,
+      "cyclomatic": 5.0,
+      "sloc": 36.0,
+      "nargs": 1.0,
+      "nexits": 2.0,
+      "effort": 11112.2
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 579,
+      "name": "rustflags",
+      "cognitive": 8.0,
+      "cyclomatic": 7.0,
+      "sloc": 40.0,
+      "nargs": 2.0,
+      "nexits": 3.0,
+      "effort": 10111.7
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 557,
+      "name": "dir_contains_target",
+      "cognitive": 0.0,
+      "cyclomatic": 5.0,
+      "sloc": 21.0,
+      "nargs": 3.0,
+      "nexits": 1.0,
+      "effort": 6904.1
+     },
+     {
+      "file": "src/tests.rs",
+      "line": 4,
+      "name": "version_cmp",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 11.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 6245.2
+     },
+     {
+      "file": "src/error.rs",
+      "line": 30,
+      "name": "fmt",
+      "cognitive": 1.0,
+      "cyclomatic": 6.0,
+      "sloc": 12.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 5318.2
+     },
+     {
+      "file": "src/rustc.rs",
+      "line": 67,
+      "name": "get_rustc_wrapper",
+      "cognitive": 7.0,
+      "cyclomatic": 6.0,
+      "sloc": 23.0,
+      "nargs": 1.0,
+      "nexits": 3.0,
+      "effort": 3539.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 19,
+      "name": "cause",
+      "cognitive": 1.0,
+      "cyclomatic": 5.0,
+      "sloc": 8.0,
+      "nargs": 1.0,
+      "nexits": 1.0,
+      "effort": 3009.2
+     }
+    ],
+    "args": [
+     {
+      "file": "src/version.rs",
+      "line": 16,
+      "name": "new",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 7.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 283,
+      "name": "probe_rustc_version",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 289,
+      "name": "emit_rustc_version",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 7.0,
+      "nargs": 3.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 448,
+      "name": "emit_path_cfg",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 6.0,
+      "nargs": 3.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 475,
+      "name": "emit_trait_cfg",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 6.0,
+      "nargs": 3.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 502,
+      "name": "emit_type_cfg",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 6.0,
+      "nargs": 3.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 521,
+      "name": "emit_expression_cfg",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 6.0,
+      "nargs": 3.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 540,
+      "name": "emit_constant_cfg",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 6.0,
+      "nargs": 3.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 557,
+      "name": "dir_contains_target",
+      "cognitive": 0.0,
+      "cyclomatic": 5.0,
+      "sloc": 21.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 30,
+      "name": "fmt",
+      "cognitive": 1.0,
+      "cyclomatic": 6.0,
+      "sloc": 12.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "src/version.rs",
+      "line": 24,
+      "name": "from_command",
+      "cognitive": 3.0,
+      "cyclomatic": 7.0,
+      "sloc": 41.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/rustc.rs",
+      "line": 67,
+      "name": "get_rustc_wrapper",
+      "cognitive": 7.0,
+      "cyclomatic": 6.0,
+      "sloc": 23.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 579,
+      "name": "rustflags",
+      "cognitive": 8.0,
+      "cyclomatic": 7.0,
+      "sloc": 40.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 187,
+      "name": "with_dir",
+      "cognitive": 6.0,
+      "cyclomatic": 5.0,
+      "sloc": 36.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 15,
+      "name": "description",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 19,
+      "name": "cause",
+      "cognitive": 1.0,
+      "cyclomatic": 5.0,
+      "sloc": 8.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 30,
+      "name": "fmt",
+      "cognitive": 1.0,
+      "cyclomatic": 6.0,
+      "sloc": 12.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 53,
+      "name": "from_exit",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 5.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 59,
+      "name": "from_io",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 5.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 65,
+      "name": "from_num",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 5.0,
+      "nargs": 1.0,
+      "nexits": 1.0
      }
     ],
     "low_mi_files": [
@@ -273,7 +719,7 @@
      }
     ]
    },
-   "seconds": 0.0
+   "seconds": 0.1
   },
   "history": {
    "status": "ok",
@@ -378,7 +824,7 @@
     ],
     "source_allows": []
    },
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "modules": {
    "status": "ok",
@@ -568,13 +1014,32 @@
   "type_complexity": 0,
   "too_many_lines": 0,
   "cognitive_complexity": 0,
-  "cognitive_p90": 2.0,
+  "cyclomatic_mean": 2.08,
   "cyclomatic_p90": 5.0,
+  "cyclomatic_p99": 7.0,
+  "cyclomatic_max": 7.0,
+  "fns_cyclomatic_over_pct": 0.0,
+  "cognitive_mean": 0.78,
+  "cognitive_p90": 2.0,
+  "cognitive_p99": 7.37,
   "cognitive_max": 8.0,
   "fns_cognitive_over_pct": 0.0,
-  "mi_mean": 31.54,
-  "files_low_mi": 1,
   "max_nesting": 3,
+  "worst_fn": "rustflags (src/lib.rs:579)",
+  "mi_mean": 31.54,
+  "mi_min": 0.49,
+  "files_low_mi": 1,
+  "fns_low_mi": 0,
+  "halstead_bugs_per_kloc": 2.89,
+  "halstead_volume_p90": 343.4,
+  "halstead_difficulty_p90": 15.23,
+  "halstead_effort_p90": 5967.08,
+  "nargs_mean": 1.27,
+  "nargs_max": 3.0,
+  "fns_many_args": 0,
+  "nexits_mean": 0.64,
+  "nexits_max": 3.0,
+  "fns_many_exits": 0,
   "llvm_lines_per_kloc": 21858.47,
   "copies_per_fn": 1.33,
   "own_max_copies": 1,
@@ -597,6 +1062,7 @@
   "geiger_own_unsafe": 0,
   "geiger_deps_unsafe": 0,
   "hotspot_files": 0,
+  "top_hotspot": null,
   "hidden_coupling": 0,
   "commits_1y": 0
  },

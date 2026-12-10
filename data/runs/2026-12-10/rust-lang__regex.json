@@ -6,7 +6,7 @@
  "crates": [
   "regex-syntax"
  ],
- "ran_at": "2026-12-10T04:54:23Z",
+ "ran_at": "2026-12-10T05:06:59Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -501,7 +501,7 @@
      }
     ]
    },
-   "seconds": 0.8
+   "seconds": 1.0
   },
   "complexity": {
    "status": "ok",
@@ -523,11 +523,24 @@
     "fns_cognitive_over": 61,
     "fns_cyclomatic_over": 260,
     "fns_cognitive_over_pct": 1.22,
+    "fns_cyclomatic_over_pct": 5.2,
+    "nargs_mean": 1.24,
+    "nargs_max": 26.0,
     "fns_many_args": 9,
+    "nexits_mean": 0.87,
+    "nexits_max": 19.0,
+    "fns_many_exits": 33,
     "mi_mean": 16.74,
+    "mi_min": 0.0,
+    "mi_p10": 0.0,
     "files_low_mi": 113,
+    "fns_low_mi": 5,
     "halstead_bugs": 362.6,
-    "halstead_effort_p90": 13306.72
+    "halstead_volume_p90": 664.95,
+    "halstead_difficulty_p90": 20.38,
+    "halstead_effort_p90": 13306.72,
+    "halstead_effort_max": 1163246,
+    "worst_fn": "find_fwd_imp (regex-automata/src/hybrid/search.rs:50)"
    },
    "top": {
     "cognitive": [
@@ -538,7 +551,8 @@
       "cognitive": 76.0,
       "cyclomatic": 34.0,
       "sloc": 250.0,
-      "nargs": 5.0
+      "nargs": 5.0,
+      "nexits": 6.0
      },
      {
       "file": "regex-automata/src/dfa/search.rs",
@@ -547,7 +561,8 @@
       "cognitive": 70.0,
       "cyclomatic": 31.0,
       "sloc": 150.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 6.0
      },
      {
       "file": "regex-automata/src/util/determinize/mod.rs",
@@ -556,7 +571,8 @@
       "cognitive": 63.0,
       "cyclomatic": 55.0,
       "sloc": 262.0,
-      "nargs": 7.0
+      "nargs": 7.0,
+      "nexits": 1.0
      },
      {
       "file": "regex-automata/src/dfa/minimize.rs",
@@ -565,7 +581,8 @@
       "cognitive": 59.0,
       "cyclomatic": 31.0,
       "sloc": 191.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 0.0
      },
      {
       "file": "regex-automata/src/util/look.rs",
@@ -574,7 +591,8 @@
       "cognitive": 54.0,
       "cyclomatic": 37.0,
       "sloc": 102.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 19.0
      },
      {
       "file": "regex-automata/src/util/determinize/mod.rs",
@@ -583,7 +601,8 @@
       "cognitive": 47.0,
       "cyclomatic": 40.0,
       "sloc": 100.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 0.0
      },
      {
       "file": "regex-automata/src/dfa/dense.rs",
@@ -592,7 +611,8 @@
       "cognitive": 45.0,
       "cyclomatic": 23.0,
       "sloc": 214.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 2.0
      },
      {
       "file": "regex-syntax/src/hir/literal.rs",
@@ -601,7 +621,8 @@
       "cognitive": 43.0,
       "cyclomatic": 37.0,
       "sloc": 176.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 6.0
      },
      {
       "file": "regex-cli/cmd/find/capture/mod.rs",
@@ -610,7 +631,8 @@
       "cognitive": 43.0,
       "cyclomatic": 29.0,
       "sloc": 67.0,
-      "nargs": 7.0
+      "nargs": 7.0,
+      "nexits": 1.0
      },
      {
       "file": "regex-cli/cmd/find/capture/mod.rs",
@@ -619,7 +641,8 @@
       "cognitive": 43.0,
       "cyclomatic": 28.0,
       "sloc": 56.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "regex-automata/src/dfa/search.rs",
@@ -628,7 +651,8 @@
       "cognitive": 42.0,
       "cyclomatic": 22.0,
       "sloc": 109.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 7.0
      },
      {
       "file": "regex-automata/src/hybrid/search.rs",
@@ -637,7 +661,8 @@
       "cognitive": 41.0,
       "cyclomatic": 22.0,
       "sloc": 99.0,
-      "nargs": 5.0
+      "nargs": 5.0,
+      "nexits": 7.0
      },
      {
       "file": "regex-syntax/src/hir/print.rs",
@@ -646,7 +671,8 @@
       "cognitive": 35.0,
       "cyclomatic": 85.0,
       "sloc": 165.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 3.0
      },
      {
       "file": "regex-automata/src/dfa/onepass.rs",
@@ -655,7 +681,8 @@
       "cognitive": 35.0,
       "cyclomatic": 35.0,
       "sloc": 148.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 5.0
      },
      {
       "file": "regex-cli/cmd/find/capture/mod.rs",
@@ -664,7 +691,426 @@
       "cognitive": 34.0,
       "cyclomatic": 23.0,
       "sloc": 61.0,
-      "nargs": 7.0
+      "nargs": 7.0,
+      "nexits": 1.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "regex-syntax/src/hir/print.rs",
+      "line": 90,
+      "name": "visit_pre",
+      "cognitive": 35.0,
+      "cyclomatic": 85.0,
+      "sloc": 165.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "regex-automata/src/util/determinize/mod.rs",
+      "line": 92,
+      "name": "next",
+      "cognitive": 63.0,
+      "cyclomatic": 55.0,
+      "sloc": 262.0,
+      "nargs": 7.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "regex-syntax/src/ast/print.rs",
+      "line": 342,
+      "name": "fmt_class_ascii",
+      "cognitive": 1.0,
+      "cyclomatic": 43.0,
+      "sloc": 33.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "regex-automata/src/util/determinize/mod.rs",
+      "line": 583,
+      "name": "set_lookbehind_from_start",
+      "cognitive": 47.0,
+      "cyclomatic": 40.0,
+      "sloc": 100.0,
+      "nargs": 3.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "regex-automata/src/util/look.rs",
+      "line": 731,
+      "name": "matches_set_inline",
+      "cognitive": 54.0,
+      "cyclomatic": 37.0,
+      "sloc": 102.0,
+      "nargs": 4.0,
+      "nexits": 19.0
+     },
+     {
+      "file": "regex-syntax/src/hir/literal.rs",
+      "line": 1830,
+      "name": "optimize_by_preference",
+      "cognitive": 43.0,
+      "cyclomatic": 37.0,
+      "sloc": 176.0,
+      "nargs": 2.0,
+      "nexits": 6.0
+     },
+     {
+      "file": "regex-automata/src/dfa/sparse.rs",
+      "line": 1542,
+      "name": "try_state",
+      "cognitive": 28.0,
+      "cyclomatic": 36.0,
+      "sloc": 160.0,
+      "nargs": 3.0,
+      "nexits": 15.0
+     },
+     {
+      "file": "regex-lite/src/hir/mod.rs",
+      "line": 636,
+      "name": "is_match",
+      "cognitive": 23.0,
+      "cyclomatic": 35.0,
+      "sloc": 60.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "regex-automata/src/dfa/special.rs",
+      "line": 262,
+      "name": "validate",
+      "cognitive": 31.0,
+      "cyclomatic": 35.0,
+      "sloc": 68.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "regex-automata/src/dfa/onepass.rs",
+      "line": 581,
+      "name": "build",
+      "cognitive": 35.0,
+      "cyclomatic": 35.0,
+      "sloc": 148.0,
+      "nargs": 1.0,
+      "nexits": 5.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "regex-syntax/src/ast/parse.rs",
+      "line": 5124,
+      "name": "parse_set_class",
+      "cognitive": 0.0,
+      "cyclomatic": 15.0,
+      "sloc": 581.0,
+      "nargs": 26.0,
+      "nexits": 0.0,
+      "effort": 1163245.8
+     },
+     {
+      "file": "regex-automata/src/nfa/thompson/range_trie.rs",
+      "line": 947,
+      "name": "splits",
+      "cognitive": 0.0,
+      "cyclomatic": 5.0,
+      "sloc": 101.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 486441.8
+     },
+     {
+      "file": "regex-lite/src/utf8.rs",
+      "line": 86,
+      "name": "decode_step",
+      "cognitive": 2.0,
+      "cyclomatic": 2.0,
+      "sloc": 39.0,
+      "nargs": 3.0,
+      "nexits": 0.0,
+      "effort": 475929.2
+     },
+     {
+      "file": "regex-automata/src/dfa/minimize.rs",
+      "line": 87,
+      "name": "run",
+      "cognitive": 59.0,
+      "cyclomatic": 31.0,
+      "sloc": 191.0,
+      "nargs": 1.0,
+      "nexits": 0.0,
+      "effort": 322418.7
+     },
+     {
+      "file": "regex-automata/src/nfa/thompson/builder.rs",
+      "line": 410,
+      "name": "build",
+      "cognitive": 25.0,
+      "cyclomatic": 26.0,
+      "sloc": 194.0,
+      "nargs": 3.0,
+      "nexits": 1.0,
+      "effort": 264764.1
+     },
+     {
+      "file": "regex-automata/src/hybrid/search.rs",
+      "line": 50,
+      "name": "find_fwd_imp",
+      "cognitive": 76.0,
+      "cyclomatic": 34.0,
+      "sloc": 250.0,
+      "nargs": 5.0,
+      "nexits": 6.0,
+      "effort": 257986.1
+     },
+     {
+      "file": "regex-syntax/src/hir/mod.rs",
+      "line": 3525,
+      "name": "class_intersect_unicode",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 71.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 249444.5
+     },
+     {
+      "file": "regex-syntax/src/hir/mod.rs",
+      "line": 3598,
+      "name": "class_intersect_bytes",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 71.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 249444.5
+     },
+     {
+      "file": "regex-automata/src/nfa/thompson/range_trie.rs",
+      "line": 788,
+      "name": "new",
+      "cognitive": 25.0,
+      "cyclomatic": 29.0,
+      "sloc": 52.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 248397.0
+     },
+     {
+      "file": "regex-automata/src/dfa/dense.rs",
+      "line": 2604,
+      "name": "accelerate",
+      "cognitive": 45.0,
+      "cyclomatic": 23.0,
+      "sloc": 214.0,
+      "nargs": 1.0,
+      "nexits": 2.0,
+      "effort": 242063.4
+     }
+    ],
+    "args": [
+     {
+      "file": "regex-syntax/src/ast/parse.rs",
+      "line": 5124,
+      "name": "parse_set_class",
+      "cognitive": 0.0,
+      "cyclomatic": 15.0,
+      "sloc": 581.0,
+      "nargs": 26.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "regex-lite/src/pikevm.rs",
+      "line": 198,
+      "name": "nexts",
+      "cognitive": 3.0,
+      "cyclomatic": 3.0,
+      "sloc": 22.0,
+      "nargs": 9.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "regex-lite/src/pikevm.rs",
+      "line": 241,
+      "name": "next",
+      "cognitive": 15.0,
+      "cyclomatic": 12.0,
+      "sloc": 52.0,
+      "nargs": 9.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "regex-cli/cmd/find/half/mod.rs",
+      "line": 254,
+      "name": "run_counts_overlapping",
+      "cognitive": 14.0,
+      "cyclomatic": 15.0,
+      "sloc": 41.0,
+      "nargs": 9.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "regex-lite/src/string.rs",
+      "line": 1935,
+      "name": "fmt",
+      "cognitive": 7.0,
+      "cyclomatic": 16.0,
+      "sloc": 57.0,
+      "nargs": 8.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/regex/string.rs",
+      "line": 1991,
+      "name": "fmt",
+      "cognitive": 7.0,
+      "cyclomatic": 16.0,
+      "sloc": 58.0,
+      "nargs": 8.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/regex/bytes.rs",
+      "line": 1984,
+      "name": "fmt",
+      "cognitive": 7.0,
+      "cyclomatic": 16.0,
+      "sloc": 60.0,
+      "nargs": 8.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "regex-automata/src/dfa/dense.rs",
+      "line": 1535,
+      "name": "initial",
+      "cognitive": 2.0,
+      "cyclomatic": 3.0,
+      "sloc": 23.0,
+      "nargs": 8.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "regex-cli/cmd/find/half/mod.rs",
+      "line": 297,
+      "name": "run_search_overlapping",
+      "cognitive": 14.0,
+      "cyclomatic": 14.0,
+      "sloc": 39.0,
+      "nargs": 8.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "regex-lite/src/pikevm.rs",
+      "line": 72,
+      "name": "search",
+      "cognitive": 19.0,
+      "cyclomatic": 12.0,
+      "sloc": 108.0,
+      "nargs": 7.0,
+      "nexits": 2.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "regex-automata/src/util/look.rs",
+      "line": 731,
+      "name": "matches_set_inline",
+      "cognitive": 54.0,
+      "cyclomatic": 37.0,
+      "sloc": 102.0,
+      "nargs": 4.0,
+      "nexits": 19.0
+     },
+     {
+      "file": "regex-automata/src/dfa/sparse.rs",
+      "line": 1542,
+      "name": "try_state",
+      "cognitive": 28.0,
+      "cyclomatic": 36.0,
+      "sloc": 160.0,
+      "nargs": 3.0,
+      "nexits": 15.0
+     },
+     {
+      "file": "regex-lite/src/hir/parse.rs",
+      "line": 979,
+      "name": "parse_class",
+      "cognitive": 20.0,
+      "cyclomatic": 24.0,
+      "sloc": 80.0,
+      "nargs": 1.0,
+      "nexits": 11.0
+     },
+     {
+      "file": "regex-automata/src/meta/strategy.rs",
+      "line": 1133,
+      "name": "new",
+      "cognitive": 10.0,
+      "cyclomatic": 16.0,
+      "sloc": 105.0,
+      "nargs": 2.0,
+      "nexits": 11.0
+     },
+     {
+      "file": "regex-automata/src/util/prefilter/mod.rs",
+      "line": 584,
+      "name": "new",
+      "cognitive": 9.0,
+      "cyclomatic": 11.0,
+      "sloc": 53.0,
+      "nargs": 2.0,
+      "nexits": 10.0
+     },
+     {
+      "file": "regex-automata/src/nfa/thompson/backtrack.rs",
+      "line": 1461,
+      "name": "step",
+      "cognitive": 16.0,
+      "cyclomatic": 23.0,
+      "sloc": 95.0,
+      "nargs": 6.0,
+      "nexits": 10.0
+     },
+     {
+      "file": "regex-syntax/src/ast/parse.rs",
+      "line": 1482,
+      "name": "parse_escape",
+      "cognitive": 13.0,
+      "cyclomatic": 32.0,
+      "sloc": 118.0,
+      "nargs": 1.0,
+      "nexits": 10.0
+     },
+     {
+      "file": "regex-automata/src/meta/strategy.rs",
+      "line": 1535,
+      "name": "new",
+      "cognitive": 15.0,
+      "cyclomatic": 17.0,
+      "sloc": 121.0,
+      "nargs": 2.0,
+      "nexits": 9.0
+     },
+     {
+      "file": "regex-syntax/src/ast/parse.rs",
+      "line": 1106,
+      "name": "parse_counted_repetition",
+      "cognitive": 24.0,
+      "cyclomatic": 24.0,
+      "sloc": 104.0,
+      "nargs": 2.0,
+      "nexits": 9.0
+     },
+     {
+      "file": "regex-lite/src/hir/parse.rs",
+      "line": 755,
+      "name": "parse_counted_repetition",
+      "cognitive": 16.0,
+      "cyclomatic": 17.0,
+      "sloc": 56.0,
+      "nargs": 2.0,
+      "nexits": 8.0
      }
     ],
     "low_mi_files": [
@@ -740,7 +1186,7 @@
      }
     ]
    },
-   "seconds": 0.7
+   "seconds": 1.0
   },
   "history": {
    "status": "ok",
@@ -922,7 +1368,7 @@
     "machete": [],
     "udeps": []
    },
-   "seconds": 2.2
+   "seconds": 1.9
   },
   "clippy": {
    "status": "ok",
@@ -1097,7 +1543,7 @@
     ],
     "source_allows": []
    },
-   "seconds": 3.2
+   "seconds": 3.0
   },
   "modules": {
    "status": "ok",
@@ -1185,7 +1631,7 @@
     ],
     "failures": []
    },
-   "seconds": 6.2
+   "seconds": 6.4
   },
   "llvm_lines": {
    "status": "ok",
@@ -1296,7 +1742,7 @@
     ],
     "failures": []
    },
-   "seconds": 6.9
+   "seconds": 6.4
   },
   "geiger": {
    "status": "ok",
@@ -1316,7 +1762,7 @@
     "deps": [],
     "failures": []
    },
-   "seconds": 2.8
+   "seconds": 2.9
   }
  },
  "commit": "fde4946d4a3cb367338a21493ec91ec7106a12b4",
@@ -1325,7 +1771,7 @@
  "analyzed_crates": [
   "regex-syntax"
  ],
- "duration_s": 26.3,
+ "duration_s": 25.0,
  "summary": {
   "kloc": 157.7,
   "clippy_per_kloc": 11.63,
@@ -1335,13 +1781,32 @@
   "type_complexity": 0,
   "too_many_lines": 7,
   "cognitive_complexity": 2,
-  "cognitive_p90": 3.0,
+  "cyclomatic_mean": 2.65,
   "cyclomatic_p90": 6.0,
+  "cyclomatic_p99": 22.0,
+  "cyclomatic_max": 85.0,
+  "fns_cyclomatic_over_pct": 5.2,
+  "cognitive_mean": 1.15,
+  "cognitive_p90": 3.0,
+  "cognitive_p99": 18.0,
   "cognitive_max": 76.0,
   "fns_cognitive_over_pct": 1.22,
-  "mi_mean": 16.74,
-  "files_low_mi": 113,
   "max_nesting": 8,
+  "worst_fn": "find_fwd_imp (regex-automata/src/hybrid/search.rs:50)",
+  "mi_mean": 16.74,
+  "mi_min": 0.0,
+  "files_low_mi": 113,
+  "fns_low_mi": 5,
+  "halstead_bugs_per_kloc": 2.3,
+  "halstead_volume_p90": 664.95,
+  "halstead_difficulty_p90": 20.38,
+  "halstead_effort_p90": 13306.72,
+  "nargs_mean": 1.24,
+  "nargs_max": 26.0,
+  "fns_many_args": 9,
+  "nexits_mean": 0.87,
+  "nexits_max": 19.0,
+  "fns_many_exits": 33,
   "llvm_lines_per_kloc": 797.15,
   "copies_per_fn": 1.98,
   "own_max_copies": 14,
@@ -1364,6 +1829,7 @@
   "geiger_own_unsafe": 0,
   "geiger_deps_unsafe": 0,
   "hotspot_files": 4,
+  "top_hotspot": "regex-automata/src/meta/strategy.rs (9\u00d7 churn)",
   "hidden_coupling": 0,
   "commits_1y": 38
  },

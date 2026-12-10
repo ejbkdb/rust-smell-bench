@@ -6,7 +6,7 @@
  "crates": [
   "socket2"
  ],
- "ran_at": "2026-12-10T04:54:19Z",
+ "ran_at": "2026-12-10T05:06:54Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -214,7 +214,7 @@
     ],
     "clone_files": []
    },
-   "seconds": 0.1
+   "seconds": 0.0
   },
   "complexity": {
    "status": "ok",
@@ -236,11 +236,24 @@
     "fns_cognitive_over": 0,
     "fns_cyclomatic_over": 2,
     "fns_cognitive_over_pct": 0.0,
+    "fns_cyclomatic_over_pct": 0.35,
+    "nargs_mean": 1.29,
+    "nargs_max": 4.0,
     "fns_many_args": 0,
+    "nexits_mean": 0.76,
+    "nexits_max": 8.0,
+    "fns_many_exits": 2,
     "mi_mean": 5.05,
+    "mi_min": 0.0,
+    "mi_p10": 0.0,
     "files_low_mi": 5,
+    "fns_low_mi": 0,
     "halstead_bugs": 22.0,
-    "halstead_effort_p90": 3663.97
+    "halstead_volume_p90": 309.55,
+    "halstead_difficulty_p90": 12.37,
+    "halstead_effort_p90": 3663.97,
+    "halstead_effort_max": 38951,
+    "worst_fn": "poll_connect (src/sys/windows.rs:355)"
    },
    "top": {
     "cognitive": [
@@ -251,7 +264,8 @@
       "cognitive": 8.0,
       "cyclomatic": 13.0,
       "sloc": 48.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 8.0
      },
      {
       "file": "src/sys/unix.rs",
@@ -260,7 +274,8 @@
       "cognitive": 8.0,
       "cyclomatic": 12.0,
       "sloc": 41.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 7.0
      },
      {
       "file": "src/sys/windows.rs",
@@ -269,7 +284,8 @@
       "cognitive": 6.0,
       "cyclomatic": 9.0,
       "sloc": 31.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/sys/windows.rs",
@@ -278,7 +294,8 @@
       "cognitive": 6.0,
       "cyclomatic": 7.0,
       "sloc": 24.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "src/sys/unix.rs",
@@ -287,7 +304,8 @@
       "cognitive": 5.0,
       "cyclomatic": 4.0,
       "sloc": 18.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 2.0
      },
      {
       "file": "src/sys/unix.rs",
@@ -296,7 +314,8 @@
       "cognitive": 4.0,
       "cyclomatic": 9.0,
       "sloc": 53.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/sys/windows.rs",
@@ -305,7 +324,8 @@
       "cognitive": 4.0,
       "cyclomatic": 3.0,
       "sloc": 30.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 1.0
      },
      {
       "file": "src/sys/unix.rs",
@@ -314,7 +334,8 @@
       "cognitive": 3.0,
       "cyclomatic": 7.0,
       "sloc": 43.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 2.0
      },
      {
       "file": "src/sockaddr.rs",
@@ -323,7 +344,8 @@
       "cognitive": 3.0,
       "cyclomatic": 3.0,
       "sloc": 29.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/sys/windows.rs",
@@ -332,7 +354,8 @@
       "cognitive": 3.0,
       "cyclomatic": 3.0,
       "sloc": 12.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 1.0
      },
      {
       "file": "src/sys/unix.rs",
@@ -341,7 +364,8 @@
       "cognitive": 3.0,
       "cyclomatic": 3.0,
       "sloc": 14.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/sys/unix.rs",
@@ -350,7 +374,8 @@
       "cognitive": 3.0,
       "cyclomatic": 3.0,
       "sloc": 9.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/sys/unix.rs",
@@ -359,7 +384,8 @@
       "cognitive": 3.0,
       "cyclomatic": 3.0,
       "sloc": 12.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/sys/unix.rs",
@@ -368,7 +394,8 @@
       "cognitive": 3.0,
       "cyclomatic": 2.0,
       "sloc": 7.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "src/sys/windows.rs",
@@ -377,7 +404,426 @@
       "cognitive": 2.0,
       "cyclomatic": 9.0,
       "sloc": 39.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 1.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "src/sys/windows.rs",
+      "line": 355,
+      "name": "poll_connect",
+      "cognitive": 8.0,
+      "cyclomatic": 13.0,
+      "sloc": 48.0,
+      "nargs": 2.0,
+      "nexits": 8.0
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 1046,
+      "name": "poll_connect",
+      "cognitive": 8.0,
+      "cyclomatic": 12.0,
+      "sloc": 41.0,
+      "nargs": 2.0,
+      "nexits": 7.0
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 215,
+      "name": "connect_timeout",
+      "cognitive": 1.0,
+      "cyclomatic": 9.0,
+      "sloc": 15.0,
+      "nargs": 3.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 583,
+      "name": "peek_sender",
+      "cognitive": 6.0,
+      "cyclomatic": 9.0,
+      "sloc": 31.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 615,
+      "name": "recv_from_vectored",
+      "cognitive": 2.0,
+      "cyclomatic": 9.0,
+      "sloc": 39.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 1349,
+      "name": "set_tcp_keepalive",
+      "cognitive": 4.0,
+      "cyclomatic": 9.0,
+      "sloc": 53.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 524,
+      "name": "recv_vectored",
+      "cognitive": 1.0,
+      "cyclomatic": 7.0,
+      "sloc": 29.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 586,
+      "name": "<anonymous>",
+      "cognitive": 6.0,
+      "cyclomatic": 7.0,
+      "sloc": 24.0,
+      "nargs": 0.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 622,
+      "name": "<anonymous>",
+      "cognitive": 2.0,
+      "cyclomatic": 7.0,
+      "sloc": 29.0,
+      "nargs": 0.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 742,
+      "name": "unix_sockaddr",
+      "cognitive": 3.0,
+      "cyclomatic": 7.0,
+      "sloc": 43.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "src/sys/unix.rs",
+      "line": 1046,
+      "name": "poll_connect",
+      "cognitive": 8.0,
+      "cyclomatic": 12.0,
+      "sloc": 41.0,
+      "nargs": 2.0,
+      "nexits": 7.0,
+      "effort": 38950.8
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 355,
+      "name": "poll_connect",
+      "cognitive": 8.0,
+      "cyclomatic": 13.0,
+      "sloc": 48.0,
+      "nargs": 2.0,
+      "nexits": 8.0,
+      "effort": 38046.9
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 1349,
+      "name": "set_tcp_keepalive",
+      "cognitive": 4.0,
+      "cyclomatic": 9.0,
+      "sloc": 53.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 26579.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 1023,
+      "name": "unix_sockaddr",
+      "cognitive": 1.0,
+      "cyclomatic": 4.0,
+      "sloc": 42.0,
+      "nargs": 1.0,
+      "nexits": 2.0,
+      "effort": 23078.9
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 615,
+      "name": "recv_from_vectored",
+      "cognitive": 2.0,
+      "cyclomatic": 9.0,
+      "sloc": 39.0,
+      "nargs": 3.0,
+      "nexits": 1.0,
+      "effort": 21854.2
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 742,
+      "name": "unix_sockaddr",
+      "cognitive": 3.0,
+      "cyclomatic": 7.0,
+      "sloc": 43.0,
+      "nargs": 1.0,
+      "nexits": 2.0,
+      "effort": 20737.1
+     },
+     {
+      "file": "src/sockaddr.rs",
+      "line": 415,
+      "name": "from",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 41.0,
+      "nargs": 1.0,
+      "nexits": 1.0,
+      "effort": 16909.3
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 524,
+      "name": "recv_vectored",
+      "cognitive": 1.0,
+      "cyclomatic": 7.0,
+      "sloc": 29.0,
+      "nargs": 3.0,
+      "nexits": 1.0,
+      "effort": 15494.3
+     },
+     {
+      "file": "src/sockaddr.rs",
+      "line": 311,
+      "name": "as_socket",
+      "cognitive": 3.0,
+      "cyclomatic": 3.0,
+      "sloc": 29.0,
+      "nargs": 1.0,
+      "nexits": 1.0,
+      "effort": 14344.0
+     },
+     {
+      "file": "src/sockaddr.rs",
+      "line": 531,
+      "name": "ipv6",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 27.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 14002.6
+     }
+    ],
+    "args": [
+     {
+      "file": "src/socket.rs",
+      "line": 705,
+      "name": "send_to_with_flags",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 8.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 727,
+      "name": "send_to_vectored_with_flags",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 8.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 1434,
+      "name": "join_ssm_v4",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 20.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 1474,
+      "name": "leave_ssm_v4",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 20.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 704,
+      "name": "send_to",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 20.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 725,
+      "name": "send_to_vectored",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 25.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 788,
+      "name": "set_timeout_opt",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 9.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 900,
+      "name": "setsockopt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 19.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 1263,
+      "name": "send_to",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 16.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 1281,
+      "name": "send_to_vectored",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 9.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "src/sys/windows.rs",
+      "line": 355,
+      "name": "poll_connect",
+      "cognitive": 8.0,
+      "cyclomatic": 13.0,
+      "sloc": 48.0,
+      "nargs": 2.0,
+      "nexits": 8.0
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 1046,
+      "name": "poll_connect",
+      "cognitive": 8.0,
+      "cyclomatic": 12.0,
+      "sloc": 41.0,
+      "nargs": 2.0,
+      "nexits": 7.0
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 215,
+      "name": "connect_timeout",
+      "cognitive": 1.0,
+      "cyclomatic": 9.0,
+      "sloc": 15.0,
+      "nargs": 3.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 259,
+      "name": "accept",
+      "cognitive": 0.0,
+      "cyclomatic": 4.0,
+      "sloc": 37.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 1023,
+      "name": "unix_sockaddr",
+      "cognitive": 1.0,
+      "cyclomatic": 4.0,
+      "sloc": 42.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 742,
+      "name": "unix_sockaddr",
+      "cognitive": 3.0,
+      "cyclomatic": 7.0,
+      "sloc": 43.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 791,
+      "name": "copy_and_pad_with_spaces",
+      "cognitive": 5.0,
+      "cyclomatic": 4.0,
+      "sloc": 18.0,
+      "nargs": 2.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/sockref.rs",
+      "line": 74,
+      "name": "deref",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/sockref.rs",
+      "line": 86,
+      "name": "from",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 8.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/sockref.rs",
+      "line": 103,
+      "name": "from",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 8.0,
+      "nargs": 1.0,
+      "nexits": 1.0
      }
     ],
     "low_mi_files": [
@@ -425,7 +871,7 @@
      }
     ]
    },
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "history": {
    "status": "ok",
@@ -670,7 +1116,7 @@
      }
     ]
    },
-   "seconds": 1.8
+   "seconds": 2.0
   },
   "modules": {
    "status": "ok",
@@ -748,7 +1194,7 @@
     ],
     "failures": []
    },
-   "seconds": 1.5
+   "seconds": 1.4
   },
   "llvm_lines": {
    "status": "ok",
@@ -859,7 +1305,7 @@
     ],
     "failures": []
    },
-   "seconds": 2.1
+   "seconds": 2.6
   },
   "geiger": {
    "status": "ok",
@@ -884,7 +1330,7 @@
     ],
     "failures": []
    },
-   "seconds": 2.6
+   "seconds": 2.4
   }
  },
  "commit": "7e7fd2ee1d979bfea0dd12cb9c772b56a40a83ac",
@@ -893,7 +1339,7 @@
  "analyzed_crates": [
   "socket2"
  ],
- "duration_s": 11.4,
+ "duration_s": 11.6,
  "summary": {
   "kloc": 8.5,
   "clippy_per_kloc": 28.08,
@@ -903,13 +1349,32 @@
   "type_complexity": 0,
   "too_many_lines": 0,
   "cognitive_complexity": 0,
-  "cognitive_p90": 1.0,
+  "cyclomatic_mean": 1.57,
   "cyclomatic_p90": 3.0,
+  "cyclomatic_p99": 7.54,
+  "cyclomatic_max": 13.0,
+  "fns_cyclomatic_over_pct": 0.35,
+  "cognitive_mean": 0.22,
+  "cognitive_p90": 1.0,
+  "cognitive_p99": 4.0,
   "cognitive_max": 8.0,
   "fns_cognitive_over_pct": 0.0,
-  "mi_mean": 5.05,
-  "files_low_mi": 5,
   "max_nesting": 4,
+  "worst_fn": "poll_connect (src/sys/windows.rs:355)",
+  "mi_mean": 5.05,
+  "mi_min": 0.0,
+  "files_low_mi": 5,
+  "fns_low_mi": 0,
+  "halstead_bugs_per_kloc": 2.59,
+  "halstead_volume_p90": 309.55,
+  "halstead_difficulty_p90": 12.37,
+  "halstead_effort_p90": 3663.97,
+  "nargs_mean": 1.29,
+  "nargs_max": 4.0,
+  "fns_many_args": 0,
+  "nexits_mean": 0.76,
+  "nexits_max": 8.0,
+  "fns_many_exits": 2,
   "llvm_lines_per_kloc": 1411.16,
   "copies_per_fn": 1.31,
   "own_max_copies": 8,
@@ -932,6 +1397,7 @@
   "geiger_own_unsafe": 694,
   "geiger_deps_unsafe": 99,
   "hotspot_files": 1,
+  "top_hotspot": "src/sys/unix.rs (16\u00d7 churn)",
   "hidden_coupling": 1,
   "commits_1y": 26
  },

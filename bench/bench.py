@@ -255,8 +255,16 @@ def run_repo(cfg: dict, repo: str, url: str | None, wanted: list[str], rank: int
 # ---------------------------------------------------------------- aggregate
 
 README_START, README_END = "<!-- bench:start -->", "<!-- bench:end -->"
-README_COLS = ["kloc", "clippy_per_kloc", "cognitive_p90", "fns_cognitive_over_pct", "unwrap_per_kloc",
-               "clone_per_kloc", "module_cycles", "unused_deps", "undocumented_unsafe", "hotspot_files"]
+README_TABLES = [
+    ("Overview", ["kloc", "clippy_per_kloc", "cognitive_p90", "fns_cognitive_over_pct", "unwrap_per_kloc",
+                  "clone_per_kloc", "module_cycles", "unused_deps", "undocumented_unsafe", "hotspot_files"]),
+    ("Complexity (per function, rust-code-analysis)",
+     ["cyclomatic_mean", "cyclomatic_p90", "cyclomatic_p99", "cyclomatic_max", "fns_cyclomatic_over_pct",
+      "cognitive_mean", "cognitive_p90", "cognitive_p99", "cognitive_max", "fns_cognitive_over_pct", "worst_fn"]),
+    ("Halstead, maintainability, args/exits",
+     ["mi_mean", "mi_min", "files_low_mi", "fns_low_mi", "halstead_bugs_per_kloc", "halstead_effort_p90",
+      "nargs_max", "fns_many_args", "nexits_max", "fns_many_exits", "top_hotspot"]),
+]
 
 
 def aggregate(results_dir: Path, data_dir: Path, readme: Path | None, date: str | None = None) -> None:
@@ -270,7 +278,7 @@ def aggregate(results_dir: Path, data_dir: Path, readme: Path | None, date: str 
         except json.JSONDecodeError:
             continue
         if isinstance(r, dict) and r.get("schema") == SCHEMA and "repo" in r:
-            r.setdefault("summary", summarize(r))
+            r["summary"] = summarize(r)  # recompute: summary definitions may have changed
             r["_date"] = date or (r.get("ran_at") or today)[:10]
             results.append(r)
     if not results:
@@ -329,15 +337,24 @@ def aggregate(results_dir: Path, data_dir: Path, readme: Path | None, date: str 
 
 def update_readme(readme: Path, latest: dict) -> None:
     labels = {m["key"]: m["label"] for m in latest["metrics"]}
+
+    def cell(v):
+        if v is None:
+            return "–"
+        if isinstance(v, (int, float)):
+            return f"{v:g}"
+        return f"`{v}`".replace("|", "\\|")
+
     lines = [f"_Last run: {latest['date']} · {len(latest['repos'])} repos · "
-             f"[dashboard](https://{{owner}}.github.io/{{repo}}/)_", "",
-             "| # | Repo | " + " | ".join(labels[c] for c in README_COLS) + " |",
-             "|---|---|" + "---:|" * len(README_COLS)]
-    for r in latest["repos"]:
-        s = r.get("summary") or {}
-        cells = ["–" if s.get(c) is None else f"{s[c]:g}" if isinstance(s[c], (int, float)) else str(s[c])
-                 for c in README_COLS]
-        lines.append(f"| {r.get('rank') or ''} | [{r['repo']}]({r.get('url')}) | " + " | ".join(cells) + " |")
+             f"[dashboard](https://{{owner}}.github.io/{{repo}}/) (sortable, per-repo hotspots)_"]
+    for title, cols in README_TABLES:
+        lines += ["", f"**{title}**", "",
+                  "| # | Repo | " + " | ".join(labels[c] for c in cols) + " |",
+                  "|---|---|" + "".join("---|" if labels[c] and c in ("worst_fn", "top_hotspot") else "---:|" for c in cols)]
+        for r in latest["repos"]:
+            s = r.get("summary") or {}
+            lines.append(f"| {r.get('rank') or ''} | [{r['repo']}]({r.get('url')}) | "
+                         + " | ".join(cell(s.get(c)) for c in cols) + " |")
     slug = os.environ.get("GITHUB_REPOSITORY")
     if not slug:  # local run: use the origin remote
         p = sh(["git", "remote", "get-url", "origin"], cwd=ROOT, timeout=30)

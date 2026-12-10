@@ -6,7 +6,7 @@
  "crates": [
   "rustix"
  ],
- "ran_at": "2026-12-10T04:54:25Z",
+ "ran_at": "2026-12-10T05:06:59Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -331,7 +331,7 @@
      }
     ]
    },
-   "seconds": 0.3
+   "seconds": 0.4
   },
   "complexity": {
    "status": "ok",
@@ -353,11 +353,24 @@
     "fns_cognitive_over": 2,
     "fns_cyclomatic_over": 28,
     "fns_cognitive_over_pct": 0.06,
+    "fns_cyclomatic_over_pct": 0.86,
+    "nargs_mean": 1.54,
+    "nargs_max": 9.0,
     "fns_many_args": 5,
+    "nexits_mean": 0.89,
+    "nexits_max": 12.0,
+    "fns_many_exits": 5,
     "mi_mean": 37.13,
+    "mi_min": 0.0,
+    "mi_p10": 5.91,
     "files_low_mi": 94,
+    "fns_low_mi": 1,
     "halstead_bugs": 168.7,
-    "halstead_effort_p90": 6594.54
+    "halstead_volume_p90": 498.38,
+    "halstead_difficulty_p90": 14.64,
+    "halstead_effort_p90": 6594.54,
+    "halstead_effort_max": 247252,
+    "worst_fn": "init_from_sysinfo_ehdr (src/backend/linux_raw/vdso.rs:79)"
    },
    "top": {
     "cognitive": [
@@ -368,7 +381,8 @@
       "cognitive": 26.0,
       "cyclomatic": 49.0,
       "sloc": 160.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 9.0
      },
      {
       "file": "src/backend/libc/fs/syscalls.rs",
@@ -377,7 +391,8 @@
       "cognitive": 21.0,
       "cyclomatic": 38.0,
       "sloc": 167.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 4.0
      },
      {
       "file": "src/backend/linux_raw/vdso.rs",
@@ -386,7 +401,8 @@
       "cognitive": 15.0,
       "cyclomatic": 10.0,
       "sloc": 68.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 4.0
      },
      {
       "file": "src/backend/linux_raw/param/auxv.rs",
@@ -395,7 +411,8 @@
       "cognitive": 12.0,
       "cyclomatic": 15.0,
       "sloc": 59.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 12.0
      },
      {
       "file": "src/backend/libc/net/sockopt.rs",
@@ -404,7 +421,8 @@
       "cognitive": 12.0,
       "cyclomatic": 14.0,
       "sloc": 64.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 3.0
      },
      {
       "file": "src/net/socket_addr_any.rs",
@@ -413,7 +431,8 @@
       "cognitive": 11.0,
       "cyclomatic": 12.0,
       "sloc": 38.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 6.0
      },
      {
       "file": "src/backend/libc/net/read_sockaddr.rs",
@@ -422,7 +441,8 @@
       "cognitive": 11.0,
       "cyclomatic": 8.0,
       "sloc": 55.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 4.0
      },
      {
       "file": "src/event/kqueue.rs",
@@ -431,7 +451,8 @@
       "cognitive": 10.0,
       "cyclomatic": 16.0,
       "sloc": 62.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 1.0
      },
      {
       "file": "src/backend/libc/fs/syscalls.rs",
@@ -440,7 +461,8 @@
       "cognitive": 9.0,
       "cyclomatic": 10.0,
       "sloc": 57.0,
-      "nargs": 5.0
+      "nargs": 5.0,
+      "nexits": 3.0
      },
      {
       "file": "src/backend/linux_raw/param/auxv.rs",
@@ -449,7 +471,8 @@
       "cognitive": 8.0,
       "cyclomatic": 27.0,
       "sloc": 104.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/backend/linux_raw/event/syscalls.rs",
@@ -458,7 +481,8 @@
       "cognitive": 8.0,
       "cyclomatic": 14.0,
       "sloc": 118.0,
-      "nargs": 6.0
+      "nargs": 6.0,
+      "nexits": 2.0
      },
      {
       "file": "src/backend/libc/fs/syscalls.rs",
@@ -467,7 +491,8 @@
       "cognitive": 8.0,
       "cyclomatic": 11.0,
       "sloc": 86.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/backend/linux_raw/fs/syscalls.rs",
@@ -476,7 +501,8 @@
       "cognitive": 8.0,
       "cyclomatic": 10.0,
       "sloc": 48.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 5.0
      },
      {
       "file": "src/backend/libc/pty/syscalls.rs",
@@ -485,7 +511,8 @@
       "cognitive": 8.0,
       "cyclomatic": 8.0,
       "sloc": 64.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 3.0
      },
      {
       "file": "src/timespec.rs",
@@ -494,7 +521,426 @@
       "cognitive": 8.0,
       "cyclomatic": 4.0,
       "sloc": 16.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 2.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "src/backend/linux_raw/vdso.rs",
+      "line": 79,
+      "name": "init_from_sysinfo_ehdr",
+      "cognitive": 26.0,
+      "cyclomatic": 49.0,
+      "sloc": 160.0,
+      "nargs": 0.0,
+      "nexits": 9.0
+     },
+     {
+      "file": "src/thread/prctl.rs",
+      "line": 407,
+      "name": "as_capability_set",
+      "cognitive": 1.0,
+      "cyclomatic": 42.0,
+      "sloc": 45.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/signal.rs",
+      "line": 399,
+      "name": "fmt",
+      "cognitive": 1.0,
+      "cyclomatic": 39.0,
+      "sloc": 109.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/backend/libc/fs/syscalls.rs",
+      "line": 877,
+      "name": "utimensat",
+      "cognitive": 21.0,
+      "cyclomatic": 38.0,
+      "sloc": 167.0,
+      "nargs": 4.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/signal.rs",
+      "line": 291,
+      "name": "from_named_raw_nonzero",
+      "cognitive": 1.0,
+      "cyclomatic": 37.0,
+      "sloc": 105.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/termios/types.rs",
+      "line": 909,
+      "name": "decode",
+      "cognitive": 1.0,
+      "cyclomatic": 33.0,
+      "sloc": 133.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/termios/types.rs",
+      "line": 1046,
+      "name": "encode",
+      "cognitive": 1.0,
+      "cyclomatic": 33.0,
+      "sloc": 133.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/backend/libc/fs/syscalls.rs",
+      "line": 1985,
+      "name": "stat64_to_stat",
+      "cognitive": 0.0,
+      "cyclomatic": 27.0,
+      "sloc": 29.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/backend/libc/fs/syscalls.rs",
+      "line": 2020,
+      "name": "stat64_to_stat",
+      "cognitive": 0.0,
+      "cyclomatic": 27.0,
+      "sloc": 31.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/backend/linux_raw/fs/syscalls.rs",
+      "line": 778,
+      "name": "stat_to_stat",
+      "cognitive": 0.0,
+      "cyclomatic": 27.0,
+      "sloc": 29.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "src/fs/constants.rs",
+      "line": 58,
+      "name": "test_layouts",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 301.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 247252.1
+     },
+     {
+      "file": "src/backend/linux_raw/vdso.rs",
+      "line": 79,
+      "name": "init_from_sysinfo_ehdr",
+      "cognitive": 26.0,
+      "cyclomatic": 49.0,
+      "sloc": 160.0,
+      "nargs": 0.0,
+      "nexits": 9.0,
+      "effort": 230073.4
+     },
+     {
+      "file": "src/backend/linux_raw/vdso.rs",
+      "line": 432,
+      "name": "test_vdso",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 113.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 223388.9
+     },
+     {
+      "file": "src/backend/libc/fs/syscalls.rs",
+      "line": 877,
+      "name": "utimensat",
+      "cognitive": 21.0,
+      "cyclomatic": 38.0,
+      "sloc": 167.0,
+      "nargs": 4.0,
+      "nexits": 4.0,
+      "effort": 163093.5
+     },
+     {
+      "file": "src/backend/linux_raw/fs/dir.rs",
+      "line": 128,
+      "name": "read",
+      "cognitive": 7.0,
+      "cyclomatic": 11.0,
+      "sloc": 109.0,
+      "nargs": 1.0,
+      "nexits": 4.0,
+      "effort": 151546.0
+     },
+     {
+      "file": "src/backend/linux_raw/param/auxv.rs",
+      "line": 366,
+      "name": "init_from_aux_iter",
+      "cognitive": 8.0,
+      "cyclomatic": 27.0,
+      "sloc": 104.0,
+      "nargs": 1.0,
+      "nexits": 1.0,
+      "effort": 150714.8
+     },
+     {
+      "file": "src/backend/linux_raw/vdso.rs",
+      "line": 340,
+      "name": "sym",
+      "cognitive": 15.0,
+      "cyclomatic": 10.0,
+      "sloc": 68.0,
+      "nargs": 3.0,
+      "nexits": 4.0,
+      "effort": 115546.5
+     },
+     {
+      "file": "src/backend/linux_raw/vdso_wrappers.rs",
+      "line": 496,
+      "name": "init",
+      "cognitive": 5.0,
+      "cyclomatic": 4.0,
+      "sloc": 128.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 87746.9
+     },
+     {
+      "file": "src/signal.rs",
+      "line": 399,
+      "name": "fmt",
+      "cognitive": 1.0,
+      "cyclomatic": 39.0,
+      "sloc": 109.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 83796.6
+     },
+     {
+      "file": "src/backend/libc/termios/syscalls.rs",
+      "line": 187,
+      "name": "tcsetattr",
+      "cognitive": 3.0,
+      "cyclomatic": 5.0,
+      "sloc": 100.0,
+      "nargs": 3.0,
+      "nexits": 1.0,
+      "effort": 83784.0
+     }
+    ],
+    "args": [
+     {
+      "file": "src/thread/futex.rs",
+      "line": 219,
+      "name": "wake_op",
+      "cognitive": 2.0,
+      "cyclomatic": 3.0,
+      "sloc": 21.0,
+      "nargs": 9.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/backend/linux_raw/arch/mips32r6.rs",
+      "line": 498,
+      "name": "syscall7_readonly",
+      "cognitive": 2.0,
+      "cyclomatic": 2.0,
+      "sloc": 47.0,
+      "nargs": 8.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/backend/linux_raw/arch/x86.rs",
+      "line": 168,
+      "name": "indirect_syscall6",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 38.0,
+      "nargs": 8.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/backend/linux_raw/arch/mips.rs",
+      "line": 498,
+      "name": "syscall7_readonly",
+      "cognitive": 2.0,
+      "cyclomatic": 2.0,
+      "sloc": 47.0,
+      "nargs": 8.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/backend/linux_raw/thread/syscalls.rs",
+      "line": 273,
+      "name": "futex_timeout",
+      "cognitive": 5.0,
+      "cyclomatic": 8.0,
+      "sloc": 75.0,
+      "nargs": 8.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/backend/libc/thread/syscalls.rs",
+      "line": 469,
+      "name": "futex_val2",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 74.0,
+      "nargs": 7.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/backend/libc/thread/syscalls.rs",
+      "line": 548,
+      "name": "futex_timeout",
+      "cognitive": 3.0,
+      "cyclomatic": 3.0,
+      "sloc": 74.0,
+      "nargs": 7.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/backend/libc/thread/syscalls.rs",
+      "line": 631,
+      "name": "futex_old_timespec",
+      "cognitive": 2.0,
+      "cyclomatic": 6.0,
+      "sloc": 37.0,
+      "nargs": 7.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/backend/linux_raw/vdso_wrappers.rs",
+      "line": 243,
+      "name": "syscall6",
+      "cognitive": 1.0,
+      "cyclomatic": 3.0,
+      "sloc": 15.0,
+      "nargs": 7.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/backend/linux_raw/arch/mips32r6.rs",
+      "line": 406,
+      "name": "syscall6",
+      "cognitive": 2.0,
+      "cyclomatic": 2.0,
+      "sloc": 44.0,
+      "nargs": 7.0,
+      "nexits": 1.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "src/backend/linux_raw/param/auxv.rs",
+      "line": 478,
+      "name": "check_elf_base",
+      "cognitive": 12.0,
+      "cyclomatic": 15.0,
+      "sloc": 59.0,
+      "nargs": 1.0,
+      "nexits": 12.0
+     },
+     {
+      "file": "src/backend/linux_raw/vdso.rs",
+      "line": 79,
+      "name": "init_from_sysinfo_ehdr",
+      "cognitive": 26.0,
+      "cyclomatic": 49.0,
+      "sloc": 160.0,
+      "nargs": 0.0,
+      "nexits": 9.0
+     },
+     {
+      "file": "src/backend/libc/net/addr.rs",
+      "line": 279,
+      "name": "fmt",
+      "cognitive": 7.0,
+      "cyclomatic": 6.0,
+      "sloc": 20.0,
+      "nargs": 2.0,
+      "nexits": 6.0
+     },
+     {
+      "file": "src/backend/linux_raw/net/addr.rs",
+      "line": 226,
+      "name": "fmt",
+      "cognitive": 7.0,
+      "cyclomatic": 6.0,
+      "sloc": 19.0,
+      "nargs": 2.0,
+      "nexits": 6.0
+     },
+     {
+      "file": "src/net/socket_addr_any.rs",
+      "line": 198,
+      "name": "fmt",
+      "cognitive": 11.0,
+      "cyclomatic": 12.0,
+      "sloc": 38.0,
+      "nargs": 2.0,
+      "nexits": 6.0
+     },
+     {
+      "file": "src/backend/libc/fs/syscalls.rs",
+      "line": 337,
+      "name": "linkat",
+      "cognitive": 5.0,
+      "cyclomatic": 6.0,
+      "sloc": 53.0,
+      "nargs": 5.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/backend/libc/fs/syscalls.rs",
+      "line": 811,
+      "name": "accessat",
+      "cognitive": 4.0,
+      "cyclomatic": 5.0,
+      "sloc": 49.0,
+      "nargs": 4.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/backend/linux_raw/vdso.rs",
+      "line": 304,
+      "name": "check_sym",
+      "cognitive": 7.0,
+      "cyclomatic": 8.0,
+      "sloc": 34.0,
+      "nargs": 6.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/backend/linux_raw/fs/syscalls.rs",
+      "line": 1428,
+      "name": "accessat",
+      "cognitive": 8.0,
+      "cyclomatic": 10.0,
+      "sloc": 48.0,
+      "nargs": 4.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/backend/libc/fs/syscalls.rs",
+      "line": 400,
+      "name": "unlinkat",
+      "cognitive": 5.0,
+      "cyclomatic": 5.0,
+      "sloc": 42.0,
+      "nargs": 3.0,
+      "nexits": 4.0
      }
     ],
     "low_mi_files": [
@@ -570,7 +1016,7 @@
      }
     ]
    },
-   "seconds": 0.5
+   "seconds": 0.8
   },
   "history": {
    "status": "ok",
@@ -622,13 +1068,13 @@
       "score": 52.0
      },
      {
-      "file": "src/backend/libc/conv.rs",
+      "file": "src/timespec.rs",
       "churn": 2,
       "complexity": 20.0,
       "score": 40.0
      },
      {
-      "file": "src/timespec.rs",
+      "file": "src/backend/libc/conv.rs",
       "churn": 2,
       "complexity": 20.0,
       "score": 40.0
@@ -640,13 +1086,13 @@
       "score": 39.0
      },
      {
-      "file": "src/backend/libc/net/addr.rs",
+      "file": "src/backend/linux_raw/net/addr.rs",
       "churn": 1,
       "complexity": 29.0,
       "score": 29.0
      },
      {
-      "file": "src/backend/linux_raw/net/addr.rs",
+      "file": "src/backend/libc/net/addr.rs",
       "churn": 1,
       "complexity": 29.0,
       "score": 29.0
@@ -696,7 +1142,7 @@
     "fan_in": [],
     "cycles": []
    },
-   "seconds": 0.8
+   "seconds": 1.2
   },
   "unused_deps": {
    "status": "ok",
@@ -710,7 +1156,7 @@
     "machete": [],
     "udeps": []
    },
-   "seconds": 1.0
+   "seconds": 1.1
   },
   "clippy": {
    "status": "ok",
@@ -893,7 +1339,7 @@
      }
     ]
    },
-   "seconds": 1.3
+   "seconds": 1.2
   },
   "modules": {
    "status": "ok",
@@ -981,7 +1427,7 @@
     ],
     "failures": []
    },
-   "seconds": 7.8
+   "seconds": 7.6
   },
   "llvm_lines": {
    "status": "ok",
@@ -1092,7 +1538,7 @@
     ],
     "failures": []
    },
-   "seconds": 0.9
+   "seconds": 1.5
   },
   "geiger": {
    "status": "ok",
@@ -1133,7 +1579,7 @@
     ],
     "failures": []
    },
-   "seconds": 2.2
+   "seconds": 2.1
   }
  },
  "commit": "2d70724a038a44ecce58610e2b0fab47faa438d0",
@@ -1142,7 +1588,7 @@
  "analyzed_crates": [
   "rustix"
  ],
- "duration_s": 16.6,
+ "duration_s": 17.7,
  "summary": {
   "kloc": 72.3,
   "clippy_per_kloc": 1.88,
@@ -1152,13 +1598,32 @@
   "type_complexity": 0,
   "too_many_lines": 1,
   "cognitive_complexity": 1,
-  "cognitive_p90": 1.0,
+  "cyclomatic_mean": 1.72,
   "cyclomatic_p90": 3.0,
+  "cyclomatic_p99": 10.0,
+  "cyclomatic_max": 49.0,
+  "fns_cyclomatic_over_pct": 0.86,
+  "cognitive_mean": 0.34,
+  "cognitive_p90": 1.0,
+  "cognitive_p99": 5.29,
   "cognitive_max": 26.0,
   "fns_cognitive_over_pct": 0.06,
-  "mi_mean": 37.13,
-  "files_low_mi": 94,
   "max_nesting": 4,
+  "worst_fn": "init_from_sysinfo_ehdr (src/backend/linux_raw/vdso.rs:79)",
+  "mi_mean": 37.13,
+  "mi_min": 0.0,
+  "files_low_mi": 94,
+  "fns_low_mi": 1,
+  "halstead_bugs_per_kloc": 2.33,
+  "halstead_volume_p90": 498.38,
+  "halstead_difficulty_p90": 14.64,
+  "halstead_effort_p90": 6594.54,
+  "nargs_mean": 1.54,
+  "nargs_max": 9.0,
+  "fns_many_args": 5,
+  "nexits_mean": 0.89,
+  "nexits_max": 12.0,
+  "fns_many_exits": 5,
   "llvm_lines_per_kloc": 90.43,
   "copies_per_fn": 1.43,
   "own_max_copies": 3,
@@ -1181,6 +1646,7 @@
   "geiger_own_unsafe": 310,
   "geiger_deps_unsafe": 322,
   "hotspot_files": 3,
+  "top_hotspot": "src/backend/libc/fs/syscalls.rs (10\u00d7 churn)",
   "hidden_coupling": 0,
   "commits_1y": 42
  },

@@ -7,7 +7,7 @@
   "thiserror",
   "thiserror-impl"
  ],
- "ran_at": "2026-12-10T04:53:09Z",
+ "ran_at": "2026-12-10T05:05:32Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -138,11 +138,24 @@
     "fns_cognitive_over": 14,
     "fns_cyclomatic_over": 12,
     "fns_cognitive_over_pct": 10.45,
+    "fns_cyclomatic_over_pct": 8.96,
+    "nargs_mean": 1.07,
+    "nargs_max": 3.0,
     "fns_many_args": 0,
+    "nexits_mean": 1.07,
+    "nexits_max": 8.0,
+    "fns_many_exits": 3,
     "mi_mean": 28.9,
+    "mi_min": 0.0,
+    "mi_p10": 3.45,
     "files_low_mi": 7,
+    "fns_low_mi": 1,
     "halstead_bugs": 16.6,
-    "halstead_effort_p90": 17579.74
+    "halstead_volume_p90": 883.11,
+    "halstead_difficulty_p90": 21.92,
+    "halstead_effort_p90": 17579.74,
+    "halstead_effort_max": 440455,
+    "worst_fn": "impl_enum (impl/src/expand.rs:222)"
    },
    "top": {
     "cognitive": [
@@ -153,7 +166,8 @@
       "cognitive": 75.0,
       "cyclomatic": 45.0,
       "sloc": 282.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "impl/src/attr.rs",
@@ -162,7 +176,8 @@
       "cognitive": 52.0,
       "cyclomatic": 52.0,
       "sloc": 118.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "impl/src/fmt.rs",
@@ -171,7 +186,8 @@
       "cognitive": 51.0,
       "cyclomatic": 42.0,
       "sloc": 148.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 5.0
      },
      {
       "file": "impl/src/scan_expr.rs",
@@ -180,7 +196,8 @@
       "cognitive": 48.0,
       "cyclomatic": 58.0,
       "sloc": 73.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 3.0
      },
      {
       "file": "impl/src/expand.rs",
@@ -189,7 +206,8 @@
       "cognitive": 35.0,
       "cyclomatic": 27.0,
       "sloc": 190.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "impl/src/valid.rs",
@@ -198,7 +216,8 @@
       "cognitive": 29.0,
       "cyclomatic": 17.0,
       "sloc": 72.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 8.0
      },
      {
       "file": "impl/src/expand.rs",
@@ -207,7 +226,8 @@
       "cognitive": 23.0,
       "cyclomatic": 15.0,
       "sloc": 90.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "impl/src/generics.rs",
@@ -216,7 +236,8 @@
       "cognitive": 22.0,
       "cyclomatic": 9.0,
       "sloc": 21.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 0.0
      },
      {
       "file": "impl/src/expand.rs",
@@ -225,7 +246,8 @@
       "cognitive": 21.0,
       "cyclomatic": 10.0,
       "sloc": 32.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "impl/src/attr.rs",
@@ -234,7 +256,8 @@
       "cognitive": 18.0,
       "cyclomatic": 18.0,
       "sloc": 71.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "impl/src/attr.rs",
@@ -243,7 +266,8 @@
       "cognitive": 18.0,
       "cyclomatic": 17.0,
       "sloc": 64.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 6.0
      },
      {
       "file": "impl/src/attr.rs",
@@ -252,7 +276,8 @@
       "cognitive": 18.0,
       "cyclomatic": 14.0,
       "sloc": 54.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 4.0
      },
      {
       "file": "impl/src/expand.rs",
@@ -261,7 +286,8 @@
       "cognitive": 18.0,
       "cyclomatic": 6.0,
       "sloc": 38.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "impl/src/fmt.rs",
@@ -270,7 +296,8 @@
       "cognitive": 16.0,
       "cyclomatic": 14.0,
       "sloc": 38.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "impl/src/expand.rs",
@@ -279,7 +306,426 @@
       "cognitive": 13.0,
       "cyclomatic": 9.0,
       "sloc": 51.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "impl/src/scan_expr.rs",
+      "line": 192,
+      "name": "scan_expr",
+      "cognitive": 48.0,
+      "cyclomatic": 58.0,
+      "sloc": 73.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "impl/src/attr.rs",
+      "line": 196,
+      "name": "parse_token_expr",
+      "cognitive": 52.0,
+      "cyclomatic": 52.0,
+      "sloc": 118.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "impl/src/expand.rs",
+      "line": 222,
+      "name": "impl_enum",
+      "cognitive": 75.0,
+      "cyclomatic": 45.0,
+      "sloc": 282.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "impl/src/fmt.rs",
+      "line": 16,
+      "name": "expand_shorthand",
+      "cognitive": 51.0,
+      "cyclomatic": 42.0,
+      "sloc": 148.0,
+      "nargs": 3.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "impl/src/expand.rs",
+      "line": 31,
+      "name": "impl_struct",
+      "cognitive": 35.0,
+      "cyclomatic": 27.0,
+      "sloc": 190.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "impl/src/attr.rs",
+      "line": 124,
+      "name": "parse_error_attribute",
+      "cognitive": 18.0,
+      "cyclomatic": 18.0,
+      "sloc": 71.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "impl/src/attr.rs",
+      "line": 130,
+      "name": "<anonymous>",
+      "cognitive": 18.0,
+      "cyclomatic": 17.0,
+      "sloc": 64.0,
+      "nargs": 0.0,
+      "nexits": 6.0
+     },
+     {
+      "file": "impl/src/valid.rs",
+      "line": 151,
+      "name": "check_field_attrs",
+      "cognitive": 29.0,
+      "cyclomatic": 17.0,
+      "sloc": 72.0,
+      "nargs": 1.0,
+      "nexits": 8.0
+     },
+     {
+      "file": "impl/src/expand.rs",
+      "line": 281,
+      "name": "<anonymous>",
+      "cognitive": 23.0,
+      "cyclomatic": 15.0,
+      "sloc": 90.0,
+      "nargs": 0.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "impl/src/fmt.rs",
+      "line": 192,
+      "name": "try_explicit_named_args",
+      "cognitive": 16.0,
+      "cyclomatic": 14.0,
+      "sloc": 38.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "impl/src/expand.rs",
+      "line": 222,
+      "name": "impl_enum",
+      "cognitive": 75.0,
+      "cyclomatic": 45.0,
+      "sloc": 282.0,
+      "nargs": 1.0,
+      "nexits": 1.0,
+      "effort": 440454.9
+     },
+     {
+      "file": "impl/src/fmt.rs",
+      "line": 16,
+      "name": "expand_shorthand",
+      "cognitive": 51.0,
+      "cyclomatic": 42.0,
+      "sloc": 148.0,
+      "nargs": 3.0,
+      "nexits": 5.0,
+      "effort": 274245.5
+     },
+     {
+      "file": "impl/src/attr.rs",
+      "line": 196,
+      "name": "parse_token_expr",
+      "cognitive": 52.0,
+      "cyclomatic": 52.0,
+      "sloc": 118.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 248255.5
+     },
+     {
+      "file": "impl/src/expand.rs",
+      "line": 31,
+      "name": "impl_struct",
+      "cognitive": 35.0,
+      "cyclomatic": 27.0,
+      "sloc": 190.0,
+      "nargs": 1.0,
+      "nexits": 1.0,
+      "effort": 210365.7
+     },
+     {
+      "file": "impl/src/scan_expr.rs",
+      "line": 192,
+      "name": "scan_expr",
+      "cognitive": 48.0,
+      "cyclomatic": 58.0,
+      "sloc": 73.0,
+      "nargs": 1.0,
+      "nexits": 3.0,
+      "effort": 153198.2
+     },
+     {
+      "file": "impl/src/valid.rs",
+      "line": 151,
+      "name": "check_field_attrs",
+      "cognitive": 29.0,
+      "cyclomatic": 17.0,
+      "sloc": 72.0,
+      "nargs": 1.0,
+      "nexits": 8.0,
+      "effort": 71443.7
+     },
+     {
+      "file": "impl/src/expand.rs",
+      "line": 281,
+      "name": "<anonymous>",
+      "cognitive": 23.0,
+      "cyclomatic": 15.0,
+      "sloc": 90.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 66208.2
+     },
+     {
+      "file": "impl/src/attr.rs",
+      "line": 124,
+      "name": "parse_error_attribute",
+      "cognitive": 18.0,
+      "cyclomatic": 18.0,
+      "sloc": 71.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 52685.4
+     },
+     {
+      "file": "impl/src/attr.rs",
+      "line": 69,
+      "name": "get",
+      "cognitive": 18.0,
+      "cyclomatic": 14.0,
+      "sloc": 54.0,
+      "nargs": 1.0,
+      "nexits": 4.0,
+      "effort": 44354.2
+     },
+     {
+      "file": "impl/src/attr.rs",
+      "line": 130,
+      "name": "<anonymous>",
+      "cognitive": 18.0,
+      "cyclomatic": 17.0,
+      "sloc": 64.0,
+      "nargs": 0.0,
+      "nexits": 6.0,
+      "effort": 34723.8
+     }
+    ],
+    "args": [
+     {
+      "file": "impl/src/fmt.rs",
+      "line": 16,
+      "name": "expand_shorthand",
+      "cognitive": 51.0,
+      "cyclomatic": 42.0,
+      "sloc": 148.0,
+      "nargs": 3.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "impl/src/generics.rs",
+      "line": 26,
+      "name": "crawl",
+      "cognitive": 22.0,
+      "cyclomatic": 9.0,
+      "sloc": 21.0,
+      "nargs": 3.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "impl/src/generics.rs",
+      "line": 61,
+      "name": "insert",
+      "cognitive": 2.0,
+      "cyclomatic": 3.0,
+      "sloc": 12.0,
+      "nargs": 3.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "impl/src/ast.rs",
+      "line": 139,
+      "name": "from_syn",
+      "cognitive": 1.0,
+      "cyclomatic": 4.0,
+      "sloc": 15.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "impl/src/expand.rs",
+      "line": 538,
+      "name": "from_initializer",
+      "cognitive": 5.0,
+      "cyclomatic": 4.0,
+      "sloc": 28.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/display.rs",
+      "line": 76,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/var.rs",
+      "line": 6,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/provide.rs",
+      "line": 13,
+      "name": "thiserror_provide",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "build/probe.rs",
+      "line": 15,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "build/probe.rs",
+      "line": 21,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "impl/src/valid.rs",
+      "line": 151,
+      "name": "check_field_attrs",
+      "cognitive": 29.0,
+      "cyclomatic": 17.0,
+      "sloc": 72.0,
+      "nargs": 1.0,
+      "nexits": 8.0
+     },
+     {
+      "file": "impl/src/valid.rs",
+      "line": 109,
+      "name": "check_non_field_attrs",
+      "cognitive": 9.0,
+      "cyclomatic": 8.0,
+      "sloc": 41.0,
+      "nargs": 1.0,
+      "nexits": 7.0
+     },
+     {
+      "file": "impl/src/attr.rs",
+      "line": 130,
+      "name": "<anonymous>",
+      "cognitive": 18.0,
+      "cyclomatic": 17.0,
+      "sloc": 64.0,
+      "nargs": 0.0,
+      "nexits": 6.0
+     },
+     {
+      "file": "impl/src/fmt.rs",
+      "line": 16,
+      "name": "expand_shorthand",
+      "cognitive": 51.0,
+      "cyclomatic": 42.0,
+      "sloc": 148.0,
+      "nargs": 3.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "impl/src/expand.rs",
+      "line": 576,
+      "name": "type_parameter_of_option",
+      "cognitive": 5.0,
+      "cyclomatic": 9.0,
+      "sloc": 25.0,
+      "nargs": 1.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "impl/src/attr.rs",
+      "line": 69,
+      "name": "get",
+      "cognitive": 18.0,
+      "cyclomatic": 14.0,
+      "sloc": 54.0,
+      "nargs": 1.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "impl/src/valid.rs",
+      "line": 15,
+      "name": "validate",
+      "cognitive": 7.0,
+      "cyclomatic": 10.0,
+      "sloc": 28.0,
+      "nargs": 1.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "impl/src/valid.rs",
+      "line": 224,
+      "name": "contains_non_static_lifetime",
+      "cognitive": 8.0,
+      "cyclomatic": 13.0,
+      "sloc": 25.0,
+      "nargs": 1.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "impl/src/fmt.rs",
+      "line": 172,
+      "name": "explicit_named_args",
+      "cognitive": 2.0,
+      "cyclomatic": 3.0,
+      "sloc": 19.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "impl/src/prop.rs",
+      "line": 97,
+      "name": "source_field",
+      "cognitive": 7.0,
+      "cyclomatic": 8.0,
+      "sloc": 14.0,
+      "nargs": 1.0,
+      "nexits": 3.0
      }
     ],
     "low_mi_files": [
@@ -445,7 +891,7 @@
     "machete": [],
     "udeps": []
    },
-   "seconds": 4.9
+   "seconds": 5.1
   },
   "clippy": {
    "status": "ok",
@@ -634,7 +1080,7 @@
      }
     ]
    },
-   "seconds": 4.6
+   "seconds": 4.5
   },
   "modules": {
    "status": "ok",
@@ -729,7 +1175,7 @@
     ],
     "failures": []
    },
-   "seconds": 7.2
+   "seconds": 17.3
   },
   "llvm_lines": {
    "status": "ok",
@@ -840,7 +1286,7 @@
     ],
     "failures": []
    },
-   "seconds": 6.1
+   "seconds": 6.5
   },
   "geiger": {
    "status": "ok",
@@ -885,7 +1331,7 @@
     ],
     "failures": []
    },
-   "seconds": 8.7
+   "seconds": 9.8
   }
  },
  "commit": "aa7e8161d55acd7792f4e3d1d9b1b3052134dfaf",
@@ -895,7 +1341,7 @@
   "thiserror",
   "thiserror-impl"
  ],
- "duration_s": 33.4,
+ "duration_s": 45.0,
  "summary": {
   "kloc": 3.0,
   "clippy_per_kloc": 9.44,
@@ -905,13 +1351,32 @@
   "type_complexity": 0,
   "too_many_lines": 4,
   "cognitive_complexity": 1,
-  "cognitive_p90": 15.1,
+  "cyclomatic_mean": 5.3,
   "cyclomatic_p90": 10.0,
+  "cyclomatic_p99": 49.69,
+  "cyclomatic_max": 58.0,
+  "fns_cyclomatic_over_pct": 8.96,
+  "cognitive_mean": 4.84,
+  "cognitive_p90": 15.1,
+  "cognitive_p99": 51.67,
   "cognitive_max": 75.0,
   "fns_cognitive_over_pct": 10.45,
-  "mi_mean": 28.9,
-  "files_low_mi": 7,
   "max_nesting": 6,
+  "worst_fn": "impl_enum (impl/src/expand.rs:222)",
+  "mi_mean": 28.9,
+  "mi_min": 0.0,
+  "files_low_mi": 7,
+  "fns_low_mi": 1,
+  "halstead_bugs_per_kloc": 5.59,
+  "halstead_volume_p90": 883.11,
+  "halstead_difficulty_p90": 21.92,
+  "halstead_effort_p90": 17579.74,
+  "nargs_mean": 1.07,
+  "nargs_max": 3.0,
+  "fns_many_args": 0,
+  "nexits_mean": 1.07,
+  "nexits_max": 8.0,
+  "fns_many_exits": 3,
   "llvm_lines_per_kloc": 21377.49,
   "copies_per_fn": 1.91,
   "own_max_copies": 4,
@@ -934,6 +1399,7 @@
   "geiger_own_unsafe": 0,
   "geiger_deps_unsafe": 114,
   "hotspot_files": 0,
+  "top_hotspot": "impl/src/expand.rs (4\u00d7 churn)",
   "hidden_coupling": 0,
   "commits_1y": 10
  },

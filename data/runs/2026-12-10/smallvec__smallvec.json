@@ -6,7 +6,7 @@
  "crates": [
   "smallvec"
  ],
- "ran_at": "2026-12-10T04:54:13Z",
+ "ran_at": "2026-12-10T05:06:46Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -189,11 +189,24 @@
     "fns_cognitive_over": 0,
     "fns_cyclomatic_over": 1,
     "fns_cognitive_over_pct": 0.0,
+    "fns_cyclomatic_over_pct": 0.36,
+    "nargs_mean": 1.31,
+    "nargs_max": 5.0,
     "fns_many_args": 0,
+    "nexits_mean": 0.76,
+    "nexits_max": 3.0,
+    "fns_many_exits": 0,
     "mi_mean": 35.79,
+    "mi_min": 0.0,
+    "mi_p10": 9.28,
     "files_low_mi": 6,
+    "fns_low_mi": 0,
     "halstead_bugs": 14.1,
-    "halstead_effort_p90": 6759.74
+    "halstead_volume_p90": 403.35,
+    "halstead_difficulty_p90": 19.26,
+    "halstead_effort_p90": 6759.74,
+    "halstead_effort_max": 42090,
+    "worst_fn": "new (src/newrange.rs:14)"
    },
    "top": {
     "cognitive": [
@@ -204,7 +217,8 @@
       "cognitive": 9.0,
       "cyclomatic": 11.0,
       "sloc": 43.0,
-      "nargs": 5.0
+      "nargs": 5.0,
+      "nexits": 1.0
      },
      {
       "file": "src/lib.rs",
@@ -213,7 +227,8 @@
       "cognitive": 8.0,
       "cyclomatic": 6.0,
       "sloc": 51.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 3.0
      },
      {
       "file": "src/lib.rs",
@@ -222,7 +237,8 @@
       "cognitive": 7.0,
       "cyclomatic": 7.0,
       "sloc": 64.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 2.0
      },
      {
       "file": "src/lib.rs",
@@ -231,7 +247,8 @@
       "cognitive": 7.0,
       "cyclomatic": 5.0,
       "sloc": 28.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/rawsmallvec.rs",
@@ -240,7 +257,8 @@
       "cognitive": 6.0,
       "cyclomatic": 10.0,
       "sloc": 61.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 2.0
      },
      {
       "file": "src/iterators/splice.rs",
@@ -249,7 +267,8 @@
       "cognitive": 6.0,
       "cyclomatic": 6.0,
       "sloc": 28.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 3.0
      },
      {
       "file": "src/lib.rs",
@@ -258,7 +277,8 @@
       "cognitive": 5.0,
       "cyclomatic": 5.0,
       "sloc": 41.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/conversions.rs",
@@ -267,7 +287,8 @@
       "cognitive": 4.0,
       "cyclomatic": 4.0,
       "sloc": 58.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 2.0
      },
      {
       "file": "src/iterators/extractif.rs",
@@ -276,7 +297,8 @@
       "cognitive": 4.0,
       "cyclomatic": 4.0,
       "sloc": 23.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 2.0
      },
      {
       "file": "src/lib.rs",
@@ -285,7 +307,8 @@
       "cognitive": 3.0,
       "cyclomatic": 4.0,
       "sloc": 36.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/rawsmallvec.rs",
@@ -294,7 +317,8 @@
       "cognitive": 3.0,
       "cyclomatic": 3.0,
       "sloc": 9.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/locatedlength.rs",
@@ -303,7 +327,8 @@
       "cognitive": 3.0,
       "cyclomatic": 3.0,
       "sloc": 7.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 0.0
      },
      {
       "file": "src/conversions.rs",
@@ -312,7 +337,8 @@
       "cognitive": 3.0,
       "cyclomatic": 3.0,
       "sloc": 12.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/lib.rs",
@@ -321,7 +347,8 @@
       "cognitive": 3.0,
       "cyclomatic": 3.0,
       "sloc": 31.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/lib.rs",
@@ -330,7 +357,426 @@
       "cognitive": 3.0,
       "cyclomatic": 3.0,
       "sloc": 19.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 0.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "src/newrange.rs",
+      "line": 14,
+      "name": "new",
+      "cognitive": 9.0,
+      "cyclomatic": 11.0,
+      "sloc": 43.0,
+      "nargs": 5.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/rawsmallvec.rs",
+      "line": 143,
+      "name": "try_grow_raw",
+      "cognitive": 6.0,
+      "cyclomatic": 10.0,
+      "sloc": 61.0,
+      "nargs": 4.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 1000,
+      "name": "retain_mut",
+      "cognitive": 7.0,
+      "cyclomatic": 7.0,
+      "sloc": 64.0,
+      "nargs": 2.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/serde.rs",
+      "line": 69,
+      "name": "visit_seq",
+      "cognitive": 2.0,
+      "cyclomatic": 6.0,
+      "sloc": 16.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/comparisons.rs",
+      "line": 433,
+      "name": "equivalent",
+      "cognitive": 2.0,
+      "cyclomatic": 6.0,
+      "sloc": 16.0,
+      "nargs": 2.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/comparisons.rs",
+      "line": 455,
+      "name": "equivalent",
+      "cognitive": 2.0,
+      "cyclomatic": 6.0,
+      "sloc": 16.0,
+      "nargs": 2.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/borsh.rs",
+      "line": 34,
+      "name": "serialize",
+      "cognitive": 2.0,
+      "cyclomatic": 6.0,
+      "sloc": 16.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 621,
+      "name": "try_grow",
+      "cognitive": 8.0,
+      "cyclomatic": 6.0,
+      "sloc": 51.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/iterators/splice.rs",
+      "line": 62,
+      "name": "drop",
+      "cognitive": 6.0,
+      "cyclomatic": 6.0,
+      "sloc": 28.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/borsh.rs",
+      "line": 56,
+      "name": "deserialize_reader",
+      "cognitive": 0.0,
+      "cyclomatic": 5.0,
+      "sloc": 9.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "src/lib.rs",
+      "line": 1000,
+      "name": "retain_mut",
+      "cognitive": 7.0,
+      "cyclomatic": 7.0,
+      "sloc": 64.0,
+      "nargs": 2.0,
+      "nexits": 2.0,
+      "effort": 42089.8
+     },
+     {
+      "file": "src/rawsmallvec.rs",
+      "line": 143,
+      "name": "try_grow_raw",
+      "cognitive": 6.0,
+      "cyclomatic": 10.0,
+      "sloc": 61.0,
+      "nargs": 4.0,
+      "nexits": 2.0,
+      "effort": 26251.1
+     },
+     {
+      "file": "src/iterators/splice.rs",
+      "line": 62,
+      "name": "drop",
+      "cognitive": 6.0,
+      "cyclomatic": 6.0,
+      "sloc": 28.0,
+      "nargs": 1.0,
+      "nexits": 3.0,
+      "effort": 24860.1
+     },
+     {
+      "file": "src/newrange.rs",
+      "line": 14,
+      "name": "new",
+      "cognitive": 9.0,
+      "cyclomatic": 11.0,
+      "sloc": 43.0,
+      "nargs": 5.0,
+      "nexits": 1.0,
+      "effort": 22729.2
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 1081,
+      "name": "dedup_by",
+      "cognitive": 7.0,
+      "cyclomatic": 5.0,
+      "sloc": 28.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 22661.1
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 291,
+      "name": "from",
+      "cognitive": 4.0,
+      "cyclomatic": 4.0,
+      "sloc": 58.0,
+      "nargs": 1.0,
+      "nexits": 2.0,
+      "effort": 19341.7
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 621,
+      "name": "try_grow",
+      "cognitive": 8.0,
+      "cyclomatic": 6.0,
+      "sloc": 51.0,
+      "nargs": 2.0,
+      "nexits": 3.0,
+      "effort": 17103.3
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 891,
+      "name": "insert_mut",
+      "cognitive": 2.0,
+      "cyclomatic": 4.0,
+      "sloc": 47.0,
+      "nargs": 5.0,
+      "nexits": 1.0,
+      "effort": 15073.3
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 762,
+      "name": "shrink_to",
+      "cognitive": 5.0,
+      "cyclomatic": 5.0,
+      "sloc": 41.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 14973.0
+     },
+     {
+      "file": "src/iterators/drain.rs",
+      "line": 95,
+      "name": "drop",
+      "cognitive": 2.0,
+      "cyclomatic": 3.0,
+      "sloc": 53.0,
+      "nargs": 1.0,
+      "nexits": 2.0,
+      "effort": 14354.3
+     }
+    ],
+    "args": [
+     {
+      "file": "src/newrange.rs",
+      "line": 14,
+      "name": "new",
+      "cognitive": 9.0,
+      "cyclomatic": 11.0,
+      "sloc": 43.0,
+      "nargs": 5.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 891,
+      "name": "insert_mut",
+      "cognitive": 2.0,
+      "cyclomatic": 4.0,
+      "sloc": 47.0,
+      "nargs": 5.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/rawsmallvec.rs",
+      "line": 143,
+      "name": "try_grow_raw",
+      "cognitive": 6.0,
+      "cyclomatic": 10.0,
+      "sloc": 61.0,
+      "nargs": 4.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 820,
+      "name": "swap_remove",
+      "cognitive": 1.0,
+      "cyclomatic": 3.0,
+      "sloc": 25.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 859,
+      "name": "remove",
+      "cognitive": 1.0,
+      "cyclomatic": 3.0,
+      "sloc": 24.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/newrange.rs",
+      "line": 18,
+      "name": "assert_failed",
+      "cognitive": 3.0,
+      "cyclomatic": 2.0,
+      "sloc": 7.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 494,
+      "name": "extract_if",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 25.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 522,
+      "name": "splice",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 10.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 886,
+      "name": "insert",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 1.0,
+      "nargs": 3.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 1111,
+      "name": "resize_with",
+      "cognitive": 2.0,
+      "cyclomatic": 3.0,
+      "sloc": 9.0,
+      "nargs": 3.0,
+      "nexits": 0.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "src/lib.rs",
+      "line": 621,
+      "name": "try_grow",
+      "cognitive": 8.0,
+      "cyclomatic": 6.0,
+      "sloc": 51.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/iterators/splice.rs",
+      "line": 62,
+      "name": "drop",
+      "cognitive": 6.0,
+      "cyclomatic": 6.0,
+      "sloc": 28.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/rawsmallvec.rs",
+      "line": 63,
+      "name": "as_ptr_inline",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 12.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/rawsmallvec.rs",
+      "line": 77,
+      "name": "as_mut_ptr_inline",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 9.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/rawsmallvec.rs",
+      "line": 143,
+      "name": "try_grow_raw",
+      "cognitive": 6.0,
+      "cyclomatic": 10.0,
+      "sloc": 61.0,
+      "nargs": 4.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 137,
+      "name": "try_from",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 15.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 179,
+      "name": "try_from",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 19.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 215,
+      "name": "try_from",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 10.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 250,
+      "name": "try_from",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 10.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 277,
+      "name": "try_from",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 10.0,
+      "nargs": 1.0,
+      "nexits": 2.0
      }
     ],
     "low_mi_files": [
@@ -787,7 +1233,7 @@
     ],
     "failures": []
    },
-   "seconds": 8.6
+   "seconds": 8.3
   },
   "llvm_lines": {
    "status": "ok",
@@ -893,7 +1339,7 @@
     ],
     "failures": []
    },
-   "seconds": 0.9
+   "seconds": 1.0
   }
  },
  "commit": "ed7571fc4f3c71aa6a3285886533f9767c2b8c3a",
@@ -902,7 +1348,7 @@
  "analyzed_crates": [
   "smallvec"
  ],
- "duration_s": 12.7,
+ "duration_s": 12.6,
  "summary": {
   "kloc": 4.6,
   "clippy_per_kloc": 22.18,
@@ -912,13 +1358,32 @@
   "type_complexity": 0,
   "too_many_lines": 0,
   "cognitive_complexity": 0,
-  "cognitive_p90": 2.0,
+  "cyclomatic_mean": 1.72,
   "cyclomatic_p90": 3.0,
+  "cyclomatic_p99": 6.27,
+  "cyclomatic_max": 11.0,
+  "fns_cyclomatic_over_pct": 0.36,
+  "cognitive_mean": 0.65,
+  "cognitive_p90": 2.0,
+  "cognitive_p99": 7.0,
   "cognitive_max": 9.0,
   "fns_cognitive_over_pct": 0.0,
-  "mi_mean": 35.79,
-  "files_low_mi": 6,
   "max_nesting": 3,
+  "worst_fn": "new (src/newrange.rs:14)",
+  "mi_mean": 35.79,
+  "mi_min": 0.0,
+  "files_low_mi": 6,
+  "fns_low_mi": 0,
+  "halstead_bugs_per_kloc": 3.1,
+  "halstead_volume_p90": 403.35,
+  "halstead_difficulty_p90": 19.26,
+  "halstead_effort_p90": 6759.74,
+  "nargs_mean": 1.31,
+  "nargs_max": 5.0,
+  "fns_many_args": 0,
+  "nexits_mean": 0.76,
+  "nexits_max": 3.0,
+  "fns_many_exits": 0,
   "llvm_lines_per_kloc": 98.38,
   "copies_per_fn": 1.26,
   "own_max_copies": 1,
@@ -941,6 +1406,7 @@
   "geiger_own_unsafe": 808,
   "geiger_deps_unsafe": 0,
   "hotspot_files": 3,
+  "top_hotspot": "src/lib.rs (130\u00d7 churn)",
   "hidden_coupling": 49,
   "commits_1y": 160
  },

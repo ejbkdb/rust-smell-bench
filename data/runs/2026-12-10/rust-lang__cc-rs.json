@@ -6,7 +6,7 @@
  "crates": [
   "cc"
  ],
- "ran_at": "2026-12-10T04:54:08Z",
+ "ran_at": "2026-12-10T05:06:41Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -289,11 +289,24 @@
     "fns_cognitive_over": 16,
     "fns_cyclomatic_over": 49,
     "fns_cognitive_over_pct": 1.73,
+    "fns_cyclomatic_over_pct": 5.29,
+    "nargs_mean": 1.05,
+    "nargs_max": 19.0,
     "fns_many_args": 1,
+    "nexits_mean": 0.71,
+    "nexits_max": 7.0,
+    "fns_many_exits": 1,
     "mi_mean": 29.13,
+    "mi_min": 0.0,
+    "mi_p10": 0.0,
     "files_low_mi": 16,
+    "fns_low_mi": 7,
     "halstead_bugs": 66.5,
-    "halstead_effort_p90": 10127.65
+    "halstead_volume_p90": 627.3,
+    "halstead_difficulty_p90": 17.22,
+    "halstead_effort_p90": 10127.65,
+    "halstead_effort_max": 454127,
+    "worst_fn": "add_default_flags (src/lib.rs:3209)"
    },
    "top": {
     "cognitive": [
@@ -304,7 +317,8 @@
       "cognitive": 174.0,
       "cyclomatic": 129.0,
       "sloc": 498.0,
-      "nargs": 5.0
+      "nargs": 5.0,
+      "nexits": 2.0
      },
      {
       "file": "src/lib.rs",
@@ -313,7 +327,8 @@
       "cognitive": 108.0,
       "cyclomatic": 76.0,
       "sloc": 298.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 4.0
      },
      {
       "file": "src/flags.rs",
@@ -322,7 +337,8 @@
       "cognitive": 79.0,
       "cyclomatic": 47.0,
       "sloc": 199.0,
-      "nargs": 5.0
+      "nargs": 5.0,
+      "nexits": 0.0
      },
      {
       "file": "src/lib.rs",
@@ -331,7 +347,8 @@
       "cognitive": 59.0,
       "cyclomatic": 47.0,
       "sloc": 170.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 2.0
      },
      {
       "file": "src/lib.rs",
@@ -340,7 +357,8 @@
       "cognitive": 47.0,
       "cyclomatic": 42.0,
       "sloc": 182.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/lib.rs",
@@ -349,7 +367,8 @@
       "cognitive": 42.0,
       "cyclomatic": 40.0,
       "sloc": 166.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 2.0
      },
      {
       "file": "src/lib.rs",
@@ -358,7 +377,8 @@
       "cognitive": 38.0,
       "cyclomatic": 27.0,
       "sloc": 86.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 2.0
      },
      {
       "file": "src/lib.rs",
@@ -367,7 +387,8 @@
       "cognitive": 37.0,
       "cyclomatic": 29.0,
       "sloc": 89.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/lib.rs",
@@ -376,7 +397,8 @@
       "cognitive": 27.0,
       "cyclomatic": 45.0,
       "sloc": 156.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 2.0
      },
      {
       "file": "src/tool.rs",
@@ -385,7 +407,8 @@
       "cognitive": 23.0,
       "cyclomatic": 37.0,
       "sloc": 203.0,
-      "nargs": 19.0
+      "nargs": 19.0,
+      "nexits": 1.0
      },
      {
       "file": "src/command_helpers.rs",
@@ -394,7 +417,8 @@
       "cognitive": 23.0,
       "cyclomatic": 26.0,
       "sloc": 94.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 2.0
      },
      {
       "file": "src/bin/cc-shim.rs",
@@ -403,7 +427,8 @@
       "cognitive": 20.0,
       "cyclomatic": 20.0,
       "sloc": 88.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 7.0
      },
      {
       "file": "src/target/parser.rs",
@@ -412,7 +437,8 @@
       "cognitive": 18.0,
       "cyclomatic": 49.0,
       "sloc": 206.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 5.0
      },
      {
       "file": "src/lib.rs",
@@ -421,7 +447,8 @@
       "cognitive": 18.0,
       "cyclomatic": 21.0,
       "sloc": 161.0,
-      "nargs": 5.0
+      "nargs": 5.0,
+      "nexits": 3.0
      },
      {
       "file": "src/parallel/command_runner.rs",
@@ -430,7 +457,426 @@
       "cognitive": 17.0,
       "cyclomatic": 20.0,
       "sloc": 131.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "src/lib.rs",
+      "line": 3209,
+      "name": "add_default_flags",
+      "cognitive": 174.0,
+      "cyclomatic": 129.0,
+      "sloc": 498.0,
+      "nargs": 5.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 4534,
+      "name": "get_base_compiler",
+      "cognitive": 108.0,
+      "cyclomatic": 76.0,
+      "sloc": 298.0,
+      "nargs": 1.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/target/parser.rs",
+      "line": 280,
+      "name": "from_rustc_target",
+      "cognitive": 18.0,
+      "cyclomatic": 49.0,
+      "sloc": 206.0,
+      "nargs": 1.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/flags.rs",
+      "line": 310,
+      "name": "cc_flags",
+      "cognitive": 79.0,
+      "cyclomatic": 47.0,
+      "sloc": 199.0,
+      "nargs": 5.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 2407,
+      "name": "emit_link_directives_for",
+      "cognitive": 59.0,
+      "cyclomatic": 47.0,
+      "sloc": 170.0,
+      "nargs": 3.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 4113,
+      "name": "assemble",
+      "cognitive": 27.0,
+      "cyclomatic": 45.0,
+      "sloc": 156.0,
+      "nargs": 4.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 2998,
+      "name": "try_get_compiler",
+      "cognitive": 47.0,
+      "cyclomatic": 42.0,
+      "sloc": 182.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/target/llvm.rs",
+      "line": 17,
+      "name": "llvm_target",
+      "cognitive": 12.0,
+      "cyclomatic": 42.0,
+      "sloc": 99.0,
+      "nargs": 3.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 5137,
+      "name": "get_base_archiver_variant",
+      "cognitive": 42.0,
+      "cyclomatic": 40.0,
+      "sloc": 166.0,
+      "nargs": 3.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/tool.rs",
+      "line": 208,
+      "name": "with_args",
+      "cognitive": 23.0,
+      "cyclomatic": 37.0,
+      "sloc": 203.0,
+      "nargs": 19.0,
+      "nexits": 1.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "src/lib.rs",
+      "line": 3209,
+      "name": "add_default_flags",
+      "cognitive": 174.0,
+      "cyclomatic": 129.0,
+      "sloc": 498.0,
+      "nargs": 5.0,
+      "nexits": 2.0,
+      "effort": 454126.6
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 4534,
+      "name": "get_base_compiler",
+      "cognitive": 108.0,
+      "cyclomatic": 76.0,
+      "sloc": 298.0,
+      "nargs": 1.0,
+      "nexits": 4.0,
+      "effort": 336101.2
+     },
+     {
+      "file": "src/tool.rs",
+      "line": 208,
+      "name": "with_args",
+      "cognitive": 23.0,
+      "cyclomatic": 37.0,
+      "sloc": 203.0,
+      "nargs": 19.0,
+      "nexits": 1.0,
+      "effort": 242340.2
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 4113,
+      "name": "assemble",
+      "cognitive": 27.0,
+      "cyclomatic": 45.0,
+      "sloc": 156.0,
+      "nargs": 4.0,
+      "nexits": 2.0,
+      "effort": 191268.1
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 2998,
+      "name": "try_get_compiler",
+      "cognitive": 47.0,
+      "cyclomatic": 42.0,
+      "sloc": 182.0,
+      "nargs": 1.0,
+      "nexits": 1.0,
+      "effort": 187473.6
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 5137,
+      "name": "get_base_archiver_variant",
+      "cognitive": 42.0,
+      "cyclomatic": 40.0,
+      "sloc": 166.0,
+      "nargs": 3.0,
+      "nexits": 2.0,
+      "effort": 160482.2
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 2407,
+      "name": "emit_link_directives_for",
+      "cognitive": 59.0,
+      "cyclomatic": 47.0,
+      "sloc": 170.0,
+      "nargs": 3.0,
+      "nexits": 2.0,
+      "effort": 146252.6
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 2222,
+      "name": "is_flag_supported_inner",
+      "cognitive": 18.0,
+      "cyclomatic": 21.0,
+      "sloc": 161.0,
+      "nargs": 5.0,
+      "nexits": 3.0,
+      "effort": 135606.9
+     },
+     {
+      "file": "src/flags.rs",
+      "line": 310,
+      "name": "cc_flags",
+      "cognitive": 79.0,
+      "cyclomatic": 47.0,
+      "sloc": 199.0,
+      "nargs": 5.0,
+      "nexits": 0.0,
+      "effort": 133588.8
+     },
+     {
+      "file": "src/command_helpers.rs",
+      "line": 212,
+      "name": "forward_available",
+      "cognitive": 23.0,
+      "cyclomatic": 26.0,
+      "sloc": 94.0,
+      "nargs": 2.0,
+      "nexits": 2.0,
+      "effort": 115260.9
+     }
+    ],
+    "args": [
+     {
+      "file": "src/tool.rs",
+      "line": 208,
+      "name": "with_args",
+      "cognitive": 23.0,
+      "cyclomatic": 37.0,
+      "sloc": 203.0,
+      "nargs": 19.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/flags.rs",
+      "line": 140,
+      "name": "set_rustc_flag",
+      "cognitive": 12.0,
+      "cyclomatic": 37.0,
+      "sloc": 113.0,
+      "nargs": 7.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/compile_commands.rs",
+      "line": 250,
+      "name": "write_json_field",
+      "cognitive": 9.0,
+      "cyclomatic": 11.0,
+      "sloc": 21.0,
+      "nargs": 6.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 4291,
+      "name": "assemble_progressive",
+      "cognitive": 14.0,
+      "cyclomatic": 16.0,
+      "sloc": 94.0,
+      "nargs": 6.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/tool.rs",
+      "line": 171,
+      "name": "new",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 16.0,
+      "nargs": 5.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/tool.rs",
+      "line": 234,
+      "name": "guess_family_from_stdout",
+      "cognitive": 5.0,
+      "cyclomatic": 8.0,
+      "sloc": 54.0,
+      "nargs": 5.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/tool.rs",
+      "line": 289,
+      "name": "detect_family_inner",
+      "cognitive": 6.0,
+      "cyclomatic": 7.0,
+      "sloc": 56.0,
+      "nargs": 5.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/flags.rs",
+      "line": 310,
+      "name": "cc_flags",
+      "cognitive": 79.0,
+      "cyclomatic": 47.0,
+      "sloc": 199.0,
+      "nargs": 5.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 2222,
+      "name": "is_flag_supported_inner",
+      "cognitive": 18.0,
+      "cyclomatic": 21.0,
+      "sloc": 161.0,
+      "nargs": 5.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 2876,
+      "name": "add_compile_source_arg",
+      "cognitive": 4.0,
+      "cyclomatic": 6.0,
+      "sloc": 30.0,
+      "nargs": 5.0,
+      "nexits": 1.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "src/bin/cc-shim.rs",
+      "line": 110,
+      "name": "main",
+      "cognitive": 20.0,
+      "cyclomatic": 20.0,
+      "sloc": 88.0,
+      "nargs": 0.0,
+      "nexits": 7.0
+     },
+     {
+      "file": "src/tool.rs",
+      "line": 509,
+      "name": "is_duplicate_opt_arg",
+      "cognitive": 8.0,
+      "cyclomatic": 8.0,
+      "sloc": 26.0,
+      "nargs": 2.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 4981,
+      "name": "compiler_uses_libcxx",
+      "cognitive": 6.0,
+      "cyclomatic": 11.0,
+      "sloc": 38.0,
+      "nargs": 2.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/target/llvm.rs",
+      "line": 17,
+      "name": "llvm_target",
+      "cognitive": 12.0,
+      "cyclomatic": 42.0,
+      "sloc": 99.0,
+      "nargs": 3.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/target/parser.rs",
+      "line": 280,
+      "name": "from_rustc_target",
+      "cognitive": 18.0,
+      "cyclomatic": 49.0,
+      "sloc": 206.0,
+      "nargs": 1.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "find-msvc-tools/src/registry.rs",
+      "line": 86,
+      "name": "query_str",
+      "cognitive": 5.0,
+      "cyclomatic": 6.0,
+      "sloc": 70.0,
+      "nargs": 2.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "find-msvc-tools/src/setup_config.rs",
+      "line": 278,
+      "name": "next",
+      "cognitive": 4.0,
+      "cyclomatic": 5.0,
+      "sloc": 16.0,
+      "nargs": 1.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "find-msvc-tools/src/find_tools.rs",
+      "line": 162,
+      "name": "find_tool_with_env",
+      "cognitive": 3.0,
+      "cyclomatic": 8.0,
+      "sloc": 36.0,
+      "nargs": 3.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 4534,
+      "name": "get_base_compiler",
+      "cognitive": 108.0,
+      "cyclomatic": 76.0,
+      "sloc": 298.0,
+      "nargs": 1.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 4859,
+      "name": "env_tool",
+      "cognitive": 6.0,
+      "cyclomatic": 14.0,
+      "sloc": 79.0,
+      "nargs": 2.0,
+      "nexits": 4.0
      }
     ],
     "low_mi_files": [
@@ -650,7 +1096,7 @@
     ],
     "cycles": []
    },
-   "seconds": 0.8
+   "seconds": 0.9
   },
   "unused_deps": {
    "status": "ok",
@@ -992,7 +1438,7 @@
     ],
     "failures": []
    },
-   "seconds": 14.8
+   "seconds": 15.1
   },
   "llvm_lines": {
    "status": "ok",
@@ -1103,7 +1549,7 @@
     ],
     "failures": []
    },
-   "seconds": 3.3
+   "seconds": 3.9
   },
   "geiger": {
    "status": "ok",
@@ -1136,7 +1582,7 @@
     ],
     "failures": []
    },
-   "seconds": 2.5
+   "seconds": 2.3
   }
  },
  "commit": "95487d2c64621f7389e6eab2dc2a252669720c98",
@@ -1145,7 +1591,7 @@
  "analyzed_crates": [
   "cc"
  ],
- "duration_s": 27.1,
+ "duration_s": 27.8,
  "summary": {
   "kloc": 17.0,
   "clippy_per_kloc": 8.05,
@@ -1155,13 +1601,32 @@
   "type_complexity": 0,
   "too_many_lines": 11,
   "cognitive_complexity": 7,
-  "cognitive_p90": 4.0,
+  "cyclomatic_mean": 3.5,
   "cyclomatic_p90": 7.0,
+  "cyclomatic_p99": 37.0,
+  "cyclomatic_max": 129.0,
+  "fns_cyclomatic_over_pct": 5.29,
+  "cognitive_mean": 1.89,
+  "cognitive_p90": 4.0,
+  "cognitive_p99": 23.0,
   "cognitive_max": 174.0,
   "fns_cognitive_over_pct": 1.73,
-  "mi_mean": 29.13,
-  "files_low_mi": 16,
   "max_nesting": 6,
+  "worst_fn": "add_default_flags (src/lib.rs:3209)",
+  "mi_mean": 29.13,
+  "mi_min": 0.0,
+  "files_low_mi": 16,
+  "fns_low_mi": 7,
+  "halstead_bugs_per_kloc": 3.91,
+  "halstead_volume_p90": 627.3,
+  "halstead_difficulty_p90": 17.22,
+  "halstead_effort_p90": 10127.65,
+  "nargs_mean": 1.05,
+  "nargs_max": 19.0,
+  "fns_many_args": 1,
+  "nexits_mean": 0.71,
+  "nexits_max": 7.0,
+  "fns_many_exits": 1,
   "llvm_lines_per_kloc": 6034.03,
   "copies_per_fn": 2.12,
   "own_max_copies": 7,
@@ -1184,6 +1649,7 @@
   "geiger_own_unsafe": 40,
   "geiger_deps_unsafe": 31,
   "hotspot_files": 3,
+  "top_hotspot": "src/lib.rs (98\u00d7 churn)",
   "hidden_coupling": 0,
   "commits_1y": 187
  },

@@ -54,6 +54,7 @@ th { color: var(--ink-2); font-weight: 600; cursor: pointer; user-select: none; 
 th:first-child, td:first-child { text-align: left; position: sticky; left: 0; background: var(--surface); z-index: 1; }
 th .arrow { opacity: .7; }
 td.num { font-variant-numeric: tabular-nums; }
+td.txt { text-align: left; max-width: 340px; overflow: hidden; text-overflow: ellipsis; font-family: ui-monospace, monospace; font-size: 12px; }
 tr.row { cursor: pointer; }
 tr.row:hover td:first-child { text-decoration: underline; }
 tr.row.sel td:first-child { font-weight: 700; }
@@ -122,7 +123,7 @@ footer { color: var(--ink-2); font-size: 12px; margin-top: 24px; }
 <script>
 const $ = (s) => document.querySelector(s);
 const state = { latest: null, history: {}, group: "clippy", sort: { key: "rank", dir: 1 }, metric: null, repo: null };
-const GROUPS = [["clippy", "Clippy"], ["complexity", "Complexity"], ["generics", "Generics"], ["structure", "Structure & coupling"],
+const GROUPS = [["clippy", "Clippy"], ["complexity", "Complexity"], ["maintainability", "Halstead & MI"], ["generics", "Generics"], ["structure", "Structure & coupling"],
   ["smells", "Rust smells"], ["unsafe", "Unsafe"], ["history", "History"]];
 const fmt = (v) => v == null ? "–" : typeof v === "number" ? (Math.abs(v) >= 1000 ? v.toLocaleString(undefined, { maximumFractionDigits: 0 })
   : (+v.toFixed(2)).toString()) : String(v);
@@ -185,6 +186,7 @@ function renderBoard() {
       (r.runner === "local" ? `<span class="stale" title="Produced on a maintainer's machine, not in CI">(local)</span>` : "") + (r.error ? `<span class="stale">(failed)</span>` : "") + "</td>";
     for (const c of cols) {
       const v = r.summary?.[c];
+      if (def(c)?.kind === "text") { html += `<td class="txt" title="${esc(v)}">${esc(v ?? "–")}</td>`; continue; }
       const lvl = c === "kloc" ? null : heatLevel(colVals[c], v, def(c)?.better);
       const style = lvl == null ? "" : `background:var(--h${lvl});${lvl >= 4 ? "color:#fff" : ""}`;
       html += `<td class="num" style="${style}">${fmt(v)}</td>`;
@@ -195,7 +197,7 @@ function renderBoard() {
   $("#board thead").onclick = (e) => {
     const k = e.target.closest("th")?.dataset.k; if (!k) return;
     state.sort = { key: k, dir: state.sort.key === k ? -state.sort.dir : (k === "rank" ? 1 : -1) };
-    if (k !== "rank") { state.metric = k; $("#metric").value = k; renderBars(); }
+    if (k !== "rank" && def(k)?.kind !== "text") { state.metric = k; $("#metric").value = k; renderBars(); }
     renderBoard();
   };
   $("#board tbody").onclick = (e) => {
@@ -279,6 +281,11 @@ function renderTrend() {
 const STATUS = { ok: ["var(--good)", "✓ ok"], partial: ["var(--warning)", "◐ partial"], failed: ["var(--critical)", "✕ failed"], error: ["var(--critical)", "✕ error"] };
 const TOPS = [
   ["complexity", "cognitive", "Most complex functions (cognitive)", (x) => `<code>${esc(x.file)}:${x.line}</code> ${esc(x.name)} · cognitive ${fmt(x.cognitive)}, cyclomatic ${fmt(x.cyclomatic)}`],
+  ["complexity", "cyclomatic", "Highest cyclomatic complexity", (x) => `<code>${esc(x.file)}:${x.line}</code> ${esc(x.name)} · cyclomatic ${fmt(x.cyclomatic)}, cognitive ${fmt(x.cognitive)}`],
+  ["complexity", "effort", "Highest Halstead effort", (x) => `<code>${esc(x.file)}:${x.line}</code> ${esc(x.name)} · effort ${fmt(x.effort)}`],
+  ["complexity", "low_mi_files", "Least maintainable files (MI)", (x) => `<code>${esc(x.file)}</code> · MI ${fmt(x.mi)}, ${fmt(x.sloc)} lines, cognitive ${fmt(x.cognitive)}`],
+  ["complexity", "args", "Most arguments", (x) => `<code>${esc(x.file)}:${x.line}</code> ${esc(x.name)} · ${fmt(x.nargs)} args`],
+  ["complexity", "exits", "Most exit points", (x) => `<code>${esc(x.file)}:${x.line}</code> ${esc(x.name)} · ${fmt(x.nexits)} exits`],
   ["history", "hotspots", "Churn × complexity hotspots", (x) => `<code>${esc(x.file)}</code> · ${x.churn} commits × ${fmt(x.complexity)} = ${fmt(x.score)}`],
   ["history", "coupling", "Hidden coupling (change together, unrelated modules)", (x) => `<code>${esc(x.a)}</code> ⇄ <code>${esc(x.b)}</code> · ${x.together}× (${Math.round(x.confidence * 100)}%)`],
   ["clippy", "lints", "Top clippy lints", (x) => `${esc(x.lint)} <span class="muted">(${esc(x.group)})</span> · ${x.count}`],
@@ -343,7 +350,7 @@ async function boot() {
     `<a href="https://github.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1] || ""}">source</a>`;
   const t = L.tools || {};
   $("#footer").textContent = "Tools: " + Object.entries(t).filter(([, v]) => v).map(([k, v]) => `${k} ${String(v).replace(/^\S+ /, "")}`).join(" · ");
-  const opts = (sel) => metricDefs().filter((m) => m.key !== "kloc").map((m) =>
+  const opts = (sel) => metricDefs().filter((m) => m.key !== "kloc" && m.kind !== "text").map((m) =>
     `<option value="${m.key}"${m.key === sel ? " selected" : ""}>${esc(m.label)}</option>`).join("");
   state.metric = "clippy_per_kloc";
   $("#metric").innerHTML = opts(state.metric);
@@ -353,6 +360,8 @@ async function boot() {
   $("#trend-repo").innerHTML = L.repos.map((r) => `<option>${esc(r.repo)}</option>`).join("");
   $("#trend-repo").onchange = renderTrend;
   renderTabs(); renderBoard(); renderBars(); renderTrend();
+  const grp = (location.hash.match(/group=([a-z_]+)/) || [])[1];
+  if (grp && GROUPS.some(([g]) => g === grp)) { state.group = grp; renderTabs(); renderBoard(); }
   const want = decodeURIComponent((location.hash.match(/repo=([^&]+)/) || [])[1] || "");
   if (want && L.repos.some((r) => r.repo === want)) selectRepo(want);
   let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { renderBars(); renderTrend(); }, 150); });

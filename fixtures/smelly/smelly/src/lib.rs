@@ -94,6 +94,17 @@ pub fn clones_and_unwraps(v: &Vec<String>, m: &HashMap<String, String>) -> Strin
     format!("{b}{c}{d}")
 }
 
+// Many exit points (> 5 returns)
+pub fn many_exits(x: i32) -> i32 {
+    if x == 1 { return 10; }
+    if x == 2 { return 20; }
+    if x == 3 { return 30; }
+    if x == 4 { return 40; }
+    if x == 5 { return 50; }
+    if x == 6 { return 60; }
+    x
+}
+
 // Huge match (> 20 arms)
 pub fn huge_match(x: u8) -> &'static str {
     match x {

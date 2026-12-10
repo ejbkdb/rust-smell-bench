@@ -8,7 +8,7 @@
   "rand",
   "rand_chacha"
  ],
- "ran_at": "2026-12-10T04:52:57Z",
+ "ran_at": "2026-12-10T05:05:20Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -123,11 +123,24 @@
     "fns_cognitive_over": 3,
     "fns_cyclomatic_over": 4,
     "fns_cognitive_over_pct": 0.74,
+    "fns_cyclomatic_over_pct": 0.98,
+    "nargs_mean": 1.08,
+    "nargs_max": 10.0,
     "fns_many_args": 1,
+    "nexits_mean": 0.6,
+    "nexits_max": 7.0,
+    "fns_many_exits": 1,
     "mi_mean": 17.1,
+    "mi_min": 0.0,
+    "mi_p10": 0.0,
     "files_low_mi": 18,
+    "fns_low_mi": 0,
     "halstead_bugs": 35.4,
-    "halstead_effort_p90": 19563.88
+    "halstead_volume_p90": 853.73,
+    "halstead_difficulty_p90": 23.18,
+    "halstead_effort_p90": 19563.88,
+    "halstead_effort_max": 123040,
+    "worst_fn": "update_weights (src/distr/weighted/weighted_index.rs:160)"
    },
    "top": {
     "cognitive": [
@@ -138,7 +151,8 @@
       "cognitive": 24.0,
       "cyclomatic": 20.0,
       "sloc": 86.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 7.0
      },
      {
       "file": "src/seq/index.rs",
@@ -147,7 +161,8 @@
       "cognitive": 20.0,
       "cyclomatic": 25.0,
       "sloc": 92.0,
-      "nargs": 10.0
+      "nargs": 10.0,
+      "nexits": 5.0
      },
      {
       "file": "src/seq/iterator.rs",
@@ -156,7 +171,8 @@
       "cognitive": 16.0,
       "cyclomatic": 13.0,
       "sloc": 54.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 4.0
      },
      {
       "file": "src/seq/coin_flipper.rs",
@@ -165,7 +181,8 @@
       "cognitive": 13.0,
       "cyclomatic": 6.0,
       "sloc": 64.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 3.0
      },
      {
       "file": "src/seq/index.rs",
@@ -174,7 +191,8 @@
       "cognitive": 11.0,
       "cyclomatic": 8.0,
       "sloc": 44.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 2.0
      },
      {
       "file": "src/seq/slice.rs",
@@ -183,7 +201,8 @@
       "cognitive": 10.0,
       "cyclomatic": 10.0,
       "sloc": 68.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 0.0
      },
      {
       "file": "src/distr/uniform_int.rs",
@@ -192,7 +211,8 @@
       "cognitive": 10.0,
       "cyclomatic": 9.0,
       "sloc": 36.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 3.0
      },
      {
       "file": "src/distr/uniform_int.rs",
@@ -201,7 +221,8 @@
       "cognitive": 10.0,
       "cyclomatic": 6.0,
       "sloc": 42.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 2.0
      },
      {
       "file": "src/distr/weighted/weighted_index.rs",
@@ -210,7 +231,8 @@
       "cognitive": 9.0,
       "cyclomatic": 8.0,
       "sloc": 52.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "src/seq/slice.rs",
@@ -219,7 +241,8 @@
       "cognitive": 8.0,
       "cyclomatic": 8.0,
       "sloc": 47.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 0.0
      },
      {
       "file": "src/distr/uniform_int.rs",
@@ -228,7 +251,8 @@
       "cognitive": 8.0,
       "cyclomatic": 6.0,
       "sloc": 89.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 0.0
      },
      {
       "file": "src/distr/uniform_int.rs",
@@ -237,7 +261,8 @@
       "cognitive": 8.0,
       "cyclomatic": 5.0,
       "sloc": 33.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 0.0
      },
      {
       "file": "src/distr/uniform_other.rs",
@@ -246,7 +271,8 @@
       "cognitive": 7.0,
       "cyclomatic": 9.0,
       "sloc": 51.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 2.0
      },
      {
       "file": "src/distr/weighted/weighted_index.rs",
@@ -255,7 +281,8 @@
       "cognitive": 7.0,
       "cyclomatic": 9.0,
       "sloc": 39.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 5.0
      },
      {
       "file": "src/seq/iterator.rs",
@@ -264,7 +291,426 @@
       "cognitive": 7.0,
       "cyclomatic": 6.0,
       "sloc": 25.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 2.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "src/seq/index.rs",
+      "line": 353,
+      "name": "sample_efraimidis_spirakis",
+      "cognitive": 20.0,
+      "cyclomatic": 25.0,
+      "sloc": 92.0,
+      "nargs": 10.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/distr/weighted/weighted_index.rs",
+      "line": 160,
+      "name": "update_weights",
+      "cognitive": 24.0,
+      "cyclomatic": 20.0,
+      "sloc": 86.0,
+      "nargs": 2.0,
+      "nexits": 7.0
+     },
+     {
+      "file": "src/seq/iterator.rs",
+      "line": 66,
+      "name": "choose",
+      "cognitive": 16.0,
+      "cyclomatic": 13.0,
+      "sloc": 54.0,
+      "nargs": 2.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/seq/slice.rs",
+      "line": 766,
+      "name": "test_multiple_weighted_edge_cases",
+      "cognitive": 2.0,
+      "cyclomatic": 11.0,
+      "sloc": 58.0,
+      "nargs": 0.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/distr/uniform.rs",
+      "line": 527,
+      "name": "test_custom_uniform",
+      "cognitive": 1.0,
+      "cyclomatic": 10.0,
+      "sloc": 45.0,
+      "nargs": 6.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/seq/slice.rs",
+      "line": 695,
+      "name": "test_weighted",
+      "cognitive": 10.0,
+      "cyclomatic": 10.0,
+      "sloc": 68.0,
+      "nargs": 1.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/distr/uniform_other.rs",
+      "line": 143,
+      "name": "deserialize",
+      "cognitive": 4.0,
+      "cyclomatic": 9.0,
+      "sloc": 47.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/distr/uniform_other.rs",
+      "line": 231,
+      "name": "new_inclusive",
+      "cognitive": 7.0,
+      "cyclomatic": 9.0,
+      "sloc": 51.0,
+      "nargs": 2.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/distr/uniform_int.rs",
+      "line": 514,
+      "name": "sample",
+      "cognitive": 10.0,
+      "cyclomatic": 9.0,
+      "sloc": 36.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/distr/weighted/weighted_index.rs",
+      "line": 99,
+      "name": "new",
+      "cognitive": 7.0,
+      "cyclomatic": 9.0,
+      "sloc": 39.0,
+      "nargs": 1.0,
+      "nexits": 5.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "src/distr/weighted/weighted_index.rs",
+      "line": 160,
+      "name": "update_weights",
+      "cognitive": 24.0,
+      "cyclomatic": 20.0,
+      "sloc": 86.0,
+      "nargs": 2.0,
+      "nexits": 7.0,
+      "effort": 123040.4
+     },
+     {
+      "file": "src/seq/slice.rs",
+      "line": 766,
+      "name": "test_multiple_weighted_edge_cases",
+      "cognitive": 2.0,
+      "cyclomatic": 11.0,
+      "sloc": 58.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 118775.7
+     },
+     {
+      "file": "src/seq/index.rs",
+      "line": 353,
+      "name": "sample_efraimidis_spirakis",
+      "cognitive": 20.0,
+      "cyclomatic": 25.0,
+      "sloc": 92.0,
+      "nargs": 10.0,
+      "nexits": 5.0,
+      "effort": 117159.1
+     },
+     {
+      "file": "src/seq/slice.rs",
+      "line": 695,
+      "name": "test_weighted",
+      "cognitive": 10.0,
+      "cyclomatic": 10.0,
+      "sloc": 68.0,
+      "nargs": 1.0,
+      "nexits": 0.0,
+      "effort": 96706.9
+     },
+     {
+      "file": "src/distr/uniform_int.rs",
+      "line": 739,
+      "name": "value_stability",
+      "cognitive": 8.0,
+      "cyclomatic": 6.0,
+      "sloc": 89.0,
+      "nargs": 4.0,
+      "nexits": 0.0,
+      "effort": 79877.5
+     },
+     {
+      "file": "src/distr/weighted/weighted_index.rs",
+      "line": 433,
+      "name": "test_weightedindex",
+      "cognitive": 9.0,
+      "cyclomatic": 8.0,
+      "sloc": 52.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 77659.4
+     },
+     {
+      "file": "src/distr/uniform_float.rs",
+      "line": 229,
+      "name": "test_floats",
+      "cognitive": 0.0,
+      "cyclomatic": 5.0,
+      "sloc": 137.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 74942.9
+     },
+     {
+      "file": "src/seq/slice.rs",
+      "line": 628,
+      "name": "test_shuffle",
+      "cognitive": 8.0,
+      "cyclomatic": 8.0,
+      "sloc": 47.0,
+      "nargs": 2.0,
+      "nexits": 0.0,
+      "effort": 55350.3
+     },
+     {
+      "file": "src/seq/iterator.rs",
+      "line": 66,
+      "name": "choose",
+      "cognitive": 16.0,
+      "cyclomatic": 13.0,
+      "sloc": 54.0,
+      "nargs": 2.0,
+      "nexits": 4.0,
+      "effort": 47877.0
+     },
+     {
+      "file": "src/distr/uniform_int.rs",
+      "line": 628,
+      "name": "test_integers",
+      "cognitive": 0.0,
+      "cyclomatic": 8.0,
+      "sloc": 79.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 42976.9
+     }
+    ],
+    "args": [
+     {
+      "file": "src/seq/index.rs",
+      "line": 353,
+      "name": "sample_efraimidis_spirakis",
+      "cognitive": 20.0,
+      "cyclomatic": 25.0,
+      "sloc": 92.0,
+      "nargs": 10.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/distr/uniform.rs",
+      "line": 527,
+      "name": "test_custom_uniform",
+      "cognitive": 1.0,
+      "cyclomatic": 10.0,
+      "sloc": 45.0,
+      "nargs": 6.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/distr/other.rs",
+      "line": 128,
+      "name": "append_string",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 7.0,
+      "nargs": 4.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/distr/other.rs",
+      "line": 169,
+      "name": "append_string",
+      "cognitive": 0.0,
+      "cyclomatic": 3.0,
+      "sloc": 11.0,
+      "nargs": 4.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/distr/other.rs",
+      "line": 184,
+      "name": "append_string",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 10.0,
+      "nargs": 4.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/distr/uniform_other.rs",
+      "line": 109,
+      "name": "append_string",
+      "cognitive": 1.0,
+      "cyclomatic": 3.0,
+      "sloc": 16.0,
+      "nargs": 4.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/distr/uniform.rs",
+      "line": 574,
+      "name": "value_stability",
+      "cognitive": 4.0,
+      "cyclomatic": 4.0,
+      "sloc": 52.0,
+      "nargs": 4.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/distr/uniform.rs",
+      "line": 575,
+      "name": "test_samples",
+      "cognitive": 4.0,
+      "cyclomatic": 3.0,
+      "sloc": 22.0,
+      "nargs": 4.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/distr/slice.rs",
+      "line": 114,
+      "name": "append_string",
+      "cognitive": 6.0,
+      "cyclomatic": 8.0,
+      "sloc": 30.0,
+      "nargs": 4.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/distr/uniform_int.rs",
+      "line": 739,
+      "name": "value_stability",
+      "cognitive": 8.0,
+      "cyclomatic": 6.0,
+      "sloc": 89.0,
+      "nargs": 4.0,
+      "nexits": 0.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "src/distr/weighted/weighted_index.rs",
+      "line": 160,
+      "name": "update_weights",
+      "cognitive": 24.0,
+      "cyclomatic": 20.0,
+      "sloc": 86.0,
+      "nargs": 2.0,
+      "nexits": 7.0
+     },
+     {
+      "file": "src/distr/weighted/weighted_index.rs",
+      "line": 99,
+      "name": "new",
+      "cognitive": 7.0,
+      "cyclomatic": 9.0,
+      "sloc": 39.0,
+      "nargs": 1.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/seq/index.rs",
+      "line": 353,
+      "name": "sample_efraimidis_spirakis",
+      "cognitive": 20.0,
+      "cyclomatic": 25.0,
+      "sloc": 92.0,
+      "nargs": 10.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/seq/iterator.rs",
+      "line": 66,
+      "name": "choose",
+      "cognitive": 16.0,
+      "cyclomatic": 13.0,
+      "sloc": 54.0,
+      "nargs": 2.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/distr/bernoulli.rs",
+      "line": 107,
+      "name": "new",
+      "cognitive": 3.0,
+      "cyclomatic": 3.0,
+      "sloc": 11.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/distr/bernoulli.rs",
+      "line": 143,
+      "name": "from_ratio",
+      "cognitive": 3.0,
+      "cyclomatic": 4.0,
+      "sloc": 10.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/distr/uniform_int.rs",
+      "line": 514,
+      "name": "sample",
+      "cognitive": 10.0,
+      "cyclomatic": 9.0,
+      "sloc": 36.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/distr/uniform_int.rs",
+      "line": 552,
+      "name": "sample_single",
+      "cognitive": 3.0,
+      "cyclomatic": 7.0,
+      "sloc": 22.0,
+      "nargs": 3.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/distr/uniform_int.rs",
+      "line": 576,
+      "name": "sample_single_inclusive",
+      "cognitive": 3.0,
+      "cyclomatic": 7.0,
+      "sloc": 22.0,
+      "nargs": 3.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/seq/coin_flipper.rs",
+      "line": 49,
+      "name": "random_ratio",
+      "cognitive": 13.0,
+      "cyclomatic": 6.0,
+      "sloc": 64.0,
+      "nargs": 3.0,
+      "nexits": 3.0
      }
     ],
     "low_mi_files": [
@@ -416,6 +862,12 @@
       "score": 24.0
      },
      {
+      "file": "src/rngs/xoshiro128plusplus.rs",
+      "churn": 5,
+      "complexity": 4.0,
+      "score": 20.0
+     },
+     {
       "file": "src/rngs/xoshiro256plusplus.rs",
       "churn": 5,
       "complexity": 4.0,
@@ -425,12 +877,6 @@
       "file": "src/seq/coin_flipper.rs",
       "churn": 1,
       "complexity": 20.0,
-      "score": 20.0
-     },
-     {
-      "file": "src/rngs/xoshiro128plusplus.rs",
-      "churn": 5,
-      "complexity": 4.0,
       "score": 20.0
      },
      {
@@ -466,7 +912,7 @@
     "fan_in": [],
     "cycles": []
    },
-   "seconds": 1.2
+   "seconds": 0.5
   },
   "unused_deps": {
    "status": "ok",
@@ -480,7 +926,7 @@
     "machete": [],
     "udeps": []
    },
-   "seconds": 3.2
+   "seconds": 2.8
   },
   "clippy": {
    "status": "ok",
@@ -728,7 +1174,7 @@
     ],
     "failures": []
    },
-   "seconds": 9.1
+   "seconds": 8.6
   },
   "llvm_lines": {
    "status": "ok",
@@ -839,7 +1285,7 @@
     ],
     "failures": []
    },
-   "seconds": 3.0
+   "seconds": 3.2
   },
   "geiger": {
    "status": "ok",
@@ -900,7 +1346,7 @@
     ],
     "failures": []
    },
-   "seconds": 2.9
+   "seconds": 3.2
   }
  },
  "commit": "8833a502d339ae0a6a2be6272d5404a5b6eb8d54",
@@ -909,7 +1355,7 @@
  "analyzed_crates": [
   "rand"
  ],
- "duration_s": 24.1,
+ "duration_s": 22.9,
  "summary": {
   "kloc": 10.5,
   "clippy_per_kloc": 16.69,
@@ -919,13 +1365,32 @@
   "type_complexity": 0,
   "too_many_lines": 0,
   "cognitive_complexity": 0,
-  "cognitive_p90": 3.0,
+  "cyclomatic_mean": 2.28,
   "cyclomatic_p90": 5.0,
+  "cyclomatic_p99": 10.0,
+  "cyclomatic_max": 25.0,
+  "fns_cyclomatic_over_pct": 0.98,
+  "cognitive_mean": 1.01,
+  "cognitive_p90": 3.0,
+  "cognitive_p99": 10.94,
   "cognitive_max": 24.0,
   "fns_cognitive_over_pct": 0.74,
-  "mi_mean": 17.1,
-  "files_low_mi": 18,
   "max_nesting": 4,
+  "worst_fn": "update_weights (src/distr/weighted/weighted_index.rs:160)",
+  "mi_mean": 17.1,
+  "mi_min": 0.0,
+  "files_low_mi": 18,
+  "fns_low_mi": 0,
+  "halstead_bugs_per_kloc": 3.36,
+  "halstead_volume_p90": 853.73,
+  "halstead_difficulty_p90": 23.18,
+  "halstead_effort_p90": 19563.88,
+  "nargs_mean": 1.08,
+  "nargs_max": 10.0,
+  "fns_many_args": 1,
+  "nexits_mean": 0.6,
+  "nexits_max": 7.0,
+  "fns_many_exits": 1,
   "llvm_lines_per_kloc": 838.23,
   "copies_per_fn": 1.19,
   "own_max_copies": 2,
@@ -948,6 +1413,7 @@
   "geiger_own_unsafe": 35,
   "geiger_deps_unsafe": 777,
   "hotspot_files": 0,
+  "top_hotspot": "src/distr/weighted/weighted_index.rs (6\u00d7 churn)",
   "hidden_coupling": 0,
   "commits_1y": 56
  },

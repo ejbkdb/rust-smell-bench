@@ -132,6 +132,23 @@ class FixtureChecks(unittest.TestCase):
         m = self.metrics("complexity")
         self.assertGreater(m["mi_mean"], 0)
         self.assertGreater(m["halstead_bugs"], 0)
+        self.assertGreater(m["halstead_volume_p90"], 0)
+        self.assertGreater(m["halstead_effort_max"], 0)
+
+    def test_rca_distribution_args_exits(self):
+        m = self.metrics("complexity")
+        for k in ("cyclomatic_mean", "cyclomatic_p99", "cognitive_mean", "cognitive_p99"):
+            self.assertGreater(m[k], 0, k)
+        self.assertGreaterEqual(m["nargs_max"], 9)        # too_many_hidden
+        self.assertGreaterEqual(m["fns_many_exits"], 1)   # many_exits
+        self.assertTrue(m["worst_fn"].startswith("tangled "))
+
+    def test_summary_exposes_complexity(self):
+        s = self.result["summary"]
+        for k in ("cyclomatic_mean", "cyclomatic_p99", "cyclomatic_max", "cognitive_p99", "worst_fn",
+                  "mi_min", "fns_low_mi", "halstead_bugs_per_kloc", "halstead_effort_p90",
+                  "nargs_max", "nexits_max", "fns_many_exits", "top_hotspot"):
+            self.assertIsNotNone(s.get(k), k)
 
     def test_llvm_lines_generic_copies(self):
         m = self.metrics("llvm_lines")

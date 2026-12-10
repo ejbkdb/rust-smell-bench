@@ -6,7 +6,7 @@
  "crates": [
   "libc"
  ],
- "ran_at": "2026-12-10T04:53:12Z",
+ "ran_at": "2026-12-10T05:05:34Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -279,7 +279,7 @@
      }
     ]
    },
-   "seconds": 1.3
+   "seconds": 1.0
   },
   "complexity": {
    "status": "ok",
@@ -301,11 +301,24 @@
     "fns_cognitive_over": 20,
     "fns_cyclomatic_over": 63,
     "fns_cognitive_over_pct": 2.18,
+    "fns_cyclomatic_over_pct": 6.88,
+    "nargs_mean": 0.93,
+    "nargs_max": 6.0,
     "fns_many_args": 0,
+    "nexits_mean": 0.61,
+    "nexits_max": 15.0,
+    "fns_many_exits": 2,
     "mi_mean": 42.1,
+    "mi_min": 0.0,
+    "mi_p10": 0.0,
     "files_low_mi": 125,
+    "fns_low_mi": 17,
     "halstead_bugs": 50.7,
-    "halstead_effort_p90": 4421.2
+    "halstead_volume_p90": 430.69,
+    "halstead_difficulty_p90": 12.38,
+    "halstead_effort_p90": 4421.2,
+    "halstead_effort_max": 918106,
+    "worst_fn": "test_linux (libc-test/build/main.rs:3889)"
    },
    "top": {
     "cognitive": [
@@ -316,7 +329,8 @@
       "cognitive": 145.0,
       "cyclomatic": 487.0,
       "sloc": 1330.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 0.0
      },
      {
       "file": "libc-test/build/main.rs",
@@ -325,7 +339,8 @@
       "cognitive": 38.0,
       "cyclomatic": 147.0,
       "sloc": 408.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 15.0
      },
      {
       "file": "libc-test/build/main.rs",
@@ -334,7 +349,8 @@
       "cognitive": 36.0,
       "cyclomatic": 102.0,
       "sloc": 311.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 0.0
      },
      {
       "file": "libc-test/build/main.rs",
@@ -343,7 +359,8 @@
       "cognitive": 34.0,
       "cyclomatic": 109.0,
       "sloc": 232.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 0.0
      },
      {
       "file": "libc-test/build/main.rs",
@@ -352,7 +369,8 @@
       "cognitive": 29.0,
       "cyclomatic": 64.0,
       "sloc": 143.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 5.0
      },
      {
       "file": "libc-test/build/main.rs",
@@ -361,7 +379,8 @@
       "cognitive": 27.0,
       "cyclomatic": 79.0,
       "sloc": 312.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 0.0
      },
      {
       "file": "libc-test/build/main.rs",
@@ -370,7 +389,8 @@
       "cognitive": 27.0,
       "cyclomatic": 71.0,
       "sloc": 102.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "libc-test/build/main.rs",
@@ -379,7 +399,8 @@
       "cognitive": 26.0,
       "cyclomatic": 169.0,
       "sloc": 660.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 0.0
      },
      {
       "file": "libc-test/build/main.rs",
@@ -388,7 +409,8 @@
       "cognitive": 26.0,
       "cyclomatic": 40.0,
       "sloc": 52.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 0.0
      },
      {
       "file": "libc-test/build/main.rs",
@@ -397,7 +419,8 @@
       "cognitive": 23.0,
       "cyclomatic": 67.0,
       "sloc": 267.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 0.0
      },
      {
       "file": "libc-test/build/main.rs",
@@ -406,7 +429,8 @@
       "cognitive": 22.0,
       "cyclomatic": 82.0,
       "sloc": 294.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 0.0
      },
      {
       "file": "libc-test/build/main.rs",
@@ -415,7 +439,8 @@
       "cognitive": 21.0,
       "cyclomatic": 62.0,
       "sloc": 140.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 0.0
      },
      {
       "file": "libc-test/build/main.rs",
@@ -424,7 +449,8 @@
       "cognitive": 20.0,
       "cyclomatic": 104.0,
       "sloc": 509.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 0.0
      },
      {
       "file": "libc-test/build/main.rs",
@@ -433,7 +459,8 @@
       "cognitive": 20.0,
       "cyclomatic": 65.0,
       "sloc": 134.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 0.0
      },
      {
       "file": "libc-test/build/main.rs",
@@ -442,7 +469,426 @@
       "cognitive": 19.0,
       "cyclomatic": 54.0,
       "sloc": 273.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 0.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 3889,
+      "name": "test_linux",
+      "cognitive": 145.0,
+      "cyclomatic": 487.0,
+      "sloc": 1330.0,
+      "nargs": 1.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 2493,
+      "name": "test_freebsd",
+      "cognitive": 26.0,
+      "cyclomatic": 169.0,
+      "sloc": 660.0,
+      "nargs": 1.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 4458,
+      "name": "<anonymous>",
+      "cognitive": 38.0,
+      "cyclomatic": 147.0,
+      "sloc": 408.0,
+      "nargs": 0.0,
+      "nexits": 15.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 5985,
+      "name": "test_qurt",
+      "cognitive": 34.0,
+      "cyclomatic": 109.0,
+      "sloc": 232.0,
+      "nargs": 1.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 1983,
+      "name": "test_android",
+      "cognitive": 20.0,
+      "cyclomatic": 104.0,
+      "sloc": 509.0,
+      "nargs": 1.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 1246,
+      "name": "test_netbsd",
+      "cognitive": 36.0,
+      "cyclomatic": 102.0,
+      "sloc": 311.0,
+      "nargs": 1.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 951,
+      "name": "test_solarish",
+      "cognitive": 22.0,
+      "cyclomatic": 82.0,
+      "sloc": 294.0,
+      "nargs": 1.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 1558,
+      "name": "test_dragonflybsd",
+      "cognitive": 27.0,
+      "cyclomatic": 79.0,
+      "sloc": 312.0,
+      "nargs": 1.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 4887,
+      "name": "<anonymous>",
+      "cognitive": 3.0,
+      "cyclomatic": 78.0,
+      "sloc": 117.0,
+      "nargs": 0.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 5363,
+      "name": "test_haiku",
+      "cognitive": 16.0,
+      "cyclomatic": 77.0,
+      "sloc": 325.0,
+      "nargs": 1.0,
+      "nexits": 0.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 3889,
+      "name": "test_linux",
+      "cognitive": 145.0,
+      "cyclomatic": 487.0,
+      "sloc": 1330.0,
+      "nargs": 1.0,
+      "nexits": 0.0,
+      "effort": 918106.1
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 2493,
+      "name": "test_freebsd",
+      "cognitive": 26.0,
+      "cyclomatic": 169.0,
+      "sloc": 660.0,
+      "nargs": 1.0,
+      "nexits": 0.0,
+      "effort": 338717.7
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 6246,
+      "name": "init_from_cc",
+      "cognitive": 15.0,
+      "cyclomatic": 26.0,
+      "sloc": 175.0,
+      "nargs": 0.0,
+      "nexits": 2.0,
+      "effort": 158496.1
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 4458,
+      "name": "<anonymous>",
+      "cognitive": 38.0,
+      "cyclomatic": 147.0,
+      "sloc": 408.0,
+      "nargs": 0.0,
+      "nexits": 15.0,
+      "effort": 151687.1
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 5222,
+      "name": "test_linux_like_apis",
+      "cognitive": 21.0,
+      "cyclomatic": 62.0,
+      "sloc": 140.0,
+      "nargs": 1.0,
+      "nexits": 0.0,
+      "effort": 138338.2
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 1246,
+      "name": "test_netbsd",
+      "cognitive": 36.0,
+      "cyclomatic": 102.0,
+      "sloc": 311.0,
+      "nargs": 1.0,
+      "nexits": 0.0,
+      "effort": 129623.7
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 5985,
+      "name": "test_qurt",
+      "cognitive": 34.0,
+      "cyclomatic": 109.0,
+      "sloc": 232.0,
+      "nargs": 1.0,
+      "nexits": 0.0,
+      "effort": 119726.8
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 1983,
+      "name": "test_android",
+      "cognitive": 20.0,
+      "cyclomatic": 104.0,
+      "sloc": 509.0,
+      "nargs": 1.0,
+      "nexits": 0.0,
+      "effort": 118449.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 1558,
+      "name": "test_dragonflybsd",
+      "cognitive": 27.0,
+      "cyclomatic": 79.0,
+      "sloc": 312.0,
+      "nargs": 1.0,
+      "nexits": 0.0,
+      "effort": 99816.6
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 951,
+      "name": "test_solarish",
+      "cognitive": 22.0,
+      "cyclomatic": 82.0,
+      "sloc": 294.0,
+      "nargs": 1.0,
+      "nexits": 0.0,
+      "effort": 96165.7
+     }
+    ],
+    "args": [
+     {
+      "file": "src/unix/linux_like/emscripten/lfs64.rs",
+      "line": 95,
+      "name": "mmap64",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 10.0,
+      "nargs": 6.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/unix/linux_like/linux/musl/lfs64.rs",
+      "line": 103,
+      "name": "mmap64",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 10.0,
+      "nargs": 6.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "ctest/src/template.rs",
+      "line": 306,
+      "name": "add_roundtrip_test",
+      "cognitive": 1.0,
+      "cyclomatic": 4.0,
+      "sloc": 25.0,
+      "nargs": 6.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/unix/solarish/compat.rs",
+      "line": 59,
+      "name": "openpty",
+      "cognitive": 15.0,
+      "cyclomatic": 15.0,
+      "sloc": 72.0,
+      "nargs": 5.0,
+      "nexits": 9.0
+     },
+     {
+      "file": "ctest/src/macro_expansion.rs",
+      "line": 22,
+      "name": "expand_with_args",
+      "cognitive": 5.0,
+      "cyclomatic": 10.0,
+      "sloc": 82.0,
+      "nargs": 5.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/unix/linux_like/emscripten/lfs64.rs",
+      "line": 50,
+      "name": "fstatat64",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 8.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/unix/linux_like/emscripten/lfs64.rs",
+      "line": 118,
+      "name": "posix_fadvise64",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 8.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/unix/linux_like/emscripten/lfs64.rs",
+      "line": 133,
+      "name": "pread64",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 8.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/unix/linux_like/emscripten/lfs64.rs",
+      "line": 143,
+      "name": "preadv64",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 8.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/unix/linux_like/emscripten/lfs64.rs",
+      "line": 153,
+      "name": "pwrite64",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 8.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 4458,
+      "name": "<anonymous>",
+      "cognitive": 38.0,
+      "cyclomatic": 147.0,
+      "sloc": 408.0,
+      "nargs": 0.0,
+      "nexits": 15.0
+     },
+     {
+      "file": "src/unix/solarish/compat.rs",
+      "line": 59,
+      "name": "openpty",
+      "cognitive": 15.0,
+      "cyclomatic": 15.0,
+      "sloc": 72.0,
+      "nargs": 5.0,
+      "nexits": 9.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 4314,
+      "name": "<anonymous>",
+      "cognitive": 29.0,
+      "cyclomatic": 64.0,
+      "sloc": 143.0,
+      "nargs": 0.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/unix/solarish/compat.rs",
+      "line": 133,
+      "name": "forkpty",
+      "cognitive": 6.0,
+      "cyclomatic": 10.0,
+      "sloc": 50.0,
+      "nargs": 4.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "ctest/src/translator.rs",
+      "line": 215,
+      "name": "translate_path",
+      "cognitive": 3.0,
+      "cyclomatic": 5.0,
+      "sloc": 28.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/vxworks/mod.rs",
+      "line": 2439,
+      "name": "posix_memalign",
+      "cognitive": 4.0,
+      "cyclomatic": 4.0,
+      "sloc": 22.0,
+      "nargs": 3.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 70,
+      "name": "do_ctest",
+      "cognitive": 1.0,
+      "cyclomatic": 42.0,
+      "sloc": 26.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 4269,
+      "name": "<anonymous>",
+      "cognitive": 14.0,
+      "cyclomatic": 16.0,
+      "sloc": 44.0,
+      "nargs": 0.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 6246,
+      "name": "init_from_cc",
+      "cognitive": 15.0,
+      "cyclomatic": 26.0,
+      "sloc": 175.0,
+      "nargs": 0.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "ctest/src/cdecl.rs",
+      "line": 48,
+      "name": "check_ret_ty",
+      "cognitive": 2.0,
+      "cyclomatic": 3.0,
+      "sloc": 9.0,
+      "nargs": 1.0,
+      "nexits": 2.0
      }
     ],
     "low_mi_files": [
@@ -699,7 +1145,7 @@
     ],
     "cycles": []
    },
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "unused_deps": {
    "status": "ok",
@@ -713,7 +1159,7 @@
     "machete": [],
     "udeps": []
    },
-   "seconds": 2.0
+   "seconds": 2.1
   },
   "clippy": {
    "status": "ok",
@@ -910,7 +1356,7 @@
      }
     ]
    },
-   "seconds": 3.0
+   "seconds": 2.8
   },
   "modules": {
    "status": "ok",
@@ -1018,7 +1464,7 @@
     ],
     "failures": []
    },
-   "seconds": 25.3
+   "seconds": 41.2
   },
   "llvm_lines": {
    "status": "ok",
@@ -1158,7 +1604,7 @@
  "analyzed_crates": [
   "libc"
  ],
- "duration_s": 40.5,
+ "duration_s": 56.0,
  "summary": {
   "kloc": 141.2,
   "clippy_per_kloc": 5.98,
@@ -1168,13 +1614,32 @@
   "type_complexity": 0,
   "too_many_lines": 2,
   "cognitive_complexity": 2,
-  "cognitive_p90": 3.0,
+  "cyclomatic_mean": 5.04,
   "cyclomatic_p90": 8.0,
+  "cyclomatic_p99": 76.1,
+  "cyclomatic_max": 487.0,
+  "fns_cyclomatic_over_pct": 6.88,
+  "cognitive_mean": 1.5,
+  "cognitive_p90": 3.0,
+  "cognitive_p99": 22.85,
   "cognitive_max": 145.0,
   "fns_cognitive_over_pct": 2.18,
-  "mi_mean": 42.1,
-  "files_low_mi": 125,
   "max_nesting": 3,
+  "worst_fn": "test_linux (libc-test/build/main.rs:3889)",
+  "mi_mean": 42.1,
+  "mi_min": 0.0,
+  "files_low_mi": 125,
+  "fns_low_mi": 17,
+  "halstead_bugs_per_kloc": 0.36,
+  "halstead_volume_p90": 430.69,
+  "halstead_difficulty_p90": 12.38,
+  "halstead_effort_p90": 4421.2,
+  "nargs_mean": 0.93,
+  "nargs_max": 6.0,
+  "fns_many_args": 0,
+  "nexits_mean": 0.61,
+  "nexits_max": 15.0,
+  "fns_many_exits": 2,
   "llvm_lines_per_kloc": 6.85,
   "copies_per_fn": 1.1,
   "own_max_copies": 3,
@@ -1197,6 +1662,7 @@
   "geiger_own_unsafe": 96,
   "geiger_deps_unsafe": 0,
   "hotspot_files": 6,
+  "top_hotspot": "libc-test/build/main.rs (60\u00d7 churn)",
   "hidden_coupling": 6,
   "commits_1y": 564
  },

@@ -14,13 +14,32 @@ METRICS = [
     ("type_complexity", "type_complexity", "clippy", "clippy", "type_complexity", False),
     ("too_many_lines", "too_many_lines", "clippy", "clippy", "too_many_lines", False),
     ("cognitive_complexity", "cognitive_complexity", "clippy", "clippy", "cognitive_complexity", False),
-    ("cognitive_p90", "Cognitive p90", "complexity", "complexity", "cognitive_p90", False),
+    ("cyclomatic_mean", "Cyclomatic mean", "complexity", "complexity", "cyclomatic_mean", False),
     ("cyclomatic_p90", "Cyclomatic p90", "complexity", "complexity", "cyclomatic_p90", False),
+    ("cyclomatic_p99", "Cyclomatic p99", "complexity", "complexity", "cyclomatic_p99", False),
+    ("cyclomatic_max", "Cyclomatic max", "complexity", "complexity", "cyclomatic_max", False),
+    ("fns_cyclomatic_over_pct", "% fns cyclomatic > 10", "complexity", "complexity", "fns_cyclomatic_over_pct", False),
+    ("cognitive_mean", "Cognitive mean", "complexity", "complexity", "cognitive_mean", False),
+    ("cognitive_p90", "Cognitive p90", "complexity", "complexity", "cognitive_p90", False),
+    ("cognitive_p99", "Cognitive p99", "complexity", "complexity", "cognitive_p99", False),
     ("cognitive_max", "Cognitive max", "complexity", "complexity", "cognitive_max", False),
     ("fns_cognitive_over_pct", "% fns cognitive > 15", "complexity", "complexity", "fns_cognitive_over_pct", False),
-    ("mi_mean", "Maintainability (mean)", "complexity", "complexity", "mi_mean", False),
-    ("files_low_mi", "Files MI < 20", "complexity", "complexity", "files_low_mi", False),
     ("max_nesting", "Max nesting", "complexity", "smells", "max_nesting", False),
+    ("worst_fn", "Most complex function", "complexity", "complexity", "worst_fn", False),
+    ("mi_mean", "MI mean (files)", "maintainability", "complexity", "mi_mean", False),
+    ("mi_min", "MI worst file", "maintainability", "complexity", "mi_min", False),
+    ("files_low_mi", "Files MI < 20", "maintainability", "complexity", "files_low_mi", False),
+    ("fns_low_mi", "Fns MI < 20", "maintainability", "complexity", "fns_low_mi", False),
+    ("halstead_bugs_per_kloc", "Halstead bugs / KLOC", "maintainability", "complexity", "halstead_bugs", True),
+    ("halstead_volume_p90", "Halstead volume p90", "maintainability", "complexity", "halstead_volume_p90", False),
+    ("halstead_difficulty_p90", "Halstead difficulty p90", "maintainability", "complexity", "halstead_difficulty_p90", False),
+    ("halstead_effort_p90", "Halstead effort p90", "maintainability", "complexity", "halstead_effort_p90", False),
+    ("nargs_mean", "Args mean", "maintainability", "complexity", "nargs_mean", False),
+    ("nargs_max", "Args max", "maintainability", "complexity", "nargs_max", False),
+    ("fns_many_args", "Fns > 7 args", "maintainability", "complexity", "fns_many_args", False),
+    ("nexits_mean", "Exits mean", "maintainability", "complexity", "nexits_mean", False),
+    ("nexits_max", "Exits max", "maintainability", "complexity", "nexits_max", False),
+    ("fns_many_exits", "Fns > 5 exits", "maintainability", "complexity", "fns_many_exits", False),
     ("llvm_lines_per_kloc", "LLVM lines / KLOC", "generics", "llvm_lines", "llvm_lines", True),
     ("copies_per_fn", "Copies per fn", "generics", "llvm_lines", "copies_per_fn", False),
     ("own_max_copies", "Max copies (own fn)", "generics", "llvm_lines", "own_max_copies", False),
@@ -43,16 +62,19 @@ METRICS = [
     ("geiger_own_unsafe", "Unsafe used (own)", "unsafe", "geiger", "own_unsafe", False),
     ("geiger_deps_unsafe", "Unsafe used (deps)", "unsafe", "geiger", "deps_unsafe", False),
     ("hotspot_files", "Churn x complexity hotspots", "history", "history", "hotspot_files", False),
+    ("top_hotspot", "Top hotspot file", "history", "history", "_top_hotspot", False),
     ("hidden_coupling", "Hidden coupling pairs", "history", "history", "hidden_coupling_pairs", False),
     ("commits_1y", "Commits (1y)", "history", "history", "commits", False),
 ]
-HIGHER_IS_BETTER = {"mi_mean"}
+HIGHER_IS_BETTER = {"mi_mean", "mi_min"}
+TEXT = {"worst_fn", "top_hotspot"}
 NEUTRAL = {"kloc", "commits_1y", "workspace_crates"}
 
 
 def definitions() -> list[dict]:
     return [{"key": k, "label": label, "group": g, "check": c, "per_kloc": pk,
-             "better": "higher" if k in HIGHER_IS_BETTER else ("none" if k in NEUTRAL else "lower")}
+             "kind": "text" if k in TEXT else "number",
+             "better": "higher" if k in HIGHER_IS_BETTER else ("none" if k in NEUTRAL | TEXT else "lower")}
             for k, label, g, c, _, pk in METRICS]
 
 
@@ -64,6 +86,11 @@ def summarize(result: dict) -> dict:
         m = c.get("metrics") or {}
         if name == "_unwrap_expect" and "unwrap_calls" in m:
             return m["unwrap_calls"] + m["expect_calls"]
+        if name.startswith("group_") and c.get("status") in ("ok", "partial"):
+            return m.get(name, 0)  # clippy omits empty groups
+        if name == "_top_hotspot":
+            hs = (c.get("top") or {}).get("hotspots") or []
+            return f"{hs[0]['file']} ({hs[0]['churn']}× churn)" if hs else None
         return m.get(name)
 
     sloc = metric("complexity", "sloc") or metric("smells", "code_lines") or 0

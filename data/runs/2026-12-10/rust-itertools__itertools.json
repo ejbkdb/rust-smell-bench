@@ -6,7 +6,7 @@
  "crates": [
   "itertools"
  ],
- "ran_at": "2026-12-10T04:53:42Z",
+ "ran_at": "2026-12-10T05:06:16Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -191,11 +191,24 @@
     "fns_cognitive_over": 3,
     "fns_cyclomatic_over": 9,
     "fns_cognitive_over_pct": 0.35,
+    "fns_cyclomatic_over_pct": 1.05,
+    "nargs_mean": 1.25,
+    "nargs_max": 7.0,
     "fns_many_args": 0,
+    "nexits_mean": 0.8,
+    "nexits_max": 5.0,
+    "fns_many_exits": 0,
     "mi_mean": 24.66,
+    "mi_min": 0.0,
+    "mi_p10": 6.63,
     "files_low_mi": 19,
+    "fns_low_mi": 0,
     "halstead_bugs": 42.9,
-    "halstead_effort_p90": 6330.19
+    "halstead_volume_p90": 345.16,
+    "halstead_difficulty_p90": 18.2,
+    "halstead_effort_p90": 6330.19,
+    "halstead_effort_max": 104439,
+    "worst_fn": "next (src/array_impl.rs:134)"
    },
    "top": {
     "cognitive": [
@@ -206,7 +219,8 @@
       "cognitive": 25.0,
       "cyclomatic": 13.0,
       "sloc": 81.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 2.0
      },
      {
       "file": "src/minmax.rs",
@@ -215,7 +229,8 @@
       "cognitive": 22.0,
       "cyclomatic": 18.0,
       "sloc": 69.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 3.0
      },
      {
       "file": "src/lib.rs",
@@ -224,7 +239,8 @@
       "cognitive": 16.0,
       "cyclomatic": 13.0,
       "sloc": 62.0,
-      "nargs": 7.0
+      "nargs": 7.0,
+      "nexits": 1.0
      },
      {
       "file": "src/permutations.rs",
@@ -233,7 +249,8 @@
       "cognitive": 15.0,
       "cyclomatic": 12.0,
       "sloc": 52.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 4.0
      },
      {
       "file": "src/groupbylazy.rs",
@@ -242,7 +259,8 @@
       "cognitive": 13.0,
       "cyclomatic": 9.0,
       "sloc": 40.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/grouping_map.rs",
@@ -251,7 +269,8 @@
       "cognitive": 11.0,
       "cyclomatic": 9.0,
       "sloc": 27.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/adaptors/multi_product.rs",
@@ -260,7 +279,8 @@
       "cognitive": 11.0,
       "cyclomatic": 9.0,
       "sloc": 34.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 2.0
      },
      {
       "file": "src/grouping_map.rs",
@@ -269,7 +289,8 @@
       "cognitive": 11.0,
       "cyclomatic": 8.0,
       "sloc": 22.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "src/flatten_ok.rs",
@@ -278,7 +299,8 @@
       "cognitive": 10.0,
       "cyclomatic": 9.0,
       "sloc": 33.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 5.0
      },
      {
       "file": "src/flatten_ok.rs",
@@ -287,7 +309,8 @@
       "cognitive": 10.0,
       "cyclomatic": 9.0,
       "sloc": 33.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 5.0
      },
      {
       "file": "src/lib.rs",
@@ -296,7 +319,8 @@
       "cognitive": 9.0,
       "cyclomatic": 7.0,
       "sloc": 27.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 3.0
      },
      {
       "file": "src/multipeek_impl.rs",
@@ -305,7 +329,8 @@
       "cognitive": 9.0,
       "cyclomatic": 6.0,
       "sloc": 17.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 3.0
      },
      {
       "file": "src/groupbylazy.rs",
@@ -314,7 +339,8 @@
       "cognitive": 8.0,
       "cyclomatic": 10.0,
       "sloc": 34.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 2.0
      },
      {
       "file": "src/adaptors/multi_product.rs",
@@ -323,7 +349,8 @@
       "cognitive": 8.0,
       "cyclomatic": 9.0,
       "sloc": 32.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/combinations_with_replacement.rs",
@@ -332,7 +359,426 @@
       "cognitive": 8.0,
       "cyclomatic": 7.0,
       "sloc": 17.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 4.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "src/minmax.rs",
+      "line": 48,
+      "name": "minmax_impl",
+      "cognitive": 22.0,
+      "cyclomatic": 18.0,
+      "sloc": 69.0,
+      "nargs": 3.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/array_impl.rs",
+      "line": 134,
+      "name": "next",
+      "cognitive": 25.0,
+      "cyclomatic": 13.0,
+      "sloc": 81.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 3055,
+      "name": "tree_reduce",
+      "cognitive": 16.0,
+      "cyclomatic": 13.0,
+      "sloc": 62.0,
+      "nargs": 7.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/permutations.rs",
+      "line": 66,
+      "name": "next",
+      "cognitive": 15.0,
+      "cyclomatic": 12.0,
+      "sloc": 52.0,
+      "nargs": 1.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/permutations.rs",
+      "line": 159,
+      "name": "size_hint_for",
+      "cognitive": 1.0,
+      "cyclomatic": 11.0,
+      "sloc": 27.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/format.rs",
+      "line": 55,
+      "name": "fmt",
+      "cognitive": 5.0,
+      "cyclomatic": 11.0,
+      "sloc": 17.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/merge_join.rs",
+      "line": 264,
+      "name": "fold",
+      "cognitive": 3.0,
+      "cyclomatic": 11.0,
+      "sloc": 46.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/flatten_ok.rs",
+      "line": 75,
+      "name": "fold",
+      "cognitive": 4.0,
+      "cyclomatic": 11.0,
+      "sloc": 22.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/flatten_ok.rs",
+      "line": 157,
+      "name": "rfold",
+      "cognitive": 4.0,
+      "cyclomatic": 11.0,
+      "sloc": 22.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/groupbylazy.rs",
+      "line": 132,
+      "name": "lookup_buffer",
+      "cognitive": 8.0,
+      "cyclomatic": 10.0,
+      "sloc": 34.0,
+      "nargs": 2.0,
+      "nexits": 2.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "src/minmax.rs",
+      "line": 48,
+      "name": "minmax_impl",
+      "cognitive": 22.0,
+      "cyclomatic": 18.0,
+      "sloc": 69.0,
+      "nargs": 3.0,
+      "nexits": 3.0,
+      "effort": 104439.1
+     },
+     {
+      "file": "src/permutations.rs",
+      "line": 66,
+      "name": "next",
+      "cognitive": 15.0,
+      "cyclomatic": 12.0,
+      "sloc": 52.0,
+      "nargs": 1.0,
+      "nexits": 4.0,
+      "effort": 80954.8
+     },
+     {
+      "file": "src/next_array.rs",
+      "line": 185,
+      "name": "tracked_drop",
+      "cognitive": 0.0,
+      "cyclomatic": 4.0,
+      "sloc": 84.0,
+      "nargs": 1.0,
+      "nexits": 0.0,
+      "effort": 73219.9
+     },
+     {
+      "file": "src/array_impl.rs",
+      "line": 134,
+      "name": "next",
+      "cognitive": 25.0,
+      "cyclomatic": 13.0,
+      "sloc": 81.0,
+      "nargs": 1.0,
+      "nexits": 2.0,
+      "effort": 69579.9
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 3055,
+      "name": "tree_reduce",
+      "cognitive": 16.0,
+      "cyclomatic": 13.0,
+      "sloc": 62.0,
+      "nargs": 7.0,
+      "nexits": 1.0,
+      "effort": 54344.0
+     },
+     {
+      "file": "src/merge_join.rs",
+      "line": 264,
+      "name": "fold",
+      "cognitive": 3.0,
+      "cyclomatic": 11.0,
+      "sloc": 46.0,
+      "nargs": 3.0,
+      "nexits": 1.0,
+      "effort": 53140.6
+     },
+     {
+      "file": "src/k_smallest.rs",
+      "line": 6,
+      "name": "k_smallest_general",
+      "cognitive": 5.0,
+      "cyclomatic": 7.0,
+      "sloc": 52.0,
+      "nargs": 3.0,
+      "nexits": 3.0,
+      "effort": 43023.5
+     },
+     {
+      "file": "src/k_smallest.rs",
+      "line": 59,
+      "name": "k_smallest_relaxed_general",
+      "cognitive": 6.0,
+      "cyclomatic": 6.0,
+      "sloc": 39.0,
+      "nargs": 3.0,
+      "nexits": 3.0,
+      "effort": 38445.8
+     },
+     {
+      "file": "src/heap.rs",
+      "line": 16,
+      "name": "sift_down",
+      "cognitive": 5.0,
+      "cyclomatic": 5.0,
+      "sloc": 29.0,
+      "nargs": 3.0,
+      "nexits": 1.0,
+      "effort": 36913.3
+     },
+     {
+      "file": "src/groupbylazy.rs",
+      "line": 132,
+      "name": "lookup_buffer",
+      "cognitive": 8.0,
+      "cyclomatic": 10.0,
+      "sloc": 34.0,
+      "nargs": 2.0,
+      "nexits": 2.0,
+      "effort": 32758.3
+     }
+    ],
+    "args": [
+     {
+      "file": "src/lib.rs",
+      "line": 3055,
+      "name": "tree_reduce",
+      "cognitive": 16.0,
+      "cyclomatic": 13.0,
+      "sloc": 62.0,
+      "nargs": 7.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/grouping_map.rs",
+      "line": 164,
+      "name": "fold_with",
+      "cognitive": 0.0,
+      "cyclomatic": 3.0,
+      "sloc": 10.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/grouping_map.rs",
+      "line": 200,
+      "name": "fold",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 7.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/take_while_inclusive.rs",
+      "line": 68,
+      "name": "fold",
+      "cognitive": 6.0,
+      "cyclomatic": 5.0,
+      "sloc": 21.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/k_smallest.rs",
+      "line": 6,
+      "name": "k_smallest_general",
+      "cognitive": 5.0,
+      "cyclomatic": 7.0,
+      "sloc": 52.0,
+      "nargs": 3.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/k_smallest.rs",
+      "line": 59,
+      "name": "k_smallest_relaxed_general",
+      "cognitive": 6.0,
+      "cyclomatic": 6.0,
+      "sloc": 39.0,
+      "nargs": 3.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/process_results_impl.rs",
+      "line": 45,
+      "name": "fold",
+      "cognitive": 2.0,
+      "cyclomatic": 5.0,
+      "sloc": 16.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/process_results_impl.rs",
+      "line": 73,
+      "name": "rfold",
+      "cognitive": 2.0,
+      "cyclomatic": 5.0,
+      "sloc": 15.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/powerset.rs",
+      "line": 103,
+      "name": "fold",
+      "cognitive": 2.0,
+      "cyclomatic": 3.0,
+      "sloc": 17.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/zip_longest.rs",
+      "line": 58,
+      "name": "fold",
+      "cognitive": 3.0,
+      "cyclomatic": 6.0,
+      "sloc": 15.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "src/flatten_ok.rs",
+      "line": 41,
+      "name": "next",
+      "cognitive": 10.0,
+      "cyclomatic": 9.0,
+      "sloc": 33.0,
+      "nargs": 1.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/flatten_ok.rs",
+      "line": 123,
+      "name": "next_back",
+      "cognitive": 10.0,
+      "cyclomatic": 9.0,
+      "sloc": 33.0,
+      "nargs": 1.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/permutations.rs",
+      "line": 66,
+      "name": "next",
+      "cognitive": 15.0,
+      "cyclomatic": 12.0,
+      "sloc": 52.0,
+      "nargs": 1.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/combinations_with_replacement.rs",
+      "line": 125,
+      "name": "nth",
+      "cognitive": 8.0,
+      "cyclomatic": 7.0,
+      "sloc": 17.0,
+      "nargs": 2.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/k_smallest.rs",
+      "line": 6,
+      "name": "k_smallest_general",
+      "cognitive": 5.0,
+      "cyclomatic": 7.0,
+      "sloc": 52.0,
+      "nargs": 3.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/k_smallest.rs",
+      "line": 59,
+      "name": "k_smallest_relaxed_general",
+      "cognitive": 6.0,
+      "cyclomatic": 6.0,
+      "sloc": 39.0,
+      "nargs": 3.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/powerset.rs",
+      "line": 74,
+      "name": "nth",
+      "cognitive": 3.0,
+      "cyclomatic": 5.0,
+      "sloc": 13.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/groupbylazy.rs",
+      "line": 239,
+      "name": "step_current",
+      "cognitive": 7.0,
+      "cyclomatic": 6.0,
+      "sloc": 22.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/multipeek_impl.rs",
+      "line": 68,
+      "name": "peeking_next",
+      "cognitive": 9.0,
+      "cyclomatic": 6.0,
+      "sloc": 17.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/combinations.rs",
+      "line": 163,
+      "name": "increment_indices",
+      "cognitive": 7.0,
+      "cyclomatic": 6.0,
+      "sloc": 32.0,
+      "nargs": 1.0,
+      "nexits": 3.0
      }
     ],
     "low_mi_files": [
@@ -478,25 +924,25 @@
       "score": 12.0
      },
      {
-      "file": "src/multipeek_impl.rs",
-      "churn": 1,
-      "complexity": 11.0,
-      "score": 11.0
-     },
-     {
       "file": "src/k_smallest.rs",
       "churn": 1,
       "complexity": 11.0,
       "score": 11.0
      },
      {
-      "file": "src/heap.rs",
+      "file": "src/multipeek_impl.rs",
+      "churn": 1,
+      "complexity": 11.0,
+      "score": 11.0
+     },
+     {
+      "file": "src/exactly_one_err.rs",
       "churn": 1,
       "complexity": 6.0,
       "score": 6.0
      },
      {
-      "file": "src/exactly_one_err.rs",
+      "file": "src/heap.rs",
       "churn": 1,
       "complexity": 6.0,
       "score": 6.0
@@ -695,7 +1141,7 @@
      }
     ]
    },
-   "seconds": 2.2
+   "seconds": 2.4
   },
   "modules": {
    "status": "ok",
@@ -774,7 +1220,7 @@
     ],
     "failures": []
    },
-   "seconds": 13.1
+   "seconds": 12.9
   },
   "llvm_lines": {
    "status": "ok",
@@ -885,7 +1331,7 @@
     ],
     "failures": []
    },
-   "seconds": 2.2
+   "seconds": 2.1
   },
   "geiger": {
    "status": "ok",
@@ -938,7 +1384,7 @@
     ],
     "failures": []
    },
-   "seconds": 3.2
+   "seconds": 3.0
   }
  },
  "commit": "5860bd99cb36e5ba63273a8bda4a3cdd7fb74a57",
@@ -947,7 +1393,7 @@
  "analyzed_crates": [
   "itertools"
  ],
- "duration_s": 25.8,
+ "duration_s": 25.4,
  "summary": {
   "kloc": 15.6,
   "clippy_per_kloc": 8.24,
@@ -957,13 +1403,32 @@
   "type_complexity": 0,
   "too_many_lines": 0,
   "cognitive_complexity": 0,
-  "cognitive_p90": 3.0,
+  "cyclomatic_mean": 2.14,
   "cyclomatic_p90": 4.0,
+  "cyclomatic_p99": 10.42,
+  "cyclomatic_max": 18.0,
+  "fns_cyclomatic_over_pct": 1.05,
+  "cognitive_mean": 0.89,
+  "cognitive_p90": 3.0,
+  "cognitive_p99": 10.0,
   "cognitive_max": 25.0,
   "fns_cognitive_over_pct": 0.35,
-  "mi_mean": 24.66,
-  "files_low_mi": 19,
   "max_nesting": 5,
+  "worst_fn": "next (src/array_impl.rs:134)",
+  "mi_mean": 24.66,
+  "mi_min": 0.0,
+  "files_low_mi": 19,
+  "fns_low_mi": 0,
+  "halstead_bugs_per_kloc": 2.74,
+  "halstead_volume_p90": 345.16,
+  "halstead_difficulty_p90": 18.2,
+  "halstead_effort_p90": 6330.19,
+  "nargs_mean": 1.25,
+  "nargs_max": 7.0,
+  "fns_many_args": 0,
+  "nexits_mean": 0.8,
+  "nexits_max": 5.0,
+  "fns_many_exits": 0,
   "llvm_lines_per_kloc": 211.73,
   "copies_per_fn": 1.14,
   "own_max_copies": 1,
@@ -986,6 +1451,7 @@
   "geiger_own_unsafe": 23,
   "geiger_deps_unsafe": 2,
   "hotspot_files": 3,
+  "top_hotspot": "src/lib.rs (27\u00d7 churn)",
   "hidden_coupling": 0,
   "commits_1y": 40
  },

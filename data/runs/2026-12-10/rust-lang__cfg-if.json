@@ -6,7 +6,7 @@
  "crates": [
   "cfg-if"
  ],
- "ran_at": "2026-12-10T04:53:44Z",
+ "ran_at": "2026-12-10T05:06:17Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -75,11 +75,24 @@
     "fns_cognitive_over": 0,
     "fns_cyclomatic_over": 0,
     "fns_cognitive_over_pct": 0.0,
+    "fns_cyclomatic_over_pct": 0.0,
+    "nargs_mean": 0.0,
+    "nargs_max": 0.0,
     "fns_many_args": 0,
+    "nexits_mean": 0.0,
+    "nexits_max": 0.0,
+    "fns_many_exits": 0,
     "mi_mean": 20.85,
+    "mi_min": 20.85,
+    "mi_p10": 20.85,
     "files_low_mi": 0,
+    "fns_low_mi": 0,
     "halstead_bugs": 0.1,
-    "halstead_effort_p90": 911.46
+    "halstead_volume_p90": 202.94,
+    "halstead_difficulty_p90": 4.49,
+    "halstead_effort_p90": 911.46,
+    "halstead_effort_max": 938,
+    "worst_fn": "test_usage_within_a_function (src/lib.rs:189)"
    },
    "top": {
     "cognitive": [
@@ -90,7 +103,8 @@
       "cognitive": 0.0,
       "cyclomatic": 2.0,
       "sloc": 13.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "src/lib.rs",
@@ -99,7 +113,98 @@
       "cognitive": 0.0,
       "cyclomatic": 1.0,
       "sloc": 9.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "src/lib.rs",
+      "line": 189,
+      "name": "test_usage_within_a_function",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 13.0,
+      "nargs": 0.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 177,
+      "name": "it_works",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 9.0,
+      "nargs": 0.0,
+      "nexits": 0.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "src/lib.rs",
+      "line": 177,
+      "name": "it_works",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 9.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 938.2
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 189,
+      "name": "test_usage_within_a_function",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 13.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 670.5
+     }
+    ],
+    "args": [
+     {
+      "file": "src/lib.rs",
+      "line": 177,
+      "name": "it_works",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 9.0,
+      "nargs": 0.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 189,
+      "name": "test_usage_within_a_function",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 13.0,
+      "nargs": 0.0,
+      "nexits": 0.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "src/lib.rs",
+      "line": 177,
+      "name": "it_works",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 9.0,
+      "nargs": 0.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 189,
+      "name": "test_usage_within_a_function",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 13.0,
+      "nargs": 0.0,
+      "nexits": 0.0
      }
     ],
     "low_mi_files": [
@@ -154,7 +259,7 @@
     "fan_in": [],
     "cycles": []
    },
-   "seconds": 0.3
+   "seconds": 0.5
   },
   "unused_deps": {
    "status": "ok",
@@ -192,7 +297,7 @@
      }
     ]
    },
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "modules": {
    "status": "ok",
@@ -233,7 +338,7 @@
     "own_by_copies": [],
     "failures": []
    },
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "geiger": {
    "status": "ok",
@@ -262,23 +367,42 @@
  "analyzed_crates": [
   "cfg-if"
  ],
- "duration_s": 2.2,
+ "duration_s": 2.4,
  "summary": {
   "kloc": 0.2,
   "clippy_per_kloc": 0.0,
-  "pedantic_per_kloc": null,
+  "pedantic_per_kloc": 0.0,
   "allows_per_kloc": 4.55,
   "too_many_arguments": 0,
   "type_complexity": 0,
   "too_many_lines": 0,
   "cognitive_complexity": 0,
-  "cognitive_p90": 0.0,
+  "cyclomatic_mean": 1.5,
   "cyclomatic_p90": 1.9,
+  "cyclomatic_p99": 1.99,
+  "cyclomatic_max": 2.0,
+  "fns_cyclomatic_over_pct": 0.0,
+  "cognitive_mean": 0.0,
+  "cognitive_p90": 0.0,
+  "cognitive_p99": 0.0,
   "cognitive_max": 0.0,
   "fns_cognitive_over_pct": 0.0,
-  "mi_mean": 20.85,
-  "files_low_mi": 0,
   "max_nesting": 0,
+  "worst_fn": "test_usage_within_a_function (src/lib.rs:189)",
+  "mi_mean": 20.85,
+  "mi_min": 20.85,
+  "files_low_mi": 0,
+  "fns_low_mi": 0,
+  "halstead_bugs_per_kloc": 0.45,
+  "halstead_volume_p90": 202.94,
+  "halstead_difficulty_p90": 4.49,
+  "halstead_effort_p90": 911.46,
+  "nargs_mean": 0.0,
+  "nargs_max": 0.0,
+  "fns_many_args": 0,
+  "nexits_mean": 0.0,
+  "nexits_max": 0.0,
+  "fns_many_exits": 0,
   "llvm_lines_per_kloc": 0.0,
   "copies_per_fn": 0,
   "own_max_copies": 0,
@@ -301,6 +425,7 @@
   "geiger_own_unsafe": 0,
   "geiger_deps_unsafe": 0,
   "hotspot_files": 0,
+  "top_hotspot": "src/lib.rs (2\u00d7 churn)",
   "hidden_coupling": 0,
   "commits_1y": 2
  },

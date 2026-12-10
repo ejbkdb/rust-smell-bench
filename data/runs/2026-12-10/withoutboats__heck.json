@@ -6,7 +6,7 @@
  "crates": [
   "heck"
  ],
- "ran_at": "2026-12-10T04:54:16Z",
+ "ran_at": "2026-12-10T05:06:51Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -83,11 +83,24 @@
     "fns_cognitive_over": 1,
     "fns_cyclomatic_over": 1,
     "fns_cognitive_over_pct": 3.03,
+    "fns_cyclomatic_over_pct": 3.03,
+    "nargs_mean": 1.12,
+    "nargs_max": 4.0,
     "fns_many_args": 0,
+    "nexits_mean": 0.7,
+    "nexits_max": 1.0,
+    "fns_many_exits": 0,
     "mi_mean": 32.89,
+    "mi_min": 20.44,
+    "mi_p10": 28.94,
     "files_low_mi": 0,
+    "fns_low_mi": 0,
     "halstead_bugs": 1.3,
-    "halstead_effort_p90": 3028.91
+    "halstead_volume_p90": 258.81,
+    "halstead_difficulty_p90": 11.48,
+    "halstead_effort_p90": 3028.91,
+    "halstead_effort_max": 63179,
+    "worst_fn": "transform (src/lib.rs:69)"
    },
    "top": {
     "cognitive": [
@@ -98,7 +111,8 @@
       "cognitive": 38.0,
       "cyclomatic": 21.0,
       "sloc": 91.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 1.0
      },
      {
       "file": "src/lib.rs",
@@ -107,7 +121,8 @@
       "cognitive": 5.0,
       "cyclomatic": 6.0,
       "sloc": 12.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/lib.rs",
@@ -116,7 +131,8 @@
       "cognitive": 3.0,
       "cyclomatic": 5.0,
       "sloc": 11.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/lower_camel.rs",
@@ -125,7 +141,8 @@
       "cognitive": 3.0,
       "cyclomatic": 4.0,
       "sloc": 16.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/lower_camel.rs",
@@ -134,7 +151,8 @@
       "cognitive": 3.0,
       "cyclomatic": 2.0,
       "sloc": 8.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "src/lib.rs",
@@ -143,7 +161,8 @@
       "cognitive": 1.0,
       "cyclomatic": 3.0,
       "sloc": 7.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/shouty_kebab.rs",
@@ -152,7 +171,8 @@
       "cognitive": 0.0,
       "cyclomatic": 2.0,
       "sloc": 3.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/snake.rs",
@@ -161,7 +181,8 @@
       "cognitive": 0.0,
       "cyclomatic": 2.0,
       "sloc": 3.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/title.rs",
@@ -170,7 +191,8 @@
       "cognitive": 0.0,
       "cyclomatic": 2.0,
       "sloc": 3.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/train.rs",
@@ -179,7 +201,8 @@
       "cognitive": 0.0,
       "cyclomatic": 2.0,
       "sloc": 3.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/shouty_snake.rs",
@@ -188,7 +211,8 @@
       "cognitive": 0.0,
       "cyclomatic": 2.0,
       "sloc": 3.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/kebab.rs",
@@ -197,7 +221,8 @@
       "cognitive": 0.0,
       "cyclomatic": 2.0,
       "sloc": 3.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/upper_camel.rs",
@@ -206,7 +231,8 @@
       "cognitive": 0.0,
       "cyclomatic": 2.0,
       "sloc": 3.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/lower_camel.rs",
@@ -215,7 +241,8 @@
       "cognitive": 0.0,
       "cyclomatic": 1.0,
       "sloc": 3.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/lower_camel.rs",
@@ -224,7 +251,426 @@
       "cognitive": 0.0,
       "cyclomatic": 1.0,
       "sloc": 1.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "src/lib.rs",
+      "line": 69,
+      "name": "transform",
+      "cognitive": 38.0,
+      "cyclomatic": 21.0,
+      "sloc": 91.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 161,
+      "name": "lowercase",
+      "cognitive": 5.0,
+      "cyclomatic": 6.0,
+      "sloc": 12.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 182,
+      "name": "capitalize",
+      "cognitive": 3.0,
+      "cyclomatic": 5.0,
+      "sloc": 11.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lower_camel.rs",
+      "line": 47,
+      "name": "fmt",
+      "cognitive": 3.0,
+      "cyclomatic": 4.0,
+      "sloc": 16.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 174,
+      "name": "uppercase",
+      "cognitive": 1.0,
+      "cyclomatic": 3.0,
+      "sloc": 7.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lower_camel.rs",
+      "line": 51,
+      "name": "<anonymous>",
+      "cognitive": 3.0,
+      "cyclomatic": 2.0,
+      "sloc": 8.0,
+      "nargs": 0.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "src/shouty_kebab.rs",
+      "line": 44,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/snake.rs",
+      "line": 58,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/title.rs",
+      "line": 47,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/train.rs",
+      "line": 44,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "src/lib.rs",
+      "line": 69,
+      "name": "transform",
+      "cognitive": 38.0,
+      "cyclomatic": 21.0,
+      "sloc": 91.0,
+      "nargs": 4.0,
+      "nexits": 1.0,
+      "effort": 63179.4
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 182,
+      "name": "capitalize",
+      "cognitive": 3.0,
+      "cyclomatic": 5.0,
+      "sloc": 11.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 5414.2
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 161,
+      "name": "lowercase",
+      "cognitive": 5.0,
+      "cyclomatic": 6.0,
+      "sloc": 12.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 4980.1
+     },
+     {
+      "file": "src/lower_camel.rs",
+      "line": 47,
+      "name": "fmt",
+      "cognitive": 3.0,
+      "cyclomatic": 4.0,
+      "sloc": 16.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 3440.7
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 174,
+      "name": "uppercase",
+      "cognitive": 1.0,
+      "cyclomatic": 3.0,
+      "sloc": 7.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 1381.7
+     },
+     {
+      "file": "src/shouty_kebab.rs",
+      "line": 44,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 1204.1
+     },
+     {
+      "file": "src/snake.rs",
+      "line": 58,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 1204.1
+     },
+     {
+      "file": "src/title.rs",
+      "line": 47,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 1204.1
+     },
+     {
+      "file": "src/train.rs",
+      "line": 44,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 1204.1
+     },
+     {
+      "file": "src/shouty_snake.rs",
+      "line": 58,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0,
+      "effort": 1204.1
+     }
+    ],
+    "args": [
+     {
+      "file": "src/lib.rs",
+      "line": 69,
+      "name": "transform",
+      "cognitive": 38.0,
+      "cyclomatic": 21.0,
+      "sloc": 91.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lower_camel.rs",
+      "line": 47,
+      "name": "fmt",
+      "cognitive": 3.0,
+      "cyclomatic": 4.0,
+      "sloc": 16.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/shouty_kebab.rs",
+      "line": 44,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/snake.rs",
+      "line": 58,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/title.rs",
+      "line": 47,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/train.rs",
+      "line": 44,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 161,
+      "name": "lowercase",
+      "cognitive": 5.0,
+      "cyclomatic": 6.0,
+      "sloc": 12.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 174,
+      "name": "uppercase",
+      "cognitive": 1.0,
+      "cyclomatic": 3.0,
+      "sloc": 7.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 182,
+      "name": "capitalize",
+      "cognitive": 3.0,
+      "cyclomatic": 5.0,
+      "sloc": 11.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/shouty_snake.rs",
+      "line": 58,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "src/lower_camel.rs",
+      "line": 29,
+      "name": "to_lower_camel_case",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/lower_camel.rs",
+      "line": 47,
+      "name": "fmt",
+      "cognitive": 3.0,
+      "cyclomatic": 4.0,
+      "sloc": 16.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/shouty_kebab.rs",
+      "line": 26,
+      "name": "to_shouty_kebab_case",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/shouty_kebab.rs",
+      "line": 44,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/snake.rs",
+      "line": 34,
+      "name": "to_snek_case",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/snake.rs",
+      "line": 40,
+      "name": "to_snake_case",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/snake.rs",
+      "line": 58,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/title.rs",
+      "line": 29,
+      "name": "to_title_case",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/title.rs",
+      "line": 47,
+      "name": "fmt",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/train.rs",
+      "line": 26,
+      "name": "to_train_case",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 1.0,
+      "nexits": 1.0
      }
     ],
     "low_mi_files": [
@@ -293,7 +739,7 @@
      }
     ]
    },
-   "seconds": 0.1
+   "seconds": 0.0
   },
   "history": {
    "status": "ok",
@@ -328,7 +774,7 @@
     "fan_in": [],
     "cycles": []
    },
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "unused_deps": {
    "status": "ok",
@@ -342,7 +788,7 @@
     "machete": [],
     "udeps": []
    },
-   "seconds": 0.2
+   "seconds": 0.4
   },
   "clippy": {
    "status": "ok",
@@ -506,7 +952,7 @@
     ],
     "failures": []
    },
-   "seconds": 0.3
+   "seconds": 0.4
   },
   "geiger": {
    "status": "ok",
@@ -545,13 +991,32 @@
   "type_complexity": 0,
   "too_many_lines": 0,
   "cognitive_complexity": 0,
-  "cognitive_p90": 3.0,
+  "cyclomatic_mean": 2.27,
   "cyclomatic_p90": 3.8,
+  "cyclomatic_p99": 16.2,
+  "cyclomatic_max": 21.0,
+  "fns_cyclomatic_over_pct": 3.03,
+  "cognitive_mean": 1.61,
+  "cognitive_p90": 3.0,
+  "cognitive_p99": 27.44,
   "cognitive_max": 38.0,
   "fns_cognitive_over_pct": 3.03,
-  "mi_mean": 32.89,
-  "files_low_mi": 0,
   "max_nesting": 5,
+  "worst_fn": "transform (src/lib.rs:69)",
+  "mi_mean": 32.89,
+  "mi_min": 20.44,
+  "files_low_mi": 0,
+  "fns_low_mi": 0,
+  "halstead_bugs_per_kloc": 1.5,
+  "halstead_volume_p90": 258.81,
+  "halstead_difficulty_p90": 11.48,
+  "halstead_effort_p90": 3028.91,
+  "nargs_mean": 1.12,
+  "nargs_max": 4.0,
+  "fns_many_args": 0,
+  "nexits_mean": 0.7,
+  "nexits_max": 1.0,
+  "fns_many_exits": 0,
   "llvm_lines_per_kloc": 10516.17,
   "copies_per_fn": 1.72,
   "own_max_copies": 8,
@@ -574,6 +1039,7 @@
   "geiger_own_unsafe": 0,
   "geiger_deps_unsafe": 0,
   "hotspot_files": 0,
+  "top_hotspot": null,
   "hidden_coupling": 0,
   "commits_1y": 0
  },

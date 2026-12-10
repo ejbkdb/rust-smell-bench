@@ -6,7 +6,7 @@
  "crates": [
   "getrandom"
  ],
- "ran_at": "2026-12-10T04:52:57Z",
+ "ran_at": "2026-12-10T05:05:20Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -192,11 +192,24 @@
     "fns_cognitive_over": 0,
     "fns_cyclomatic_over": 2,
     "fns_cognitive_over_pct": 0.0,
+    "fns_cyclomatic_over_pct": 1.72,
+    "nargs_mean": 0.7,
+    "nargs_max": 3.0,
     "fns_many_args": 0,
+    "nexits_mean": 1.16,
+    "nexits_max": 4.0,
+    "fns_many_exits": 0,
     "mi_mean": 40.54,
+    "mi_min": 12.95,
+    "mi_p10": 22.82,
     "files_low_mi": 3,
+    "fns_low_mi": 0,
     "halstead_bugs": 8.5,
-    "halstead_effort_p90": 11870.99
+    "halstead_volume_p90": 594.34,
+    "halstead_difficulty_p90": 19.02,
+    "halstead_effort_p90": 11870.99,
+    "halstead_effort_max": 48973,
+    "worst_fn": "init (src/backends/linux_android_with_fallback.rs:21)"
    },
    "top": {
     "cognitive": [
@@ -207,7 +220,8 @@
       "cognitive": 9.0,
       "cyclomatic": 9.0,
       "sloc": 41.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 1.0
      },
      {
       "file": "src/backends/efi_rng.rs",
@@ -216,7 +230,8 @@
       "cognitive": 7.0,
       "cyclomatic": 8.0,
       "sloc": 71.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 3.0
      },
      {
       "file": "src/backends/rdrand.rs",
@@ -225,7 +240,8 @@
       "cognitive": 7.0,
       "cyclomatic": 6.0,
       "sloc": 42.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 4.0
      },
      {
       "file": "src/utils/sys_fill_exact.rs",
@@ -234,7 +250,8 @@
       "cognitive": 6.0,
       "cyclomatic": 10.0,
       "sloc": 28.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 3.0
      },
      {
       "file": "src/backends/wasm_js.rs",
@@ -243,7 +260,8 @@
       "cognitive": 6.0,
       "cyclomatic": 4.0,
       "sloc": 29.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 2.0
      },
      {
       "file": "src/error.rs",
@@ -252,7 +270,8 @@
       "cognitive": 5.0,
       "cyclomatic": 4.0,
       "sloc": 36.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "src/backends/use_file.rs",
@@ -261,7 +280,8 @@
       "cognitive": 4.0,
       "cyclomatic": 8.0,
       "sloc": 34.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 2.0
      },
      {
       "file": "src/backends/vxworks.rs",
@@ -270,7 +290,8 @@
       "cognitive": 4.0,
       "cyclomatic": 7.0,
       "sloc": 25.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 3.0
      },
      {
       "file": "src/backends/linux_raw.rs",
@@ -279,7 +300,8 @@
       "cognitive": 3.0,
       "cyclomatic": 11.0,
       "sloc": 24.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 4.0
      },
      {
       "file": "src/backends/hermit.rs",
@@ -288,7 +310,8 @@
       "cognitive": 3.0,
       "cyclomatic": 10.0,
       "sloc": 16.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 2.0
      },
      {
       "file": "src/backends/solaris.rs",
@@ -297,7 +320,8 @@
       "cognitive": 3.0,
       "cyclomatic": 6.0,
       "sloc": 20.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 3.0
      },
      {
       "file": "src/backends/rdrand.rs",
@@ -306,7 +330,8 @@
       "cognitive": 3.0,
       "cyclomatic": 6.0,
       "sloc": 13.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 2.0
      },
      {
       "file": "src/backends/getentropy.rs",
@@ -315,7 +340,8 @@
       "cognitive": 3.0,
       "cyclomatic": 5.0,
       "sloc": 15.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 3.0
      },
      {
       "file": "src/error.rs",
@@ -324,7 +350,8 @@
       "cognitive": 3.0,
       "cyclomatic": 4.0,
       "sloc": 15.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "src/backends/wasi_p2_3.rs",
@@ -333,7 +360,426 @@
       "cognitive": 3.0,
       "cyclomatic": 4.0,
       "sloc": 30.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "src/error.rs",
+      "line": 164,
+      "name": "internal_desc",
+      "cognitive": 1.0,
+      "cyclomatic": 15.0,
+      "sloc": 52.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/backends/linux_raw.rs",
+      "line": 146,
+      "name": "fill_inner",
+      "cognitive": 3.0,
+      "cyclomatic": 11.0,
+      "sloc": 24.0,
+      "nargs": 1.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/utils/sys_fill_exact.rs",
+      "line": 14,
+      "name": "sys_fill_exact",
+      "cognitive": 6.0,
+      "cyclomatic": 10.0,
+      "sloc": 28.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/backends/hermit.rs",
+      "line": 38,
+      "name": "fill_inner",
+      "cognitive": 3.0,
+      "cyclomatic": 10.0,
+      "sloc": 16.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/backends/linux_android_with_fallback.rs",
+      "line": 21,
+      "name": "init",
+      "cognitive": 9.0,
+      "cyclomatic": 9.0,
+      "sloc": 41.0,
+      "nargs": 0.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/backends/linux_raw.rs",
+      "line": 12,
+      "name": "getrandom_syscall",
+      "cognitive": 0.0,
+      "cyclomatic": 9.0,
+      "sloc": 132.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/backends/use_file.rs",
+      "line": 70,
+      "name": "open_or_wait",
+      "cognitive": 4.0,
+      "cyclomatic": 8.0,
+      "sloc": 34.0,
+      "nargs": 0.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/backends/efi_rng.rs",
+      "line": 21,
+      "name": "init",
+      "cognitive": 7.0,
+      "cyclomatic": 8.0,
+      "sloc": 71.0,
+      "nargs": 0.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/backends/vxworks.rs",
+      "line": 27,
+      "name": "fill_inner",
+      "cognitive": 4.0,
+      "cyclomatic": 7.0,
+      "sloc": 25.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/backends/use_file.rs",
+      "line": 195,
+      "name": "wait_until_rng_ready",
+      "cognitive": 2.0,
+      "cyclomatic": 6.0,
+      "sloc": 27.0,
+      "nargs": 0.0,
+      "nexits": 1.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "src/backends/efi_rng.rs",
+      "line": 21,
+      "name": "init",
+      "cognitive": 7.0,
+      "cyclomatic": 8.0,
+      "sloc": 71.0,
+      "nargs": 0.0,
+      "nexits": 3.0,
+      "effort": 48973.1
+     },
+     {
+      "file": "src/backends/linux_raw.rs",
+      "line": 12,
+      "name": "getrandom_syscall",
+      "cognitive": 0.0,
+      "cyclomatic": 9.0,
+      "sloc": 132.0,
+      "nargs": 3.0,
+      "nexits": 1.0,
+      "effort": 47770.0
+     },
+     {
+      "file": "src/backends/linux_raw.rs",
+      "line": 146,
+      "name": "fill_inner",
+      "cognitive": 3.0,
+      "cyclomatic": 11.0,
+      "sloc": 24.0,
+      "nargs": 1.0,
+      "nexits": 4.0,
+      "effort": 22801.1
+     },
+     {
+      "file": "src/error.rs",
+      "line": 164,
+      "name": "internal_desc",
+      "cognitive": 1.0,
+      "cyclomatic": 15.0,
+      "sloc": 52.0,
+      "nargs": 1.0,
+      "nexits": 2.0,
+      "effort": 19525.9
+     },
+     {
+      "file": "src/utils/sys_fill_exact.rs",
+      "line": 14,
+      "name": "sys_fill_exact",
+      "cognitive": 6.0,
+      "cyclomatic": 10.0,
+      "sloc": 28.0,
+      "nargs": 2.0,
+      "nexits": 3.0,
+      "effort": 18708.0
+     },
+     {
+      "file": "src/backends/hermit.rs",
+      "line": 38,
+      "name": "fill_inner",
+      "cognitive": 3.0,
+      "cyclomatic": 10.0,
+      "sloc": 16.0,
+      "nargs": 1.0,
+      "nexits": 2.0,
+      "effort": 17654.8
+     },
+     {
+      "file": "src/backends/linux_android_with_fallback.rs",
+      "line": 21,
+      "name": "init",
+      "cognitive": 9.0,
+      "cyclomatic": 9.0,
+      "sloc": 41.0,
+      "nargs": 0.0,
+      "nexits": 1.0,
+      "effort": 16442.2
+     },
+     {
+      "file": "src/backends/wasi_p2_3.rs",
+      "line": 43,
+      "name": "fill_inner",
+      "cognitive": 3.0,
+      "cyclomatic": 4.0,
+      "sloc": 30.0,
+      "nargs": 1.0,
+      "nexits": 1.0,
+      "effort": 15934.5
+     },
+     {
+      "file": "src/backends/rdrand.rs",
+      "line": 72,
+      "name": "init",
+      "cognitive": 7.0,
+      "cyclomatic": 6.0,
+      "sloc": 42.0,
+      "nargs": 0.0,
+      "nexits": 4.0,
+      "effort": 15804.2
+     },
+     {
+      "file": "src/backends/vxworks.rs",
+      "line": 27,
+      "name": "fill_inner",
+      "cognitive": 4.0,
+      "cyclomatic": 7.0,
+      "sloc": 25.0,
+      "nargs": 1.0,
+      "nexits": 3.0,
+      "effort": 13364.9
+     }
+    ],
+    "args": [
+     {
+      "file": "src/backends/netbsd.rs",
+      "line": 19,
+      "name": "polyfill_using_kern_arand",
+      "cognitive": 1.0,
+      "cyclomatic": 5.0,
+      "sloc": 22.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/backends/linux_raw.rs",
+      "line": 12,
+      "name": "getrandom_syscall",
+      "cognitive": 0.0,
+      "cyclomatic": 9.0,
+      "sloc": 132.0,
+      "nargs": 3.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/sys_rng.rs",
+      "line": 50,
+      "name": "try_fill_bytes",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 3.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 281,
+      "name": "fmt",
+      "cognitive": 3.0,
+      "cyclomatic": 3.0,
+      "sloc": 14.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 298,
+      "name": "fmt",
+      "cognitive": 3.0,
+      "cyclomatic": 4.0,
+      "sloc": 15.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/utils/sys_fill_exact.rs",
+      "line": 14,
+      "name": "sys_fill_exact",
+      "cognitive": 6.0,
+      "cyclomatic": 10.0,
+      "sloc": 28.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/utils/lazy_ptr.rs",
+      "line": 29,
+      "name": "cold_init",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 5.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/utils/lazy_ptr.rs",
+      "line": 38,
+      "name": "try_unsync_init",
+      "cognitive": 1.0,
+      "cyclomatic": 3.0,
+      "sloc": 10.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/utils/lazy_ptr.rs",
+      "line": 53,
+      "name": "unsync_init",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 4.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/utils/lazy_bool.rs",
+      "line": 23,
+      "name": "cold_init",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 5.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "src/backends/rdrand.rs",
+      "line": 72,
+      "name": "init",
+      "cognitive": 7.0,
+      "cyclomatic": 6.0,
+      "sloc": 42.0,
+      "nargs": 0.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/backends/linux_raw.rs",
+      "line": 146,
+      "name": "fill_inner",
+      "cognitive": 3.0,
+      "cyclomatic": 11.0,
+      "sloc": 24.0,
+      "nargs": 1.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "src/utils/sys_fill_exact.rs",
+      "line": 14,
+      "name": "sys_fill_exact",
+      "cognitive": 6.0,
+      "cyclomatic": 10.0,
+      "sloc": 28.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/backends/use_file.rs",
+      "line": 54,
+      "name": "open_readonly",
+      "cognitive": 2.0,
+      "cyclomatic": 4.0,
+      "sloc": 13.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/backends/solaris.rs",
+      "line": 24,
+      "name": "fill_inner",
+      "cognitive": 3.0,
+      "cyclomatic": 6.0,
+      "sloc": 20.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/backends/efi_rng.rs",
+      "line": 21,
+      "name": "init",
+      "cognitive": 7.0,
+      "cyclomatic": 8.0,
+      "sloc": 71.0,
+      "nargs": 0.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/backends/getentropy.rs",
+      "line": 22,
+      "name": "fill_inner",
+      "cognitive": 3.0,
+      "cyclomatic": 5.0,
+      "sloc": 15.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/backends/vxworks.rs",
+      "line": 27,
+      "name": "fill_inner",
+      "cognitive": 4.0,
+      "cyclomatic": 7.0,
+      "sloc": 25.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 164,
+      "name": "internal_desc",
+      "cognitive": 1.0,
+      "cyclomatic": 15.0,
+      "sloc": 52.0,
+      "nargs": 1.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "src/utils/lazy_bool.rs",
+      "line": 32,
+      "name": "unsync_init",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 7.0,
+      "nargs": 2.0,
+      "nexits": 2.0
      }
     ],
     "low_mi_files": [
@@ -409,7 +855,7 @@
      }
     ]
    },
-   "seconds": 0.1
+   "seconds": 0.0
   },
   "history": {
    "status": "ok",
@@ -503,7 +949,7 @@
       "score": 5.0
      },
      {
-      "file": "custom_impl_test/src/lib.rs",
+      "file": "src/backends/linux_raw.rs",
       "churn": 1,
       "complexity": 3.0,
       "score": 3.0
@@ -549,7 +995,7 @@
     "machete": [],
     "udeps": []
    },
-   "seconds": 2.2
+   "seconds": 2.1
   },
   "clippy": {
    "status": "ok",
@@ -618,7 +1064,7 @@
      }
     ]
    },
-   "seconds": 2.1
+   "seconds": 2.0
   },
   "modules": {
    "status": "ok",
@@ -802,7 +1248,7 @@
     ],
     "failures": []
    },
-   "seconds": 1.9
+   "seconds": 1.7
   },
   "geiger": {
    "status": "ok",
@@ -831,7 +1277,7 @@
     ],
     "failures": []
    },
-   "seconds": 2.0
+   "seconds": 2.3
   }
  },
  "commit": "c825e843b9fc1dd4b9b678241faeb4114efc0bf3",
@@ -850,13 +1296,32 @@
   "type_complexity": 0,
   "too_many_lines": 0,
   "cognitive_complexity": 0,
-  "cognitive_p90": 3.0,
+  "cyclomatic_mean": 2.72,
   "cyclomatic_p90": 6.0,
+  "cyclomatic_p99": 10.85,
+  "cyclomatic_max": 15.0,
+  "fns_cyclomatic_over_pct": 1.72,
+  "cognitive_mean": 1.15,
+  "cognitive_p90": 3.0,
+  "cognitive_p99": 7.0,
   "cognitive_max": 9.0,
   "fns_cognitive_over_pct": 0.0,
-  "mi_mean": 40.54,
-  "files_low_mi": 3,
   "max_nesting": 3,
+  "worst_fn": "init (src/backends/linux_android_with_fallback.rs:21)",
+  "mi_mean": 40.54,
+  "mi_min": 12.95,
+  "files_low_mi": 3,
+  "fns_low_mi": 0,
+  "halstead_bugs_per_kloc": 3.1,
+  "halstead_volume_p90": 594.34,
+  "halstead_difficulty_p90": 19.02,
+  "halstead_effort_p90": 11870.99,
+  "nargs_mean": 0.7,
+  "nargs_max": 3.0,
+  "fns_many_args": 0,
+  "nexits_mean": 1.16,
+  "nexits_max": 4.0,
+  "fns_many_exits": 0,
   "llvm_lines_per_kloc": 635.5,
   "copies_per_fn": 1.09,
   "own_max_copies": 1,
@@ -879,6 +1344,7 @@
   "geiger_own_unsafe": 67,
   "geiger_deps_unsafe": 99,
   "hotspot_files": 1,
+  "top_hotspot": "src/error.rs (5\u00d7 churn)",
   "hidden_coupling": 0,
   "commits_1y": 24
  },

@@ -7,7 +7,7 @@
   "digest",
   "crypto-common"
  ],
- "ran_at": "2026-12-10T04:53:46Z",
+ "ran_at": "2026-12-10T05:06:19Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -158,11 +158,24 @@
     "fns_cognitive_over": 0,
     "fns_cyclomatic_over": 6,
     "fns_cognitive_over_pct": 0.0,
+    "fns_cyclomatic_over_pct": 0.79,
+    "nargs_mean": 1.41,
+    "nargs_max": 5.0,
     "fns_many_args": 0,
+    "nexits_mean": 0.79,
+    "nexits_max": 10.0,
+    "fns_many_exits": 4,
     "mi_mean": 26.22,
+    "mi_min": 0.0,
+    "mi_p10": 4.9,
     "files_low_mi": 25,
+    "fns_low_mi": 0,
     "halstead_bugs": 25.3,
-    "halstead_effort_p90": 2735.9
+    "halstead_volume_p90": 246.54,
+    "halstead_difficulty_p90": 12.62,
+    "halstead_effort_p90": 2735.9,
+    "halstead_effort_max": 64478,
+    "worst_fn": "reset_mac_test (digest/src/dev/mac.rs:78)"
    },
    "top": {
     "cognitive": [
@@ -173,7 +186,8 @@
       "cognitive": 12.0,
       "cyclomatic": 15.0,
       "sloc": 50.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 5.0
      },
      {
       "file": "universal-hash/src/lib.rs",
@@ -182,7 +196,8 @@
       "cognitive": 12.0,
       "cyclomatic": 10.0,
       "sloc": 31.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 0.0
      },
      {
       "file": "cipher/src/stream/core_api.rs",
@@ -191,7 +206,8 @@
       "cognitive": 12.0,
       "cyclomatic": 7.0,
       "sloc": 31.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 0.0
      },
      {
       "file": "universal-hash/src/lib.rs",
@@ -200,7 +216,8 @@
       "cognitive": 12.0,
       "cyclomatic": 5.0,
       "sloc": 16.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 0.0
      },
      {
       "file": "aead/src/dev.rs",
@@ -209,7 +226,8 @@
       "cognitive": 11.0,
       "cyclomatic": 16.0,
       "sloc": 79.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 10.0
      },
      {
       "file": "cipher/src/stream/core_api.rs",
@@ -218,7 +236,8 @@
       "cognitive": 11.0,
       "cyclomatic": 6.0,
       "sloc": 23.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 0.0
      },
      {
       "file": "digest/src/dev/mac.rs",
@@ -227,7 +246,8 @@
       "cognitive": 9.0,
       "cyclomatic": 11.0,
       "sloc": 37.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 3.0
      },
      {
       "file": "digest/src/dev/xof.rs",
@@ -236,7 +256,8 @@
       "cognitive": 9.0,
       "cyclomatic": 11.0,
       "sloc": 46.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 5.0
      },
      {
       "file": "digest/src/dev/fixed.rs",
@@ -245,7 +266,8 @@
       "cognitive": 9.0,
       "cyclomatic": 7.0,
       "sloc": 35.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 5.0
      },
      {
       "file": "cipher/src/dev/stream.rs",
@@ -254,7 +276,8 @@
       "cognitive": 8.0,
       "cyclomatic": 5.0,
       "sloc": 25.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 4.0
      },
      {
       "file": "cipher/src/dev/block_mode.rs",
@@ -263,7 +286,8 @@
       "cognitive": 8.0,
       "cyclomatic": 5.0,
       "sloc": 35.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 8.0
      },
      {
       "file": "cipher/src/dev/block_mode.rs",
@@ -272,7 +296,8 @@
       "cognitive": 8.0,
       "cyclomatic": 5.0,
       "sloc": 35.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 8.0
      },
      {
       "file": "cipher/src/stream/core_api.rs",
@@ -281,7 +306,8 @@
       "cognitive": 8.0,
       "cyclomatic": 5.0,
       "sloc": 15.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 0.0
      },
      {
       "file": "aead/src/dev.rs",
@@ -290,7 +316,8 @@
       "cognitive": 6.0,
       "cyclomatic": 18.0,
       "sloc": 76.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 6.0
      },
      {
       "file": "elliptic-curve/src/secret_key.rs",
@@ -299,7 +326,426 @@
       "cognitive": 6.0,
       "cyclomatic": 9.0,
       "sloc": 21.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 3.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "aead/src/dev.rs",
+      "line": 30,
+      "name": "pass_test",
+      "cognitive": 6.0,
+      "cyclomatic": 18.0,
+      "sloc": 76.0,
+      "nargs": 1.0,
+      "nexits": 6.0
+     },
+     {
+      "file": "aead/src/dev.rs",
+      "line": 108,
+      "name": "fail_test",
+      "cognitive": 11.0,
+      "cyclomatic": 16.0,
+      "sloc": 79.0,
+      "nargs": 1.0,
+      "nexits": 10.0
+     },
+     {
+      "file": "digest/src/dev/mac.rs",
+      "line": 78,
+      "name": "reset_mac_test",
+      "cognitive": 12.0,
+      "cyclomatic": 15.0,
+      "sloc": 50.0,
+      "nargs": 2.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "password-hash/src/error.rs",
+      "line": 53,
+      "name": "fmt",
+      "cognitive": 1.0,
+      "cyclomatic": 13.0,
+      "sloc": 16.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "digest/src/dev/mac.rs",
+      "line": 39,
+      "name": "initialized_mac_test",
+      "cognitive": 9.0,
+      "cyclomatic": 11.0,
+      "sloc": 37.0,
+      "nargs": 4.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "digest/src/dev/xof.rs",
+      "line": 5,
+      "name": "xof_reset_test",
+      "cognitive": 9.0,
+      "cyclomatic": 11.0,
+      "sloc": 46.0,
+      "nargs": 1.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "universal-hash/src/lib.rs",
+      "line": 61,
+      "name": "update",
+      "cognitive": 12.0,
+      "cyclomatic": 10.0,
+      "sloc": 31.0,
+      "nargs": 4.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "elliptic-curve/src/secret_key.rs",
+      "line": 473,
+      "name": "try_from",
+      "cognitive": 6.0,
+      "cyclomatic": 9.0,
+      "sloc": 21.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "password-hash/src/lib.rs",
+      "line": 201,
+      "name": "verify_password",
+      "cognitive": 6.0,
+      "cyclomatic": 7.0,
+      "sloc": 24.0,
+      "nargs": 3.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "aead/src/lib.rs",
+      "line": 258,
+      "name": "encrypt_in_place",
+      "cognitive": 1.0,
+      "cyclomatic": 7.0,
+      "sloc": 25.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "aead/src/dev.rs",
+      "line": 108,
+      "name": "fail_test",
+      "cognitive": 11.0,
+      "cyclomatic": 16.0,
+      "sloc": 79.0,
+      "nargs": 1.0,
+      "nexits": 10.0,
+      "effort": 64478.5
+     },
+     {
+      "file": "aead/src/dev.rs",
+      "line": 30,
+      "name": "pass_test",
+      "cognitive": 6.0,
+      "cyclomatic": 18.0,
+      "sloc": 76.0,
+      "nargs": 1.0,
+      "nexits": 6.0,
+      "effort": 52042.4
+     },
+     {
+      "file": "digest/src/dev/mac.rs",
+      "line": 78,
+      "name": "reset_mac_test",
+      "cognitive": 12.0,
+      "cyclomatic": 15.0,
+      "sloc": 50.0,
+      "nargs": 2.0,
+      "nexits": 5.0,
+      "effort": 50889.9
+     },
+     {
+      "file": "digest/src/dev/xof.rs",
+      "line": 5,
+      "name": "xof_reset_test",
+      "cognitive": 9.0,
+      "cyclomatic": 11.0,
+      "sloc": 46.0,
+      "nargs": 1.0,
+      "nexits": 5.0,
+      "effort": 44321.8
+     },
+     {
+      "file": "digest/src/dev/mac.rs",
+      "line": 39,
+      "name": "initialized_mac_test",
+      "cognitive": 9.0,
+      "cyclomatic": 11.0,
+      "sloc": 37.0,
+      "nargs": 4.0,
+      "nexits": 3.0,
+      "effort": 30508.1
+     },
+     {
+      "file": "cipher/src/dev/block_mode.rs",
+      "line": 23,
+      "name": "encrypt",
+      "cognitive": 8.0,
+      "cyclomatic": 5.0,
+      "sloc": 35.0,
+      "nargs": 1.0,
+      "nexits": 8.0,
+      "effort": 28274.1
+     },
+     {
+      "file": "cipher/src/dev/block_mode.rs",
+      "line": 60,
+      "name": "decrypt",
+      "cognitive": 8.0,
+      "cyclomatic": 5.0,
+      "sloc": 35.0,
+      "nargs": 1.0,
+      "nexits": 8.0,
+      "effort": 28274.1
+     },
+     {
+      "file": "cipher/src/stream/core_api.rs",
+      "line": 299,
+      "name": "call",
+      "cognitive": 12.0,
+      "cyclomatic": 7.0,
+      "sloc": 31.0,
+      "nargs": 2.0,
+      "nexits": 0.0,
+      "effort": 20878.2
+     },
+     {
+      "file": "aead/src/lib.rs",
+      "line": 292,
+      "name": "decrypt_in_place",
+      "cognitive": 1.0,
+      "cyclomatic": 6.0,
+      "sloc": 25.0,
+      "nargs": 4.0,
+      "nexits": 1.0,
+      "effort": 20817.9
+     },
+     {
+      "file": "digest/src/dev/fixed.rs",
+      "line": 4,
+      "name": "fixed_reset_test",
+      "cognitive": 9.0,
+      "cyclomatic": 7.0,
+      "sloc": 35.0,
+      "nargs": 1.0,
+      "nexits": 5.0,
+      "effort": 20442.8
+     }
+    ],
+    "args": [
+     {
+      "file": "aead/src/lib.rs",
+      "line": 401,
+      "name": "decrypt_in_place_detached",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 9.0,
+      "nargs": 5.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "universal-hash/src/lib.rs",
+      "line": 61,
+      "name": "update",
+      "cognitive": 12.0,
+      "cyclomatic": 10.0,
+      "sloc": 31.0,
+      "nargs": 4.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "password-hash/src/lib.rs",
+      "line": 166,
+      "name": "hash_password_with_params",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 8.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "aead/src/lib.rs",
+      "line": 258,
+      "name": "encrypt_in_place",
+      "cognitive": 1.0,
+      "cyclomatic": 7.0,
+      "sloc": 25.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "aead/src/lib.rs",
+      "line": 292,
+      "name": "decrypt_in_place",
+      "cognitive": 1.0,
+      "cyclomatic": 6.0,
+      "sloc": 25.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "aead/src/lib.rs",
+      "line": 374,
+      "name": "encrypt_in_place",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 8.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "aead/src/lib.rs",
+      "line": 383,
+      "name": "encrypt_in_place_detached",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 8.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "aead/src/lib.rs",
+      "line": 392,
+      "name": "decrypt_in_place",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 8.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "digest/src/dev/mac.rs",
+      "line": 39,
+      "name": "initialized_mac_test",
+      "cognitive": 9.0,
+      "cyclomatic": 11.0,
+      "sloc": 37.0,
+      "nargs": 4.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "cipher/src/tweak.rs",
+      "line": 46,
+      "name": "encrypt_block_b2b",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 8.0,
+      "nargs": 4.0,
+      "nexits": 0.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "aead/src/dev.rs",
+      "line": 108,
+      "name": "fail_test",
+      "cognitive": 11.0,
+      "cyclomatic": 16.0,
+      "sloc": 79.0,
+      "nargs": 1.0,
+      "nexits": 10.0
+     },
+     {
+      "file": "cipher/src/dev/block_mode.rs",
+      "line": 23,
+      "name": "encrypt",
+      "cognitive": 8.0,
+      "cyclomatic": 5.0,
+      "sloc": 35.0,
+      "nargs": 1.0,
+      "nexits": 8.0
+     },
+     {
+      "file": "cipher/src/dev/block_mode.rs",
+      "line": 60,
+      "name": "decrypt",
+      "cognitive": 8.0,
+      "cyclomatic": 5.0,
+      "sloc": 35.0,
+      "nargs": 1.0,
+      "nexits": 8.0
+     },
+     {
+      "file": "aead/src/dev.rs",
+      "line": 30,
+      "name": "pass_test",
+      "cognitive": 6.0,
+      "cyclomatic": 18.0,
+      "sloc": 76.0,
+      "nargs": 1.0,
+      "nexits": 6.0
+     },
+     {
+      "file": "digest/src/dev/mac.rs",
+      "line": 78,
+      "name": "reset_mac_test",
+      "cognitive": 12.0,
+      "cyclomatic": 15.0,
+      "sloc": 50.0,
+      "nargs": 2.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "digest/src/dev/fixed.rs",
+      "line": 4,
+      "name": "fixed_reset_test",
+      "cognitive": 9.0,
+      "cyclomatic": 7.0,
+      "sloc": 35.0,
+      "nargs": 1.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "digest/src/dev/xof.rs",
+      "line": 5,
+      "name": "xof_reset_test",
+      "cognitive": 9.0,
+      "cyclomatic": 11.0,
+      "sloc": 46.0,
+      "nargs": 1.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "cipher/src/dev/stream.rs",
+      "line": 21,
+      "name": "stream_cipher_test",
+      "cognitive": 8.0,
+      "cyclomatic": 5.0,
+      "sloc": 25.0,
+      "nargs": 1.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "cipher/src/dev/block_cipher.rs",
+      "line": 80,
+      "name": "encrypt_decrypt_test",
+      "cognitive": 3.0,
+      "cyclomatic": 2.0,
+      "sloc": 17.0,
+      "nargs": 1.0,
+      "nexits": 4.0
+     },
+     {
+      "file": "cipher/src/dev/block_cipher.rs",
+      "line": 99,
+      "name": "encrypt_test",
+      "cognitive": 3.0,
+      "cyclomatic": 1.0,
+      "sloc": 14.0,
+      "nargs": 1.0,
+      "nexits": 4.0
      }
     ],
     "low_mi_files": [
@@ -556,7 +1002,7 @@
     "machete": [],
     "udeps": []
    },
-   "seconds": 3.2
+   "seconds": 2.7
   },
   "clippy": {
    "status": "ok",
@@ -648,7 +1094,7 @@
      }
     ]
    },
-   "seconds": 3.2
+   "seconds": 2.6
   },
   "modules": {
    "status": "ok",
@@ -686,7 +1132,7 @@
     "reach_in": [],
     "failures": []
    },
-   "seconds": 1.9
+   "seconds": 2.1
   },
   "llvm_lines": {
    "status": "ok",
@@ -767,7 +1213,7 @@
     ],
     "failures": []
    },
-   "seconds": 4.4
+   "seconds": 4.5
   },
   "geiger": {
    "status": "ok",
@@ -812,7 +1258,7 @@
     ],
     "failures": []
    },
-   "seconds": 6.0
+   "seconds": 6.3
   }
  },
  "commit": "6c1eab1e083dca513e2feda52a622ee9a3541262",
@@ -822,7 +1268,7 @@
   "digest",
   "crypto-common"
  ],
- "duration_s": 21.2,
+ "duration_s": 20.5,
  "summary": {
   "kloc": 14.0,
   "clippy_per_kloc": 1.08,
@@ -832,13 +1278,32 @@
   "type_complexity": 0,
   "too_many_lines": 0,
   "cognitive_complexity": 0,
-  "cognitive_p90": 1.0,
+  "cyclomatic_mean": 1.57,
   "cyclomatic_p90": 3.0,
+  "cyclomatic_p99": 7.84,
+  "cyclomatic_max": 18.0,
+  "fns_cyclomatic_over_pct": 0.79,
+  "cognitive_mean": 0.39,
+  "cognitive_p90": 1.0,
+  "cognitive_p99": 9.0,
   "cognitive_max": 12.0,
   "fns_cognitive_over_pct": 0.0,
-  "mi_mean": 26.22,
-  "files_low_mi": 25,
   "max_nesting": 3,
+  "worst_fn": "reset_mac_test (digest/src/dev/mac.rs:78)",
+  "mi_mean": 26.22,
+  "mi_min": 0.0,
+  "files_low_mi": 25,
+  "fns_low_mi": 0,
+  "halstead_bugs_per_kloc": 1.81,
+  "halstead_volume_p90": 246.54,
+  "halstead_difficulty_p90": 12.62,
+  "halstead_effort_p90": 2735.9,
+  "nargs_mean": 1.41,
+  "nargs_max": 5.0,
+  "fns_many_args": 0,
+  "nexits_mean": 0.79,
+  "nexits_max": 10.0,
+  "fns_many_exits": 4,
   "llvm_lines_per_kloc": 1905.68,
   "copies_per_fn": 2.08,
   "own_max_copies": 1,
@@ -861,6 +1326,7 @@
   "geiger_own_unsafe": 0,
   "geiger_deps_unsafe": 212,
   "hotspot_files": 1,
+  "top_hotspot": "cipher/src/stream/core_api.rs (6\u00d7 churn)",
   "hidden_coupling": 1,
   "commits_1y": 139
  },

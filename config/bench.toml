@@ -25,6 +25,7 @@ type_complexity = 250
 # rust-code-analysis per-function
 fn_cognitive = 15
 fn_cyclomatic = 10
+fn_exits = 5            # return points per function
 low_mi = 20             # Visual Studio scale (0-100); below 20 = hard to maintain
 # smell-scan
 match_arms = 20

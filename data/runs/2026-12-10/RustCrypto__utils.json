@@ -7,7 +7,7 @@
   "cpufeatures",
   "block-buffer"
  ],
- "ran_at": "2026-12-10T04:53:31Z",
+ "ran_at": "2026-12-10T05:06:11Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -272,11 +272,24 @@
     "fns_cognitive_over": 4,
     "fns_cyclomatic_over": 10,
     "fns_cognitive_over_pct": 0.51,
+    "fns_cyclomatic_over_pct": 1.27,
+    "nargs_mean": 1.34,
+    "nargs_max": 6.0,
     "fns_many_args": 0,
+    "nexits_mean": 0.61,
+    "nexits_max": 6.0,
+    "fns_many_exits": 1,
     "mi_mean": 29.06,
+    "mi_min": 0.0,
+    "mi_p10": 10.78,
     "files_low_mi": 24,
+    "fns_low_mi": 0,
     "halstead_bugs": 39.4,
-    "halstead_effort_p90": 6013.35
+    "halstead_volume_p90": 388.64,
+    "halstead_difficulty_p90": 17.12,
+    "halstead_effort_p90": 6013.35,
+    "halstead_effort_max": 79382,
+    "worst_fn": "parse_meta (zeroize_derive/src/lib.rs:233)"
    },
    "top": {
     "cognitive": [
@@ -287,7 +300,8 @@
       "cognitive": 27.0,
       "cyclomatic": 18.0,
       "sloc": 85.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 1.0
      },
      {
       "file": "zeroize_derive/src/lib.rs",
@@ -296,7 +310,8 @@
       "cognitive": 26.0,
       "cyclomatic": 13.0,
       "sloc": 44.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "zeroize_derive/src/lib.rs",
@@ -305,7 +320,8 @@
       "cognitive": 21.0,
       "cyclomatic": 9.0,
       "sloc": 21.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "blobby/src/decode.rs",
@@ -314,7 +330,8 @@
       "cognitive": 17.0,
       "cyclomatic": 11.0,
       "sloc": 53.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 5.0
      },
      {
       "file": "zlint/src/lib.rs",
@@ -323,7 +340,8 @@
       "cognitive": 15.0,
       "cyclomatic": 19.0,
       "sloc": 53.0,
-      "nargs": 5.0
+      "nargs": 5.0,
+      "nexits": 1.0
      },
      {
       "file": "zlint/src/lib.rs",
@@ -332,7 +350,8 @@
       "cognitive": 15.0,
       "cyclomatic": 15.0,
       "sloc": 36.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 2.0
      },
      {
       "file": "zeroize_derive/src/lib.rs",
@@ -341,7 +360,8 @@
       "cognitive": 12.0,
       "cyclomatic": 7.0,
       "sloc": 15.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "zeroize_derive/src/lib.rs",
@@ -350,7 +370,8 @@
       "cognitive": 11.0,
       "cyclomatic": 13.0,
       "sloc": 65.0,
-      "nargs": 2.0
+      "nargs": 2.0,
+      "nexits": 1.0
      },
      {
       "file": "blobby/src/decode.rs",
@@ -359,7 +380,8 @@
       "cognitive": 11.0,
       "cyclomatic": 7.0,
       "sloc": 46.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 3.0
      },
      {
       "file": "wycheproof2blb/src/mac.rs",
@@ -368,7 +390,8 @@
       "cognitive": 10.0,
       "cyclomatic": 6.0,
       "sloc": 30.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 1.0
      },
      {
       "file": "wycheproof2blb/src/aead.rs",
@@ -377,7 +400,8 @@
       "cognitive": 10.0,
       "cyclomatic": 6.0,
       "sloc": 33.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 1.0
      },
      {
       "file": "wycheproof2blb/src/hkdf.rs",
@@ -386,7 +410,8 @@
       "cognitive": 9.0,
       "cyclomatic": 5.0,
       "sloc": 31.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 1.0
      },
      {
       "file": "blobby/src/bin/encode.rs",
@@ -395,7 +420,8 @@
       "cognitive": 7.0,
       "cyclomatic": 20.0,
       "sloc": 65.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 2.0
      },
      {
       "file": "blobby/src/encode.rs",
@@ -404,7 +430,8 @@
       "cognitive": 7.0,
       "cyclomatic": 13.0,
       "sloc": 62.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 1.0
      },
      {
       "file": "inout/src/reserved.rs",
@@ -413,7 +440,426 @@
       "cognitive": 7.0,
       "cyclomatic": 8.0,
       "sloc": 44.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 6.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "wycheproof2blb/src/main.rs",
+      "line": 38,
+      "name": "main",
+      "cognitive": 2.0,
+      "cyclomatic": 26.0,
+      "sloc": 121.0,
+      "nargs": 0.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "blobby/src/bin/encode.rs",
+      "line": 10,
+      "name": "main",
+      "cognitive": 7.0,
+      "cyclomatic": 20.0,
+      "sloc": 65.0,
+      "nargs": 4.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "zlint/src/lib.rs",
+      "line": 49,
+      "name": "deserialize",
+      "cognitive": 15.0,
+      "cyclomatic": 19.0,
+      "sloc": 53.0,
+      "nargs": 5.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "zeroize_derive/src/lib.rs",
+      "line": 233,
+      "name": "parse_meta",
+      "cognitive": 27.0,
+      "cyclomatic": 18.0,
+      "sloc": 85.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "zlint/src/lib.rs",
+      "line": 62,
+      "name": "visit_map",
+      "cognitive": 15.0,
+      "cyclomatic": 15.0,
+      "sloc": 36.0,
+      "nargs": 2.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "blobby/src/bin/decode.rs",
+      "line": 10,
+      "name": "main",
+      "cognitive": 5.0,
+      "cyclomatic": 14.0,
+      "sloc": 49.0,
+      "nargs": 3.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "zeroize_derive/src/lib.rs",
+      "line": 167,
+      "name": "parse",
+      "cognitive": 26.0,
+      "cyclomatic": 13.0,
+      "sloc": 44.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "zeroize_derive/src/lib.rs",
+      "line": 328,
+      "name": "generate_fields",
+      "cognitive": 11.0,
+      "cyclomatic": 13.0,
+      "sloc": 65.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "blobby/src/encode.rs",
+      "line": 45,
+      "name": "encode_blobs",
+      "cognitive": 7.0,
+      "cyclomatic": 13.0,
+      "sloc": 62.0,
+      "nargs": 1.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "blobby/src/decode.rs",
+      "line": 82,
+      "name": "parse_into_array",
+      "cognitive": 17.0,
+      "cyclomatic": 11.0,
+      "sloc": 53.0,
+      "nargs": 1.0,
+      "nexits": 5.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "blobby/src/encode.rs",
+      "line": 45,
+      "name": "encode_blobs",
+      "cognitive": 7.0,
+      "cyclomatic": 13.0,
+      "sloc": 62.0,
+      "nargs": 1.0,
+      "nexits": 1.0,
+      "effort": 79382.0
+     },
+     {
+      "file": "blobby/src/bin/encode.rs",
+      "line": 10,
+      "name": "main",
+      "cognitive": 7.0,
+      "cyclomatic": 20.0,
+      "sloc": 65.0,
+      "nargs": 4.0,
+      "nexits": 2.0,
+      "effort": 71546.4
+     },
+     {
+      "file": "blobby/src/decode.rs",
+      "line": 82,
+      "name": "parse_into_array",
+      "cognitive": 17.0,
+      "cyclomatic": 11.0,
+      "sloc": 53.0,
+      "nargs": 1.0,
+      "nexits": 5.0,
+      "effort": 70939.7
+     },
+     {
+      "file": "dbl/src/lib.rs",
+      "line": 149,
+      "name": "inv_dbl",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 31.0,
+      "nargs": 1.0,
+      "nexits": 1.0,
+      "effort": 50261.7
+     },
+     {
+      "file": "sponge-cursor/src/lib.rs",
+      "line": 180,
+      "name": "squeeze_inner_u64_le",
+      "cognitive": 5.0,
+      "cyclomatic": 5.0,
+      "sloc": 47.0,
+      "nargs": 6.0,
+      "nexits": 1.0,
+      "effort": 48705.0
+     },
+     {
+      "file": "blobby/src/decode.rs",
+      "line": 142,
+      "name": "parse_into_vec",
+      "cognitive": 11.0,
+      "cyclomatic": 7.0,
+      "sloc": 46.0,
+      "nargs": 1.0,
+      "nexits": 3.0,
+      "effort": 46679.0
+     },
+     {
+      "file": "wycheproof2blb/src/main.rs",
+      "line": 38,
+      "name": "main",
+      "cognitive": 2.0,
+      "cyclomatic": 26.0,
+      "sloc": 121.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 42343.4
+     },
+     {
+      "file": "sponge-cursor/src/lib.rs",
+      "line": 91,
+      "name": "absorb_u64_le",
+      "cognitive": 5.0,
+      "cyclomatic": 5.0,
+      "sloc": 46.0,
+      "nargs": 4.0,
+      "nexits": 1.0,
+      "effort": 40442.4
+     },
+     {
+      "file": "dbl/src/lib.rs",
+      "line": 118,
+      "name": "dbl",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 29.0,
+      "nargs": 1.0,
+      "nexits": 1.0,
+      "effort": 38636.3
+     },
+     {
+      "file": "zeroize_derive/src/lib.rs",
+      "line": 233,
+      "name": "parse_meta",
+      "cognitive": 27.0,
+      "cyclomatic": 18.0,
+      "sloc": 85.0,
+      "nargs": 4.0,
+      "nexits": 1.0,
+      "effort": 38480.0
+     }
+    ],
+    "args": [
+     {
+      "file": "sponge-cursor/src/lib.rs",
+      "line": 180,
+      "name": "squeeze_inner_u64_le",
+      "cognitive": 5.0,
+      "cyclomatic": 5.0,
+      "sloc": 47.0,
+      "nargs": 6.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "zlint/src/lib.rs",
+      "line": 49,
+      "name": "deserialize",
+      "cognitive": 15.0,
+      "cyclomatic": 19.0,
+      "sloc": 53.0,
+      "nargs": 5.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "sponge-cursor/src/lib.rs",
+      "line": 91,
+      "name": "absorb_u64_le",
+      "cognitive": 5.0,
+      "cyclomatic": 5.0,
+      "sloc": 46.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "sponge-cursor/src/lib.rs",
+      "line": 143,
+      "name": "squeeze_read_u64_le",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 14.0,
+      "nargs": 4.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "sponge-cursor/src/lib.rs",
+      "line": 163,
+      "name": "squeeze_xor_u64_le",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 14.0,
+      "nargs": 4.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "block-buffer/src/read.rs",
+      "line": 102,
+      "name": "write_block",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 25.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "block-buffer/src/lib.rs",
+      "line": 368,
+      "name": "digest_pad",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 35.0,
+      "nargs": 4.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "inout/src/reserved.rs",
+      "line": 68,
+      "name": "from_raw",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 14.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "zeroize_derive/src/lib.rs",
+      "line": 213,
+      "name": "parse_attr",
+      "cognitive": 3.0,
+      "cyclomatic": 6.0,
+      "sloc": 18.0,
+      "nargs": 4.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "zeroize_derive/src/lib.rs",
+      "line": 233,
+      "name": "parse_meta",
+      "cognitive": 27.0,
+      "cyclomatic": 18.0,
+      "sloc": 85.0,
+      "nargs": 4.0,
+      "nexits": 1.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "inout/src/reserved.rs",
+      "line": 168,
+      "name": "into_padded_blocks",
+      "cognitive": 7.0,
+      "cyclomatic": 8.0,
+      "sloc": 44.0,
+      "nargs": 1.0,
+      "nexits": 6.0
+     },
+     {
+      "file": "blobby/src/decode.rs",
+      "line": 82,
+      "name": "parse_into_array",
+      "cognitive": 17.0,
+      "cyclomatic": 11.0,
+      "sloc": 53.0,
+      "nargs": 1.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "block-buffer/src/lib.rs",
+      "line": 340,
+      "name": "deserialize",
+      "cognitive": 2.0,
+      "cyclomatic": 4.0,
+      "sloc": 18.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "block-padding/src/lib.rs",
+      "line": 168,
+      "name": "unpad",
+      "cognitive": 4.0,
+      "cyclomatic": 6.0,
+      "sloc": 13.0,
+      "nargs": 2.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "block-padding/src/lib.rs",
+      "line": 263,
+      "name": "raw_unpad",
+      "cognitive": 3.0,
+      "cyclomatic": 5.0,
+      "sloc": 13.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "block-padding/src/lib.rs",
+      "line": 305,
+      "name": "raw_unpad",
+      "cognitive": 3.0,
+      "cyclomatic": 5.0,
+      "sloc": 10.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "ctutils/checkct/checkct_macros/src/lib.rs",
+      "line": 14,
+      "name": "parse",
+      "cognitive": 2.0,
+      "cyclomatic": 6.0,
+      "sloc": 21.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "cmov/checkct/checkct_macros/src/lib.rs",
+      "line": 14,
+      "name": "parse",
+      "cognitive": 2.0,
+      "cyclomatic": 6.0,
+      "sloc": 21.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "blobby/src/decode.rs",
+      "line": 3,
+      "name": "read_vlq",
+      "cognitive": 2.0,
+      "cyclomatic": 5.0,
+      "sloc": 40.0,
+      "nargs": 1.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "blobby/src/decode.rs",
+      "line": 142,
+      "name": "parse_into_vec",
+      "cognitive": 11.0,
+      "cyclomatic": 7.0,
+      "sloc": 46.0,
+      "nargs": 1.0,
+      "nexits": 3.0
      }
     ],
     "low_mi_files": [
@@ -589,9 +1035,9 @@
       "score": 21.0
      },
      {
-      "file": "block-padding/src/lib.rs",
-      "churn": 1,
-      "complexity": 20.0,
+      "file": "cmov/src/backends/soft.rs",
+      "churn": 5,
+      "complexity": 4.0,
       "score": 20.0
      }
     ],
@@ -664,7 +1110,7 @@
     ],
     "cycles": []
    },
-   "seconds": 0.3
+   "seconds": 1.1
   },
   "unused_deps": {
    "status": "ok",
@@ -678,7 +1124,7 @@
     "machete": [],
     "udeps": []
    },
-   "seconds": 2.1
+   "seconds": 2.4
   },
   "clippy": {
    "status": "ok",
@@ -787,7 +1233,7 @@
      }
     ]
    },
-   "seconds": 2.1
+   "seconds": 1.9
   },
   "modules": {
    "status": "ok",
@@ -809,7 +1255,7 @@
     "reach_in": [],
     "failures": []
    },
-   "seconds": 10.7
+   "seconds": 8.7
   },
   "llvm_lines": {
    "status": "ok",
@@ -842,7 +1288,7 @@
     ],
     "failures": []
    },
-   "seconds": 2.0
+   "seconds": 2.4
   },
   "geiger": {
    "status": "ok",
@@ -885,7 +1331,7 @@
   "cpufeatures",
   "block-buffer"
  ],
- "duration_s": 24.2,
+ "duration_s": 23.5,
  "summary": {
   "kloc": 15.9,
   "clippy_per_kloc": 1.95,
@@ -895,13 +1341,32 @@
   "type_complexity": 0,
   "too_many_lines": 0,
   "cognitive_complexity": 0,
-  "cognitive_p90": 2.0,
+  "cyclomatic_mean": 1.6,
   "cyclomatic_p90": 3.0,
+  "cyclomatic_p99": 13.0,
+  "cyclomatic_max": 26.0,
+  "fns_cyclomatic_over_pct": 1.27,
+  "cognitive_mean": 0.57,
+  "cognitive_p90": 2.0,
+  "cognitive_p99": 11.0,
   "cognitive_max": 27.0,
   "fns_cognitive_over_pct": 0.51,
-  "mi_mean": 29.06,
-  "files_low_mi": 24,
   "max_nesting": 6,
+  "worst_fn": "parse_meta (zeroize_derive/src/lib.rs:233)",
+  "mi_mean": 29.06,
+  "mi_min": 0.0,
+  "files_low_mi": 24,
+  "fns_low_mi": 0,
+  "halstead_bugs_per_kloc": 2.48,
+  "halstead_volume_p90": 388.64,
+  "halstead_difficulty_p90": 17.12,
+  "halstead_effort_p90": 6013.35,
+  "nargs_mean": 1.34,
+  "nargs_max": 6.0,
+  "fns_many_args": 0,
+  "nexits_mean": 0.61,
+  "nexits_max": 6.0,
+  "fns_many_exits": 1,
   "llvm_lines_per_kloc": 0.38,
   "copies_per_fn": 1,
   "own_max_copies": 1,
@@ -924,6 +1389,7 @@
   "geiger_own_unsafe": 86,
   "geiger_deps_unsafe": 136,
   "hotspot_files": 0,
+  "top_hotspot": "zeroize_derive/src/lib.rs (3\u00d7 churn)",
   "hidden_coupling": 5,
   "commits_1y": 172
  },

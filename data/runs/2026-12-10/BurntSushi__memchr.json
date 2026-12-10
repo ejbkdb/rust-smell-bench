@@ -6,7 +6,7 @@
  "crates": [
   "memchr"
  ],
- "ran_at": "2026-12-10T04:53:37Z",
+ "ran_at": "2026-12-10T05:06:14Z",
  "runner": "local",
  "checks": {
   "smells": {
@@ -119,11 +119,24 @@
     "fns_cognitive_over": 30,
     "fns_cyclomatic_over": 50,
     "fns_cognitive_over_pct": 0.69,
+    "fns_cyclomatic_over_pct": 1.14,
+    "nargs_mean": 0.98,
+    "nargs_max": 18.0,
     "fns_many_args": 6,
+    "nexits_mean": 0.52,
+    "nexits_max": 8.0,
+    "fns_many_exits": 7,
     "mi_mean": 27.65,
+    "mi_min": 0.0,
+    "mi_p10": 0.0,
     "files_low_mi": 24,
+    "fns_low_mi": 0,
     "halstead_bugs": 292.3,
-    "halstead_effort_p90": 8813.19
+    "halstead_volume_p90": 491.54,
+    "halstead_difficulty_p90": 19.21,
+    "halstead_effort_p90": 8813.19,
+    "halstead_effort_max": 2228028,
+    "worst_fn": "test_append_permutations (benchmarks/haystacks/code/rust-library.rs:12153)"
    },
    "top": {
     "cognitive": [
@@ -134,7 +147,8 @@
       "cognitive": 46.0,
       "cyclomatic": 15.0,
       "sloc": 74.0,
-      "nargs": 4.0
+      "nargs": 4.0,
+      "nexits": 0.0
      },
      {
       "file": "benchmarks/haystacks/code/rust-library.rs",
@@ -143,7 +157,8 @@
       "cognitive": 41.0,
       "cyclomatic": 25.0,
       "sloc": 124.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 2.0
      },
      {
       "file": "benchmarks/haystacks/code/rust-library.rs",
@@ -152,7 +167,8 @@
       "cognitive": 40.0,
       "cyclomatic": 20.0,
       "sloc": 114.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "benchmarks/haystacks/code/rust-library.rs",
@@ -161,7 +177,8 @@
       "cognitive": 40.0,
       "cyclomatic": 20.0,
       "sloc": 94.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "benchmarks/haystacks/code/rust-library.rs",
@@ -170,7 +187,8 @@
       "cognitive": 37.0,
       "cyclomatic": 19.0,
       "sloc": 111.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "benchmarks/haystacks/code/rust-library.rs",
@@ -179,7 +197,8 @@
       "cognitive": 37.0,
       "cyclomatic": 19.0,
       "sloc": 93.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "benchmarks/haystacks/code/rust-library.rs",
@@ -188,7 +207,8 @@
       "cognitive": 34.0,
       "cyclomatic": 10.0,
       "sloc": 39.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 0.0
      },
      {
       "file": "benchmarks/haystacks/code/rust-library.rs",
@@ -197,7 +217,8 @@
       "cognitive": 34.0,
       "cyclomatic": 9.0,
       "sloc": 35.0,
-      "nargs": 1.0
+      "nargs": 1.0,
+      "nexits": 0.0
      },
      {
       "file": "src/memmem/searcher.rs",
@@ -206,7 +227,8 @@
       "cognitive": 33.0,
       "cyclomatic": 21.0,
       "sloc": 122.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 3.0
      },
      {
       "file": "benchmarks/haystacks/code/rust-library.rs",
@@ -215,7 +237,8 @@
       "cognitive": 33.0,
       "cyclomatic": 14.0,
       "sloc": 50.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "benchmarks/haystacks/code/rust-library.rs",
@@ -224,7 +247,8 @@
       "cognitive": 28.0,
       "cyclomatic": 14.0,
       "sloc": 86.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "benchmarks/haystacks/code/rust-library.rs",
@@ -233,7 +257,8 @@
       "cognitive": 28.0,
       "cyclomatic": 14.0,
       "sloc": 68.0,
-      "nargs": 0.0
+      "nargs": 0.0,
+      "nexits": 0.0
      },
      {
       "file": "src/arch/all/twoway.rs",
@@ -242,7 +267,8 @@
       "cognitive": 27.0,
       "cyclomatic": 16.0,
       "sloc": 50.0,
-      "nargs": 5.0
+      "nargs": 5.0,
+      "nexits": 4.0
      },
      {
       "file": "src/arch/all/twoway.rs",
@@ -251,7 +277,8 @@
       "cognitive": 27.0,
       "cyclomatic": 14.0,
       "sloc": 44.0,
-      "nargs": 5.0
+      "nargs": 5.0,
+      "nexits": 4.0
      },
      {
       "file": "benchmarks/haystacks/code/rust-library.rs",
@@ -260,7 +287,426 @@
       "cognitive": 27.0,
       "cyclomatic": 13.0,
       "sloc": 63.0,
-      "nargs": 3.0
+      "nargs": 3.0,
+      "nexits": 0.0
+     }
+    ],
+    "cyclomatic": [
+     {
+      "file": "benchmarks/engines/rust-memchr/main.rs",
+      "line": 7,
+      "name": "main",
+      "cognitive": 7.0,
+      "cyclomatic": 55.0,
+      "sloc": 58.0,
+      "nargs": 0.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "benchmarks/engines/rust-memchrold/main.rs",
+      "line": 5,
+      "name": "main",
+      "cognitive": 7.0,
+      "cyclomatic": 35.0,
+      "sloc": 48.0,
+      "nargs": 0.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 23000,
+      "name": "merge_sort",
+      "cognitive": 41.0,
+      "cyclomatic": 25.0,
+      "sloc": 124.0,
+      "nargs": 3.0,
+      "nexits": 2.0
+     },
+     {
+      "file": "benchmarks/shared/lib.rs",
+      "line": 120,
+      "name": "set",
+      "cognitive": 1.0,
+      "cyclomatic": 23.0,
+      "sloc": 24.0,
+      "nargs": 2.0,
+      "nexits": 1.0
+     },
+     {
+      "file": "src/memmem/searcher.rs",
+      "line": 44,
+      "name": "new",
+      "cognitive": 33.0,
+      "cyclomatic": 21.0,
+      "sloc": 122.0,
+      "nargs": 3.0,
+      "nexits": 3.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 37168,
+      "name": "test_sync",
+      "cognitive": 4.0,
+      "cyclomatic": 21.0,
+      "sloc": 67.0,
+      "nargs": 15.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 37237,
+      "name": "test_send",
+      "cognitive": 4.0,
+      "cyclomatic": 21.0,
+      "sloc": 67.0,
+      "nargs": 15.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 7976,
+      "name": "test_try_reserve",
+      "cognitive": 40.0,
+      "cyclomatic": 20.0,
+      "sloc": 114.0,
+      "nargs": 0.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 8094,
+      "name": "test_try_reserve_exact",
+      "cognitive": 40.0,
+      "cyclomatic": 20.0,
+      "sloc": 94.0,
+      "nargs": 0.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 12355,
+      "name": "test_try_reserve",
+      "cognitive": 37.0,
+      "cyclomatic": 19.0,
+      "sloc": 111.0,
+      "nargs": 0.0,
+      "nexits": 0.0
+     }
+    ],
+    "effort": [
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 11031,
+      "name": "subslice_patterns",
+      "cognitive": 0.0,
+      "cyclomatic": 3.0,
+      "sloc": 116.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 2228028.1
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 36217,
+      "name": "test_range_large",
+      "cognitive": 0.0,
+      "cyclomatic": 3.0,
+      "sloc": 67.0,
+      "nargs": 2.0,
+      "nexits": 0.0,
+      "effort": 651207.5
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 36138,
+      "name": "test_range_small",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 57.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 639036.5
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 29037,
+      "name": "test_cursor_move_peek",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 91.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 520263.2
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 35808,
+      "name": "test_basic_small",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 84.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 275589.7
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 23000,
+      "name": "merge_sort",
+      "cognitive": 41.0,
+      "cyclomatic": 25.0,
+      "sloc": 124.0,
+      "nargs": 3.0,
+      "nexits": 2.0,
+      "effort": 233076.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 41922,
+      "name": "insert",
+      "cognitive": 2.0,
+      "cyclomatic": 12.0,
+      "sloc": 199.0,
+      "nargs": 3.0,
+      "nexits": 0.0,
+      "effort": 225869.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 3038,
+      "name": "drain_filter_complex",
+      "cognitive": 0.0,
+      "cyclomatic": 6.0,
+      "sloc": 86.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 220837.2
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 34453,
+      "name": "test_difference_size_hint",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 62.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 215706.8
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 8322,
+      "name": "test_push_growth_strategy",
+      "cognitive": 16.0,
+      "cyclomatic": 17.0,
+      "sloc": 111.0,
+      "nargs": 0.0,
+      "nexits": 0.0,
+      "effort": 211307.8
+     }
+    ],
+    "args": [
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 36771,
+      "name": "test_borrow",
+      "cognitive": 0.0,
+      "cyclomatic": 10.0,
+      "sloc": 71.0,
+      "nargs": 18.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 37109,
+      "name": "test_variance",
+      "cognitive": 0.0,
+      "cyclomatic": 17.0,
+      "sloc": 57.0,
+      "nargs": 16.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 37168,
+      "name": "test_sync",
+      "cognitive": 4.0,
+      "cyclomatic": 21.0,
+      "sloc": 67.0,
+      "nargs": 15.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 37237,
+      "name": "test_send",
+      "cognitive": 4.0,
+      "cyclomatic": 21.0,
+      "sloc": 67.0,
+      "nargs": 15.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 34826,
+      "name": "test_sync",
+      "cognitive": 0.0,
+      "cyclomatic": 11.0,
+      "sloc": 37.0,
+      "nargs": 9.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 34865,
+      "name": "test_send",
+      "cognitive": 0.0,
+      "cyclomatic": 11.0,
+      "sloc": 37.0,
+      "nargs": 9.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 22880,
+      "name": "merge",
+      "cognitive": 16.0,
+      "cyclomatic": 13.0,
+      "sloc": 107.0,
+      "nargs": 7.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 36348,
+      "name": "test_range_finding_ill_order_in_range_ord",
+      "cognitive": 3.0,
+      "cyclomatic": 17.0,
+      "sloc": 38.0,
+      "nargs": 7.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 14735,
+      "name": "reserve",
+      "cognitive": 1.0,
+      "cyclomatic": 3.0,
+      "sloc": 18.0,
+      "nargs": 6.0,
+      "nexits": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 27188,
+      "name": "splice_nodes",
+      "cognitive": 4.0,
+      "cyclomatic": 3.0,
+      "sloc": 31.0,
+      "nargs": 6.0,
+      "nexits": 0.0
+     }
+    ],
+    "exits": [
+     {
+      "file": "src/arch/generic/memchr.rs",
+      "line": 143,
+      "name": "find_raw",
+      "cognitive": 23.0,
+      "cyclomatic": 11.0,
+      "sloc": 88.0,
+      "nargs": 3.0,
+      "nexits": 8.0
+     },
+     {
+      "file": "src/arch/generic/memchr.rs",
+      "line": 254,
+      "name": "rfind_raw",
+      "cognitive": 23.0,
+      "cyclomatic": 11.0,
+      "sloc": 76.0,
+      "nargs": 3.0,
+      "nexits": 8.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 32722,
+      "name": "is_subset",
+      "cognitive": 19.0,
+      "cyclomatic": 18.0,
+      "sloc": 57.0,
+      "nargs": 2.0,
+      "nexits": 8.0
+     },
+     {
+      "file": "src/arch/generic/memchr.rs",
+      "line": 493,
+      "name": "find_raw",
+      "cognitive": 15.0,
+      "cyclomatic": 9.0,
+      "sloc": 76.0,
+      "nargs": 3.0,
+      "nexits": 6.0
+     },
+     {
+      "file": "src/arch/generic/memchr.rs",
+      "line": 592,
+      "name": "rfind_raw",
+      "cognitive": 15.0,
+      "cyclomatic": 9.0,
+      "sloc": 64.0,
+      "nargs": 3.0,
+      "nexits": 6.0
+     },
+     {
+      "file": "src/arch/generic/memchr.rs",
+      "line": 765,
+      "name": "find_raw",
+      "cognitive": 15.0,
+      "cyclomatic": 9.0,
+      "sloc": 86.0,
+      "nargs": 3.0,
+      "nexits": 6.0
+     },
+     {
+      "file": "src/arch/generic/memchr.rs",
+      "line": 874,
+      "name": "rfind_raw",
+      "cognitive": 15.0,
+      "cyclomatic": 9.0,
+      "sloc": 74.0,
+      "nargs": 3.0,
+      "nexits": 6.0
+     },
+     {
+      "file": "src/arch/all/memchr.rs",
+      "line": 127,
+      "name": "find_raw",
+      "cognitive": 8.0,
+      "cyclomatic": 9.0,
+      "sloc": 45.0,
+      "nargs": 3.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/arch/all/memchr.rs",
+      "line": 197,
+      "name": "rfind_raw",
+      "cognitive": 8.0,
+      "cyclomatic": 9.0,
+      "sloc": 36.0,
+      "nargs": 3.0,
+      "nexits": 5.0
+     },
+     {
+      "file": "src/memmem/searcher.rs",
+      "line": 924,
+      "name": "is_effective",
+      "cognitive": 3.0,
+      "cyclomatic": 4.0,
+      "sloc": 15.0,
+      "nargs": 1.0,
+      "nexits": 4.0
      }
     ],
     "low_mi_files": [
@@ -336,7 +782,7 @@
      }
     ]
    },
-   "seconds": 4.7
+   "seconds": 4.1
   },
   "history": {
    "status": "ok",
@@ -412,12 +858,6 @@
       "score": 2.0
      },
      {
-      "file": "src/arch/x86_64/memchr.rs",
-      "churn": 1,
-      "complexity": 0.0,
-      "score": 0.0
-     },
-     {
       "file": "src/vector.rs",
       "churn": 2,
       "complexity": 0.0,
@@ -425,6 +865,12 @@
      },
      {
       "file": "src/arch/x86_64/mod.rs",
+      "churn": 1,
+      "complexity": 0.0,
+      "score": 0.0
+     },
+     {
+      "file": "src/arch/x86_64/memchr.rs",
       "churn": 1,
       "complexity": 0.0,
       "score": 0.0
@@ -450,7 +896,7 @@
     "fan_in": [],
     "cycles": []
    },
-   "seconds": 0.4
+   "seconds": 0.3
   },
   "unused_deps": {
    "status": "ok",
@@ -846,7 +1292,7 @@
     "deps": [],
     "failures": []
    },
-   "seconds": 1.0
+   "seconds": 0.9
   }
  },
  "commit": "9a179612d1a534ccd33546b9b21b44cc4ab3dfa6",
@@ -855,7 +1301,7 @@
  "analyzed_crates": [
   "memchr"
  ],
- "duration_s": 13.9,
+ "duration_s": 11.9,
  "summary": {
   "kloc": 68.0,
   "clippy_per_kloc": 7.73,
@@ -865,13 +1311,32 @@
   "type_complexity": 0,
   "too_many_lines": 1,
   "cognitive_complexity": 6,
-  "cognitive_p90": 2.0,
+  "cyclomatic_mean": 1.97,
   "cyclomatic_p90": 4.0,
+  "cyclomatic_p99": 11.0,
+  "cyclomatic_max": 55.0,
+  "fns_cyclomatic_over_pct": 1.14,
+  "cognitive_mean": 0.76,
+  "cognitive_p90": 2.0,
+  "cognitive_p99": 10.25,
   "cognitive_max": 46.0,
   "fns_cognitive_over_pct": 0.69,
-  "mi_mean": 27.65,
-  "files_low_mi": 24,
   "max_nesting": 4,
+  "worst_fn": "test_append_permutations (benchmarks/haystacks/code/rust-library.rs:12153)",
+  "mi_mean": 27.65,
+  "mi_min": 0.0,
+  "files_low_mi": 24,
+  "fns_low_mi": 0,
+  "halstead_bugs_per_kloc": 4.3,
+  "halstead_volume_p90": 491.54,
+  "halstead_difficulty_p90": 19.21,
+  "halstead_effort_p90": 8813.19,
+  "nargs_mean": 0.98,
+  "nargs_max": 18.0,
+  "fns_many_args": 6,
+  "nexits_mean": 0.52,
+  "nexits_max": 8.0,
+  "fns_many_exits": 7,
   "llvm_lines_per_kloc": 224.38,
   "copies_per_fn": 1.16,
   "own_max_copies": 9,
@@ -894,6 +1359,7 @@
   "geiger_own_unsafe": 2138,
   "geiger_deps_unsafe": 0,
   "hotspot_files": 2,
+  "top_hotspot": "src/arch/generic/memchr.rs (2\u00d7 churn)",
   "hidden_coupling": 0,
   "commits_1y": 13
  },
