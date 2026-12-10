@@ -1,6 +1,7 @@
 /work/
 /out/
-target/
+/scanner/target/
+/fixtures/smelly/target/
 __pycache__/
 *.pyc
 fixtures/smelly/Cargo.lock

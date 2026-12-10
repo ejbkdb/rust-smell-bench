@@ -75,7 +75,9 @@ class FixtureChecks(unittest.TestCase):
                            check=True)
         cls.tmp = Path(tempfile.mkdtemp(prefix="smelly-"))
         repo = cls.tmp / "repo"
-        shutil.copytree(FIXTURE, repo, ignore=shutil.ignore_patterns("target", "Cargo.lock"))
+        # skip cargo's build dir and lockfile, but keep the src/target/ module
+        shutil.copytree(FIXTURE, repo, ignore=lambda d, names: {
+            n for n in names if n == "Cargo.lock" or (n == "target" and Path(d).name != "src")})
         make_history(repo)
         cfg = load_config()
         skip = {name for name, cmd in TOOLS.items() if not have(cmd)}
@@ -214,6 +216,14 @@ class FixtureChecks(unittest.TestCase):
         self.assertGreaterEqual(self.metrics("history")["hidden_coupling_pairs"], 1)
         pair = self.result["checks"]["history"]["top"]["coupling"][0]
         self.assertEqual({pair["a"], pair["b"]}, {"smelly/src/a.rs", "smelly/src/b.rs"})
+
+    def test_module_named_target_is_included(self):
+        # src/target/ is a module (like cc-rs), not cargo's build dir: it must be scanned, and the
+        # clippy scratch copy must keep it or the crate fails to compile
+        self.assertEqual(self.metrics("smells")["files"], 7)
+        self.assertEqual(self.metrics("complexity")["files"], 7)
+        if "clippy" not in self.skipped:
+            self.assertEqual(self.result["checks"]["clippy"]["status"], "ok")
 
     def test_summary_has_every_metric(self):
         s = self.result["summary"]

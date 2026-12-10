@@ -98,8 +98,13 @@ def prepare_source(ctx: Context) -> tuple[Path, Counter]:
     """Copy the checkout (minus .git/target) and strip clippy suppressions from the copy."""
     dst = ctx.work_dir / "clippy-src"
     shutil.rmtree(dst, ignore_errors=True)
-    shutil.copytree(ctx.repo_dir, dst, symlinks=True,
-                    ignore=shutil.ignore_patterns(".git", "target"))
+    root = ctx.repo_dir
+
+    def ignore(d: str, names: list[str]) -> set[str]:
+        in_src = "src" in Path(d).relative_to(root).parts
+        return {n for n in names if n == ".git" or (n == "target" and not in_src)}
+
+    shutil.copytree(root, dst, symlinks=True, ignore=ignore)
     removed: Counter = Counter()
     for f in dst.rglob("*"):
         if f.is_symlink() or not f.is_file():

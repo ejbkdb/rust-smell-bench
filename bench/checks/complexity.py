@@ -8,7 +8,8 @@ import shutil
 from ..common import CheckError, Context, is_product_source, mean, pct, sh
 
 NAME = "complexity"
-EXCLUDES = ["**/target/**", "**/tests/**", "**/benches/**", "**/examples/**", "**/fuzz/**",
+# no "**/target/**": it would also drop src/target/ modules; is_product_source filters build dirs
+EXCLUDES = ["**/tests/**", "**/benches/**", "**/examples/**", "**/fuzz/**",
             "**/.git/**", "**/build.rs"]
 
 

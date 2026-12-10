@@ -22,6 +22,8 @@ class Parsers(unittest.TestCase):
         self.assertFalse(is_product_source("tests/it.rs"))
         self.assertFalse(is_product_source("crates/a/benches/b.rs"))
         self.assertFalse(is_product_source("build.rs"))
+        self.assertFalse(is_product_source("target/debug/build/x/out/gen.rs"))
+        self.assertTrue(is_product_source("src/target/apple.rs"))  # module named target
         self.assertFalse(is_product_source("README.md"))
 
     def test_module_key(self):

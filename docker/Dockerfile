@@ -31,6 +31,10 @@ RUN cargo build --release --locked --manifest-path /src/scanner/Cargo.toml \
  && cp /src/scanner/target/release/smell-scan /opt/tools/bin/
 
 FROM base
+ARG RUST_VERSION=1.100.1
+# Measure every repo on the pinned toolchain: overrides repos' rust-toolchain.toml files, which
+# would otherwise make rustup try to install other toolchains/components (cargo +nightly still works).
+ENV RUSTUP_TOOLCHAIN=${RUST_VERSION}
 COPY --from=tools /opt/tools/bin/ /usr/local/bin/
 LABEL org.opencontainers.image.description="rust-smell-bench analysis toolchain"
 WORKDIR /repo

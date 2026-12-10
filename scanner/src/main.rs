@@ -461,11 +461,14 @@ impl<'ast, 'a> Visit<'ast> for FileVisitor<'a> {
     }
 }
 
-fn skip_dir(p: &Path) -> bool {
-    p.file_name().and_then(|n| n.to_str()).is_some_and(|n| {
-        matches!(n, "target" | ".git" | "tests" | "benches" | "examples" | "fuzz" | "testdata" | "test-data")
-            || n.starts_with('.')
-    })
+fn skip_dir(rel: &Path) -> bool {
+    let Some(name) = rel.file_name().and_then(|n| n.to_str()) else { return false };
+    // `target` is cargo's build dir unless it's a module inside src/ (e.g. cc-rs src/target/)
+    if name == "target" {
+        return !rel.parent().is_some_and(|p| p.components().any(|c| c.as_os_str() == "src"));
+    }
+    matches!(name, ".git" | "tests" | "benches" | "examples" | "fuzz" | "testdata" | "test-data")
+        || name.starts_with('.')
 }
 
 fn main() {
@@ -502,7 +505,9 @@ fn main() {
     let mut offenders: BTreeMap<&'static str, Vec<Offender>> = BTreeMap::new();
     let mut parse_errors: Vec<String> = Vec::new();
 
-    let walker = WalkDir::new(&root).into_iter().filter_entry(|e| e.depth() == 0 || !skip_dir(e.path()));
+    let walker = WalkDir::new(&root)
+        .into_iter()
+        .filter_entry(|e| e.depth() == 0 || !skip_dir(e.path().strip_prefix(&root).unwrap_or(e.path())));
     for entry in walker.filter_map(Result::ok) {
         let p = entry.path();
         if !entry.file_type().is_file() || p.extension().and_then(|e| e.to_str()) != Some("rs") {

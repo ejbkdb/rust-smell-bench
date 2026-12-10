@@ -130,7 +130,13 @@ def is_product_source(rel_path: str) -> bool:
     parts = Path(rel_path).parts
     if not rel_path.endswith(".rs") or parts[-1] == "build.rs":
         return False
-    return not any(p in SKIP_PARTS or p.startswith(".") for p in parts[:-1])
+    for i, p in enumerate(parts[:-1]):
+        if p.startswith("."):
+            return False
+        # `target` is cargo's build dir unless it's a module inside src/ (e.g. cc-rs src/target/)
+        if p in SKIP_PARTS and not (p == "target" and "src" in parts[:i]):
+            return False
+    return True
 
 
 def pct(values: list[float], q: float) -> float:
