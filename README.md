@@ -5,7 +5,42 @@ matrix clones each repository, runs every check below, commits the numbers to `d
 publishes a dashboard to GitHub Pages.
 
 <!-- bench:start -->
-_No results yet. Run the `bench` workflow._
+_Last run: 2026-12-10 · 32 repos · [dashboard](https://ejbkdb.github.io/rust-smell-bench/)_
+
+| # | Repo | KLOC | Clippy warnings / KLOC | Cognitive p90 | % fns cognitive > 15 | unwrap+expect / KLOC | .clone() / KLOC | Module cycles | Unused deps | Unsafe blocks w/o SAFETY | Churn x complexity hotspots |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | [dtolnay/syn](https://github.com/dtolnay/syn) | 55 | 7.06 | 2 | 1.38 | 1.11 | 16.08 | – | 0 | 30 | 2 |
+| 2 | [rust-lang/hashbrown](https://github.com/rust-lang/hashbrown) | 23.8 | 6.9 | 2 | 0.17 | 0.08 | 2.31 | 2 | 0 | 254 | 3 |
+| 3 | [rust-random/getrandom](https://github.com/rust-random/getrandom) | 2.7 | 5.84 | 3 | 0 | 4.02 | 0 | 0 | 0 | 66 | 1 |
+| 4 | [rust-random/rand](https://github.com/rust-random/rand) | 10.5 | 16.69 | 3 | 0.74 | 1.33 | 1.71 | 1 | 0 | 0 | 0 |
+| 6 | [bitflags/bitflags](https://github.com/bitflags/bitflags) | 3.7 | 4.91 | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 7 | [marshallpierce/rust-base64](https://github.com/marshallpierce/rust-base64) | 8.9 | 8.09 | 4 | 0.73 | 8.09 | 0.56 | 1 | 0 | 0 | 1 |
+| 8 | [dtolnay/thiserror](https://github.com/dtolnay/thiserror) | 3 | 9.44 | 15.1 | 10.45 | 4.72 | 2.7 | 2 | 0 | 0 | 0 |
+| 11 | [rust-lang/libc](https://github.com/rust-lang/libc) | 141.2 | 5.98 | 3 | 2.18 | 0.6 | 0.21 | 3 | 0 | 66 | 6 |
+| 12 | [dtolnay/quote](https://github.com/dtolnay/quote) | 2.7 | 3.33 | 1 | 0 | 0.74 | 2.22 | 1 | 0 | 0 | 0 |
+| 13 | [indexmap-rs/indexmap](https://github.com/indexmap-rs/indexmap) | 13.9 | 8.4 | 1 | 0 | 0.86 | 1.87 | 3 | 0 | 7 | 1 |
+| 14 | [dtolnay/proc-macro2](https://github.com/dtolnay/proc-macro2) | 6 | 28.52 | 4 | 0.83 | 1.82 | 1 | 1 | 0 | 3 | 0 |
+| 15 | [RustCrypto/utils](https://github.com/RustCrypto/utils) | 15.9 | 1.95 | 2 | 0.51 | 3.4 | 1.45 | 0 | 0 | 49 | 0 |
+| 16 | [dtolnay/unicode-ident](https://github.com/dtolnay/unicode-ident) | 1.5 | 2.63 | 9 | 5.71 | 6.57 | 0 | 0 | 0 | 2 | 1 |
+| 17 | [BurntSushi/memchr](https://github.com/BurntSushi/memchr) | 68 | 7.73 | 2 | 0.69 | 0.07 | 0.03 | 1 | 0 | 2 | 2 |
+| 18 | [rust-itertools/itertools](https://github.com/rust-itertools/itertools) | 15.6 | 8.24 | 3 | 0.35 | 0.7 | 2.11 | 0 | 0 | 4 | 3 |
+| 19 | [rust-lang/cfg-if](https://github.com/rust-lang/cfg-if) | 0.2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 20 | [RustCrypto/traits](https://github.com/RustCrypto/traits) | 14 | 1.08 | 1 | 0 | 2.87 | 1.86 | 0 | 0 | 0 | 1 |
+| 21 | [serde-rs/json](https://github.com/serde-rs/json) | 18.6 | 14.13 | 2 | 0.37 | 0.7 | 0.05 | 2 | 0 | 7 | 0 |
+| 22 | [dtolnay/itoa](https://github.com/dtolnay/itoa) | 0.5 | 74.9 | 1.8 | 0 | 0 | 0 | 0 | 0 | 7 | 1 |
+| 23 | [serde-rs/serde](https://github.com/serde-rs/serde) | 26.3 | 20.1 | 3 | 1.75 | 0.76 | 2.55 | 3 | 0 | 2 | 2 |
+| 27 | [RustCrypto/hashes](https://github.com/RustCrypto/hashes) | 17.3 | 13.8 | 1 | 0.41 | 2.42 | 0.23 | 0 | 0 | 33 | 0 |
+| 30 | [rust-lang/log](https://github.com/rust-lang/log) | 5.8 | 7.73 | 1 | 0 | 1.37 | 1.03 | 0 | 0 | 3 | 1 |
+| 31 | [rust-lang/cc-rs](https://github.com/rust-lang/cc-rs) | 17 | 8.05 | 4 | 1.73 | 1.88 | 2.29 | 1 | 0 | 65 | 3 |
+| 32 | [matklad/once_cell](https://github.com/matklad/once_cell) | 2.7 | 17.51 | 2 | 0 | 1.46 | 1.82 | 0 | 0 | 29 | 0 |
+| 33 | [smallvec/smallvec](https://github.com/smallvec/smallvec) | 4.6 | 22.18 | 2 | 0 | 0.22 | 1.32 | 1 | 0 | 63 | 3 |
+| 34 | [winnow-rs/winnow](https://github.com/winnow-rs/winnow) | 40.4 | 17.19 | 2 | 0.5 | 0.05 | 1.14 | 1 | 0 | 2 | 2 |
+| 35 | [withoutboats/heck](https://github.com/withoutboats/heck) | 0.9 | 18.48 | 3 | 3.03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 36 | [cuviper/autocfg](https://github.com/cuviper/autocfg) | 1 | 22.73 | 2 | 0 | 3.1 | 0 | 0 | 0 | 0 | 0 |
+| 37 | [rust-lang/socket2](https://github.com/rust-lang/socket2) | 8.5 | 28.08 | 1 | 0 | 0.12 | 0 | 1 | 0 | 169 | 1 |
+| 38 | [comex/rust-shlex](https://github.com/comex/rust-shlex) | 0.8 | 38.1 | 6.5 | 2.17 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 39 | [rust-lang/regex](https://github.com/rust-lang/regex) | 157.7 | 11.63 | 3 | 1.22 | 2.64 | 1.4 | 1 | 0 | 21 | 4 |
+| 40 | [bytecodealliance/rustix](https://github.com/bytecodealliance/rustix) | 72.3 | 1.88 | 1 | 0.06 | 0.87 | 0.14 | 1 | 0 | 860 | 3 |
 <!-- bench:end -->
 
 ## What gets measured

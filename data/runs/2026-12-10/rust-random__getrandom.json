@@ -1,0 +1,891 @@
+{
+ "schema": 1,
+ "repo": "rust-random/getrandom",
+ "url": "https://github.com/rust-random/getrandom",
+ "rank": 3,
+ "crates": [
+  "getrandom"
+ ],
+ "ran_at": "2026-12-10T04:52:57Z",
+ "runner": "local",
+ "checks": {
+  "smells": {
+   "status": "ok",
+   "metrics": {
+    "arc_mutex": 0,
+    "arc_rwlock": 0,
+    "big_impls": 0,
+    "clone_calls": 0,
+    "code_lines": 1850,
+    "deep_if_let": 0,
+    "deep_nesting_fns": 0,
+    "expect_calls": 11,
+    "fields": 4,
+    "files": 37,
+    "god_structs": 0,
+    "huge_matches": 0,
+    "impls": 11,
+    "items": 152,
+    "lifetime_soup_types": 0,
+    "matches": 20,
+    "max_if_let_depth": 1,
+    "max_impl_lines": 172,
+    "max_match_arms": 14,
+    "max_nesting": 3,
+    "max_struct_fields": 1,
+    "max_type_lifetimes": 0,
+    "pub_fields": 0,
+    "pub_items": 55,
+    "rc_refcell": 0,
+    "structs": 5,
+    "unsafe_blocks": 84,
+    "unsafe_blocks_undocumented": 66,
+    "unsafe_fns": 10,
+    "unsafe_fns_undocumented": 10,
+    "unsafe_impls": 0,
+    "unwrap_calls": 0,
+    "shared_mut": 0,
+    "pub_item_ratio": 0.362,
+    "pub_field_ratio": 0.0,
+    "parse_errors": 0
+   },
+   "top": {
+    "undocumented_unsafe": [
+     {
+      "file": "custom_impl_test/src/lib.rs",
+      "line": 54,
+      "name": "custom_impl",
+      "value": 1
+     },
+     {
+      "file": "custom_impl_test/src/lib.rs",
+      "line": 61,
+      "name": "custom_impl",
+      "value": 1
+     },
+     {
+      "file": "custom_impl_test/src/lib.rs",
+      "line": 69,
+      "name": "__getrandom_v03_custom",
+      "value": 1
+     },
+     {
+      "file": "nopanic_check/src/lib.rs",
+      "line": 15,
+      "name": "getrandom_wrapper",
+      "value": 1
+     },
+     {
+      "file": "nopanic_check/src/lib.rs",
+      "line": 17,
+      "name": "getrandom_wrapper",
+      "value": 1
+     },
+     {
+      "file": "nopanic_check/src/lib.rs",
+      "line": 27,
+      "name": "__getrandom_v03_custom",
+      "value": 1
+     },
+     {
+      "file": "src/backends/apple.rs",
+      "line": 10,
+      "name": "fill_inner",
+      "value": 1
+     },
+     {
+      "file": "src/backends/custom.rs",
+      "line": 12,
+      "name": "fill_inner",
+      "value": 1
+     },
+     {
+      "file": "src/backends/efi_rng.rs",
+      "line": 32,
+      "name": "init",
+      "value": 1
+     },
+     {
+      "file": "src/backends/efi_rng.rs",
+      "line": 54,
+      "name": "init",
+      "value": 1
+     },
+     {
+      "file": "src/backends/efi_rng.rs",
+      "line": 68,
+      "name": "init",
+      "value": 1
+     },
+     {
+      "file": "src/backends/efi_rng.rs",
+      "line": 75,
+      "name": "init",
+      "value": 1
+     },
+     {
+      "file": "src/backends/efi_rng.rs",
+      "line": 103,
+      "name": "fill_inner",
+      "value": 1
+     },
+     {
+      "file": "src/backends/esp_idf.rs",
+      "line": 18,
+      "name": "fill_inner",
+      "value": 1
+     },
+     {
+      "file": "src/backends/fuchsia.rs",
+      "line": 14,
+      "name": "fill_inner",
+      "value": 1
+     }
+    ],
+    "unwrap_files": [
+     {
+      "file": "src/error.rs",
+      "count": 3
+     },
+     {
+      "file": "src/backends/vxworks.rs",
+      "count": 2
+     },
+     {
+      "file": "src/backends/wasm_js.rs",
+      "count": 2
+     },
+     {
+      "file": "src/backends/windows_legacy.rs",
+      "count": 2
+     },
+     {
+      "file": "src/backends/netbsd.rs",
+      "count": 1
+     },
+     {
+      "file": "src/util.rs",
+      "count": 1
+     }
+    ],
+    "clone_files": []
+   },
+   "seconds": 0.0
+  },
+  "complexity": {
+   "status": "ok",
+   "metrics": {
+    "files": 37,
+    "sloc": 2738,
+    "ploc": 1850,
+    "lloc": 397,
+    "cloc": 610,
+    "functions": 116,
+    "cyclomatic_mean": 2.72,
+    "cyclomatic_p90": 6.0,
+    "cyclomatic_p99": 10.85,
+    "cyclomatic_max": 15.0,
+    "cognitive_mean": 1.15,
+    "cognitive_p90": 3.0,
+    "cognitive_p99": 7.0,
+    "cognitive_max": 9.0,
+    "fns_cognitive_over": 0,
+    "fns_cyclomatic_over": 2,
+    "fns_cognitive_over_pct": 0.0,
+    "fns_many_args": 0,
+    "mi_mean": 40.54,
+    "files_low_mi": 3,
+    "halstead_bugs": 8.5,
+    "halstead_effort_p90": 11870.99
+   },
+   "top": {
+    "cognitive": [
+     {
+      "file": "src/backends/linux_android_with_fallback.rs",
+      "line": 21,
+      "name": "init",
+      "cognitive": 9.0,
+      "cyclomatic": 9.0,
+      "sloc": 41.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/backends/efi_rng.rs",
+      "line": 21,
+      "name": "init",
+      "cognitive": 7.0,
+      "cyclomatic": 8.0,
+      "sloc": 71.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/backends/rdrand.rs",
+      "line": 72,
+      "name": "init",
+      "cognitive": 7.0,
+      "cyclomatic": 6.0,
+      "sloc": 42.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/utils/sys_fill_exact.rs",
+      "line": 14,
+      "name": "sys_fill_exact",
+      "cognitive": 6.0,
+      "cyclomatic": 10.0,
+      "sloc": 28.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/backends/wasm_js.rs",
+      "line": 28,
+      "name": "fill_inner",
+      "cognitive": 6.0,
+      "cyclomatic": 4.0,
+      "sloc": 29.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 113,
+      "name": "raw_os_error",
+      "cognitive": 5.0,
+      "cyclomatic": 4.0,
+      "sloc": 36.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/backends/use_file.rs",
+      "line": 70,
+      "name": "open_or_wait",
+      "cognitive": 4.0,
+      "cyclomatic": 8.0,
+      "sloc": 34.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/backends/vxworks.rs",
+      "line": 27,
+      "name": "fill_inner",
+      "cognitive": 4.0,
+      "cyclomatic": 7.0,
+      "sloc": 25.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/backends/linux_raw.rs",
+      "line": 146,
+      "name": "fill_inner",
+      "cognitive": 3.0,
+      "cyclomatic": 11.0,
+      "sloc": 24.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/backends/hermit.rs",
+      "line": 38,
+      "name": "fill_inner",
+      "cognitive": 3.0,
+      "cyclomatic": 10.0,
+      "sloc": 16.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/backends/solaris.rs",
+      "line": 24,
+      "name": "fill_inner",
+      "cognitive": 3.0,
+      "cyclomatic": 6.0,
+      "sloc": 20.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/backends/rdrand.rs",
+      "line": 56,
+      "name": "self_test",
+      "cognitive": 3.0,
+      "cyclomatic": 6.0,
+      "sloc": 13.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/backends/getentropy.rs",
+      "line": 22,
+      "name": "fill_inner",
+      "cognitive": 3.0,
+      "cyclomatic": 5.0,
+      "sloc": 15.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 298,
+      "name": "fmt",
+      "cognitive": 3.0,
+      "cyclomatic": 4.0,
+      "sloc": 15.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/backends/wasi_p2_3.rs",
+      "line": 43,
+      "name": "fill_inner",
+      "cognitive": 3.0,
+      "cyclomatic": 4.0,
+      "sloc": 30.0,
+      "nargs": 1.0
+     }
+    ],
+    "low_mi_files": [
+     {
+      "file": "src/error.rs",
+      "sloc": 313.0,
+      "cyclomatic": 44.0,
+      "cognitive": 18.0,
+      "mi": 12.9
+     },
+     {
+      "file": "src/backends/use_file.rs",
+      "sloc": 222.0,
+      "cyclomatic": 30.0,
+      "cognitive": 10.0,
+      "mi": 19.3
+     },
+     {
+      "file": "src/backends/rdrand.rs",
+      "sloc": 194.0,
+      "cyclomatic": 36.0,
+      "cognitive": 18.0,
+      "mi": 19.6
+     },
+     {
+      "file": "src/backends.rs",
+      "sloc": 189.0,
+      "cyclomatic": 30.0,
+      "cognitive": 0.0,
+      "mi": 22.0
+     },
+     {
+      "file": "src/backends/linux_raw.rs",
+      "sloc": 169.0,
+      "cyclomatic": 21.0,
+      "cognitive": 3.0,
+      "mi": 23.4
+     },
+     {
+      "file": "src/backends/rndr.rs",
+      "sloc": 141.0,
+      "cyclomatic": 19.0,
+      "cognitive": 8.0,
+      "mi": 26.5
+     },
+     {
+      "file": "src/lib.rs",
+      "sloc": 160.0,
+      "cyclomatic": 8.0,
+      "cognitive": 1.0,
+      "mi": 28.7
+     },
+     {
+      "file": "src/backends/efi_rng.rs",
+      "sloc": 117.0,
+      "cyclomatic": 12.0,
+      "cognitive": 9.0,
+      "mi": 28.9
+     },
+     {
+      "file": "custom_impl_test/src/lib.rs",
+      "sloc": 101.0,
+      "cyclomatic": 13.0,
+      "cognitive": 3.0,
+      "mi": 29.8
+     },
+     {
+      "file": "src/backends/linux_android_with_fallback.rs",
+      "sloc": 86.0,
+      "cyclomatic": 14.0,
+      "cognitive": 11.0,
+      "mi": 32.6
+     }
+    ]
+   },
+   "seconds": 0.1
+  },
+  "history": {
+   "status": "ok",
+   "metrics": {
+    "days": 365,
+    "commits": 24,
+    "files_changed": 36,
+    "churn_p90": 4.2,
+    "hotspot_files": 1,
+    "top10_score_share": 0.895,
+    "hidden_coupling_pairs": 0
+   },
+   "top": {
+    "hotspots": [
+     {
+      "file": "src/error.rs",
+      "churn": 5,
+      "complexity": 18.0,
+      "score": 90.0
+     },
+     {
+      "file": "src/backends/rdrand.rs",
+      "churn": 4,
+      "complexity": 18.0,
+      "score": 72.0
+     },
+     {
+      "file": "src/backends/use_file.rs",
+      "churn": 3,
+      "complexity": 10.0,
+      "score": 30.0
+     },
+     {
+      "file": "src/backends/rndr.rs",
+      "churn": 3,
+      "complexity": 8.0,
+      "score": 24.0
+     },
+     {
+      "file": "src/backends/linux_android_with_fallback.rs",
+      "churn": 2,
+      "complexity": 11.0,
+      "score": 22.0
+     },
+     {
+      "file": "src/backends/efi_rng.rs",
+      "churn": 2,
+      "complexity": 9.0,
+      "score": 18.0
+     },
+     {
+      "file": "src/backends/wasm_js.rs",
+      "churn": 2,
+      "complexity": 9.0,
+      "score": 18.0
+     },
+     {
+      "file": "src/backends/vxworks.rs",
+      "churn": 3,
+      "complexity": 5.0,
+      "score": 15.0
+     },
+     {
+      "file": "src/backends/getentropy.rs",
+      "churn": 3,
+      "complexity": 3.0,
+      "score": 9.0
+     },
+     {
+      "file": "src/backends/netbsd.rs",
+      "churn": 2,
+      "complexity": 4.0,
+      "score": 8.0
+     },
+     {
+      "file": "src/utils/sys_fill_exact.rs",
+      "churn": 1,
+      "complexity": 6.0,
+      "score": 6.0
+     },
+     {
+      "file": "src/backends/wasi_p2_3.rs",
+      "churn": 2,
+      "complexity": 3.0,
+      "score": 6.0
+     },
+     {
+      "file": "src/lib.rs",
+      "churn": 5,
+      "complexity": 1.0,
+      "score": 5.0
+     },
+     {
+      "file": "custom_impl_test/src/lib.rs",
+      "churn": 1,
+      "complexity": 3.0,
+      "score": 3.0
+     },
+     {
+      "file": "src/backends/windows_legacy.rs",
+      "churn": 1,
+      "complexity": 3.0,
+      "score": 3.0
+     }
+    ],
+    "coupling": []
+   },
+   "seconds": 0.0
+  },
+  "depgraph": {
+   "status": "ok",
+   "metrics": {
+    "workspace_crates": 1,
+    "internal_edges": 0,
+    "max_fan_out": 0,
+    "max_fan_in": 0,
+    "crate_cycles": 0,
+    "total_deps": 3,
+    "dep_edges": 3
+   },
+   "top": {
+    "fan_out": [],
+    "fan_in": [],
+    "cycles": []
+   },
+   "seconds": 0.7
+  },
+  "unused_deps": {
+   "status": "ok",
+   "metrics": {
+    "unused": 0,
+    "machete_unused": 0,
+    "udeps_unused": 0,
+    "udeps_unused_normal": 0
+   },
+   "top": {
+    "machete": [],
+    "udeps": []
+   },
+   "seconds": 2.2
+  },
+  "clippy": {
+   "status": "ok",
+   "metrics": {
+    "warnings": 16,
+    "distinct_lints": 7,
+    "too_many_arguments": 0,
+    "type_complexity": 0,
+    "too_many_lines": 0,
+    "cognitive_complexity": 0,
+    "group_pedantic": 16,
+    "build_errors": 0,
+    "source_allows": 4,
+    "strip_allows": true
+   },
+   "top": {
+    "lints": [
+     {
+      "lint": "doc_markdown",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "missing_errors_doc",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "inline_always",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "must_use_candidate",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "needless_continue",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "borrow_as_ptr",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "trivially_copy_pass_by_ref",
+      "count": 1,
+      "group": "pedantic"
+     }
+    ],
+    "source_allows": [
+     {
+      "lint": "upper_case_acronyms",
+      "count": 2
+     },
+     {
+      "lint": "cast_possible_truncation",
+      "count": 1
+     },
+     {
+      "lint": "cast_possible_wrap",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 2.1
+  },
+  "modules": {
+   "status": "ok",
+   "metrics": {
+    "modules": 10,
+    "items": 33,
+    "module_edges": 10,
+    "cycles": 0,
+    "modules_in_cycles": 0,
+    "largest_cycle": 0,
+    "max_fan_out": 4,
+    "max_fan_in": 5,
+    "reach_in_edges": 4,
+    "crates_analyzed": 1
+   },
+   "top": {
+    "cycles": [],
+    "fan_out": [
+     {
+      "crate": "getrandom",
+      "module": "getrandom::backends::linux_android_with_fallback",
+      "fan_out": 4
+     },
+     {
+      "crate": "getrandom",
+      "module": "getrandom::backends::use_file::sync",
+      "fan_out": 2
+     },
+     {
+      "crate": "getrandom",
+      "module": "getrandom::backends",
+      "fan_out": 1
+     },
+     {
+      "crate": "getrandom",
+      "module": "getrandom::backends::use_file",
+      "fan_out": 1
+     },
+     {
+      "crate": "getrandom",
+      "module": "getrandom::backends::use_file::utils",
+      "fan_out": 1
+     }
+    ],
+    "reach_in": [
+     {
+      "crate": "getrandom",
+      "from": "getrandom::backends::linux_android_with_fallback",
+      "to": "getrandom::backends::use_file",
+      "vis": "pub(self)"
+     },
+     {
+      "crate": "getrandom",
+      "from": "getrandom::backends::linux_android_with_fallback",
+      "to": "getrandom::backends::use_file::utils",
+      "vis": "pub(super)"
+     },
+     {
+      "crate": "getrandom",
+      "from": "getrandom::backends::use_file::sync",
+      "to": "getrandom::backends::use_file::utils",
+      "vis": "pub(super)"
+     },
+     {
+      "crate": "getrandom",
+      "from": "getrandom::backends::use_file::utils",
+      "to": "getrandom::backends::use_file::utils::get_errno::get_errno",
+      "vis": "pub(crate)"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 1.6
+  },
+  "llvm_lines": {
+   "status": "ok",
+   "metrics": {
+    "llvm_lines": 1740,
+    "copies": 73,
+    "functions": 67,
+    "copies_per_fn": 1.09,
+    "max_copies": 4,
+    "own_lines": 786,
+    "own_copies": 23,
+    "own_max_copies": 1
+   },
+   "top": {
+    "by_copies": [
+     {
+      "crate": "getrandom",
+      "lines": 95,
+      "copies": 4,
+      "fn": "<core::result::Result as core::ops::try_trait::Try>::branch"
+     },
+     {
+      "crate": "getrandom",
+      "lines": 40,
+      "copies": 2,
+      "fn": "<core::option::Option>::expect"
+     },
+     {
+      "crate": "getrandom",
+      "lines": 14,
+      "copies": 2,
+      "fn": "<core::fmt::Arguments>::new"
+     },
+     {
+      "crate": "getrandom",
+      "lines": 13,
+      "copies": 2,
+      "fn": "<core::result::Result as core::ops::try_trait::FromResidual>::from_residual"
+     },
+     {
+      "crate": "getrandom",
+      "lines": 190,
+      "copies": 1,
+      "fn": "core::sync::atomic::atomic_compare_exchange_weak"
+     }
+    ],
+    "own_by_copies": [
+     {
+      "crate": "getrandom",
+      "lines": 124,
+      "copies": 1,
+      "fn": "getrandom::backends::use_file::utils::sys_fill_exact"
+     },
+     {
+      "crate": "getrandom",
+      "lines": 85,
+      "copies": 1,
+      "fn": "<getrandom::error::Error as core::fmt::Display>::fmt"
+     },
+     {
+      "crate": "getrandom",
+      "lines": 71,
+      "copies": 1,
+      "fn": "getrandom::backends::use_file::sync::wait_until_rng_ready"
+     },
+     {
+      "crate": "getrandom",
+      "lines": 67,
+      "copies": 1,
+      "fn": "getrandom::backends::use_file::open_fd"
+     },
+     {
+      "crate": "getrandom",
+      "lines": 64,
+      "copies": 1,
+      "fn": "<getrandom::error::Error as core::fmt::Debug>::fmt"
+     },
+     {
+      "crate": "getrandom",
+      "lines": 61,
+      "copies": 1,
+      "fn": "getrandom::backends::use_file::open_or_wait"
+     },
+     {
+      "crate": "getrandom",
+      "lines": 49,
+      "copies": 1,
+      "fn": "getrandom::backends::use_file::fill_inner"
+     },
+     {
+      "crate": "getrandom",
+      "lines": 42,
+      "copies": 1,
+      "fn": "getrandom::backends::linux_android_with_fallback::init"
+     },
+     {
+      "crate": "getrandom",
+      "lines": 40,
+      "copies": 1,
+      "fn": "<getrandom::error::Error>::internal_desc"
+     },
+     {
+      "crate": "getrandom",
+      "lines": 32,
+      "copies": 1,
+      "fn": "getrandom::backends::use_file::open_readonly"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 1.9
+  },
+  "geiger": {
+   "status": "ok",
+   "metrics": {
+    "own_unsafe": 67,
+    "deps_unsafe": 99,
+    "packages": 3,
+    "forbid_unsafe": 0
+   },
+   "top": {
+    "own": [
+     {
+      "crate": "getrandom",
+      "unsafe_used": 67
+     }
+    ],
+    "deps": [
+     {
+      "package": "libc",
+      "unsafe_used": 99
+     },
+     {
+      "package": "cfg-if",
+      "unsafe_used": 0
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 2.0
+  }
+ },
+ "commit": "c825e843b9fc1dd4b9b678241faeb4114efc0bf3",
+ "commit_date": "2026-12-07T09:32:53+03:00",
+ "workspace": ".",
+ "analyzed_crates": [
+  "getrandom"
+ ],
+ "duration_s": 11.9,
+ "summary": {
+  "kloc": 2.7,
+  "clippy_per_kloc": 5.84,
+  "pedantic_per_kloc": 5.84,
+  "allows_per_kloc": 1.46,
+  "too_many_arguments": 0,
+  "type_complexity": 0,
+  "too_many_lines": 0,
+  "cognitive_complexity": 0,
+  "cognitive_p90": 3.0,
+  "cyclomatic_p90": 6.0,
+  "cognitive_max": 9.0,
+  "fns_cognitive_over_pct": 0.0,
+  "mi_mean": 40.54,
+  "files_low_mi": 3,
+  "max_nesting": 3,
+  "llvm_lines_per_kloc": 635.5,
+  "copies_per_fn": 1.09,
+  "own_max_copies": 1,
+  "module_cycles": 0,
+  "modules_in_cycles": 0,
+  "reach_in_per_kloc": 1.46,
+  "workspace_crates": 1,
+  "total_deps": 3,
+  "unused_deps": 0,
+  "clone_per_kloc": 0.0,
+  "unwrap_per_kloc": 4.02,
+  "shared_mut_per_kloc": 0.0,
+  "huge_matches": 0,
+  "deep_if_let": 0,
+  "god_structs": 0,
+  "big_impls": 0,
+  "pub_item_ratio": 0.362,
+  "lifetime_soup": 0,
+  "undocumented_unsafe": 66,
+  "geiger_own_unsafe": 67,
+  "geiger_deps_unsafe": 99,
+  "hotspot_files": 1,
+  "hidden_coupling": 0,
+  "commits_1y": 24
+ },
+ "tools": {
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "clippy": "clippy 0.1.100 (20ddd01716 2026-11-25)",
+  "nightly": "rustc 1.102.0-nightly (0d885462f 2026-12-07)",
+  "rust-code-analysis": "rust-code-analysis-cli 0.0.25"
+ }
+}

@@ -1,0 +1,906 @@
+{
+ "schema": 1,
+ "repo": "BurntSushi/memchr",
+ "url": "https://github.com/BurntSushi/memchr",
+ "rank": 17,
+ "crates": [
+  "memchr"
+ ],
+ "ran_at": "2026-12-10T04:53:37Z",
+ "runner": "local",
+ "checks": {
+  "smells": {
+   "status": "ok",
+   "metrics": {
+    "arc_mutex": 0,
+    "arc_rwlock": 0,
+    "big_impls": 0,
+    "clone_calls": 2,
+    "code_lines": 9236,
+    "deep_if_let": 0,
+    "deep_nesting_fns": 0,
+    "expect_calls": 0,
+    "fields": 153,
+    "files": 46,
+    "god_structs": 0,
+    "huge_matches": 1,
+    "impls": 131,
+    "items": 613,
+    "lifetime_soup_types": 0,
+    "matches": 36,
+    "max_if_let_depth": 1,
+    "max_impl_lines": 418,
+    "max_match_arms": 23,
+    "max_nesting": 4,
+    "max_struct_fields": 8,
+    "max_type_lifetimes": 2,
+    "pub_fields": 10,
+    "pub_items": 310,
+    "rc_refcell": 0,
+    "structs": 73,
+    "unsafe_blocks": 126,
+    "unsafe_blocks_undocumented": 2,
+    "unsafe_fns": 196,
+    "unsafe_fns_undocumented": 35,
+    "unsafe_impls": 2,
+    "unwrap_calls": 5,
+    "shared_mut": 0,
+    "pub_item_ratio": 0.506,
+    "pub_field_ratio": 0.065,
+    "parse_errors": 1
+   },
+   "top": {
+    "huge_matches": [
+     {
+      "file": "benchmarks/engines/rust-memchr/main.rs",
+      "line": 26,
+      "name": "main",
+      "value": 23
+     }
+    ],
+    "undocumented_unsafe": [
+     {
+      "file": "src/arch/all/rabinkarp.rs",
+      "line": 112,
+      "name": "find",
+      "value": 1
+     },
+     {
+      "file": "src/arch/all/rabinkarp.rs",
+      "line": 210,
+      "name": "rfind",
+      "value": 1
+     }
+    ],
+    "unwrap_files": [
+     {
+      "file": "src/arch/all/packedpair/mod.rs",
+      "count": 2
+     },
+     {
+      "file": "benchmarks/engines/rust-memchr/main.rs",
+      "count": 1
+     },
+     {
+      "file": "benchmarks/engines/rust-memchrold/main.rs",
+      "count": 1
+     },
+     {
+      "file": "benchmarks/shared/lib.rs",
+      "count": 1
+     }
+    ],
+    "clone_files": [
+     {
+      "file": "src/memmem/mod.rs",
+      "count": 2
+     }
+    ]
+   },
+   "seconds": 0.2
+  },
+  "complexity": {
+   "status": "ok",
+   "metrics": {
+    "files": 47,
+    "sloc": 68006,
+    "ploc": 39705,
+    "lloc": 14316,
+    "cloc": 22386,
+    "functions": 4376,
+    "cyclomatic_mean": 1.97,
+    "cyclomatic_p90": 4.0,
+    "cyclomatic_p99": 11.0,
+    "cyclomatic_max": 55.0,
+    "cognitive_mean": 0.76,
+    "cognitive_p90": 2.0,
+    "cognitive_p99": 10.25,
+    "cognitive_max": 46.0,
+    "fns_cognitive_over": 30,
+    "fns_cyclomatic_over": 50,
+    "fns_cognitive_over_pct": 0.69,
+    "fns_many_args": 6,
+    "mi_mean": 27.65,
+    "files_low_mi": 24,
+    "halstead_bugs": 292.3,
+    "halstead_effort_p90": 8813.19
+   },
+   "top": {
+    "cognitive": [
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 12153,
+      "name": "test_append_permutations",
+      "cognitive": 46.0,
+      "cyclomatic": 15.0,
+      "sloc": 74.0,
+      "nargs": 4.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 23000,
+      "name": "merge_sort",
+      "cognitive": 41.0,
+      "cyclomatic": 25.0,
+      "sloc": 124.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 7976,
+      "name": "test_try_reserve",
+      "cognitive": 40.0,
+      "cyclomatic": 20.0,
+      "sloc": 114.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 8094,
+      "name": "test_try_reserve_exact",
+      "cognitive": 40.0,
+      "cyclomatic": 20.0,
+      "sloc": 94.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 12355,
+      "name": "test_try_reserve",
+      "cognitive": 37.0,
+      "cyclomatic": 19.0,
+      "sloc": 111.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 12470,
+      "name": "test_try_reserve_exact",
+      "cognitive": 37.0,
+      "cyclomatic": 19.0,
+      "sloc": 93.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 43519,
+      "name": "test_swap_front_back_remove",
+      "cognitive": 34.0,
+      "cyclomatic": 10.0,
+      "sloc": 39.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 43520,
+      "name": "test",
+      "cognitive": 34.0,
+      "cyclomatic": 9.0,
+      "sloc": 35.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/memmem/searcher.rs",
+      "line": 44,
+      "name": "new",
+      "cognitive": 33.0,
+      "cyclomatic": 21.0,
+      "sloc": 122.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 10970,
+      "name": "panic_safe",
+      "cognitive": 33.0,
+      "cyclomatic": 14.0,
+      "sloc": 50.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 6297,
+      "name": "test_try_reserve",
+      "cognitive": 28.0,
+      "cyclomatic": 14.0,
+      "sloc": 86.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 6387,
+      "name": "test_try_reserve_exact",
+      "cognitive": 28.0,
+      "cyclomatic": 14.0,
+      "sloc": 68.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/arch/all/twoway.rs",
+      "line": 174,
+      "name": "find_small_imp",
+      "cognitive": 27.0,
+      "cyclomatic": 16.0,
+      "sloc": 50.0,
+      "nargs": 5.0
+     },
+     {
+      "file": "src/arch/all/twoway.rs",
+      "line": 226,
+      "name": "find_large_imp",
+      "cognitive": 27.0,
+      "cyclomatic": 14.0,
+      "sloc": 44.0,
+      "nargs": 5.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "line": 43939,
+      "name": "test_vec_from_vecdeque",
+      "cognitive": 27.0,
+      "cyclomatic": 13.0,
+      "sloc": 63.0,
+      "nargs": 3.0
+     }
+    ],
+    "low_mi_files": [
+     {
+      "file": "src/memchr.rs",
+      "sloc": 903.0,
+      "cyclomatic": 115.0,
+      "cognitive": 0.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/memmem/searcher.rs",
+      "sloc": 1028.0,
+      "cyclomatic": 99.0,
+      "cognitive": 73.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/arch/wasm32/simd128/memchr.rs",
+      "sloc": 1020.0,
+      "cyclomatic": 139.0,
+      "cognitive": 24.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/arch/all/twoway.rs",
+      "sloc": 877.0,
+      "cyclomatic": 123.0,
+      "cognitive": 118.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/arch/all/memchr.rs",
+      "sloc": 1022.0,
+      "cyclomatic": 146.0,
+      "cognitive": 46.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/arch/generic/memchr.rs",
+      "sloc": 1220.0,
+      "cyclomatic": 106.0,
+      "cognitive": 126.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/arch/aarch64/neon/memchr.rs",
+      "sloc": 1031.0,
+      "cyclomatic": 139.0,
+      "cognitive": 24.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/arch/x86_64/sse2/memchr.rs",
+      "sloc": 1077.0,
+      "cyclomatic": 139.0,
+      "cognitive": 24.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/arch/x86_64/avx2/memchr.rs",
+      "sloc": 1352.0,
+      "cyclomatic": 153.0,
+      "cognitive": 45.0,
+      "mi": 0.0
+     },
+     {
+      "file": "benchmarks/haystacks/code/rust-library.rs",
+      "sloc": 52095.0,
+      "cyclomatic": 6979.0,
+      "cognitive": 2080.0,
+      "mi": 0.0
+     }
+    ]
+   },
+   "seconds": 4.7
+  },
+  "history": {
+   "status": "ok",
+   "metrics": {
+    "days": 365,
+    "commits": 13,
+    "files_changed": 13,
+    "churn_p90": 2.0,
+    "hotspot_files": 2,
+    "top10_score_share": 1.0,
+    "hidden_coupling_pairs": 0
+   },
+   "top": {
+    "hotspots": [
+     {
+      "file": "src/arch/generic/memchr.rs",
+      "churn": 2,
+      "complexity": 126.0,
+      "score": 252.0
+     },
+     {
+      "file": "src/memmem/searcher.rs",
+      "churn": 2,
+      "complexity": 73.0,
+      "score": 146.0
+     },
+     {
+      "file": "src/arch/all/twoway.rs",
+      "churn": 1,
+      "complexity": 118.0,
+      "score": 118.0
+     },
+     {
+      "file": "src/arch/generic/packedpair.rs",
+      "churn": 2,
+      "complexity": 20.0,
+      "score": 40.0
+     },
+     {
+      "file": "src/memmem/mod.rs",
+      "churn": 3,
+      "complexity": 11.0,
+      "score": 33.0
+     },
+     {
+      "file": "src/arch/all/rabinkarp.rs",
+      "churn": 1,
+      "complexity": 14.0,
+      "score": 14.0
+     },
+     {
+      "file": "src/arch/all/packedpair/mod.rs",
+      "churn": 1,
+      "complexity": 13.0,
+      "score": 13.0
+     },
+     {
+      "file": "benchmarks/engines/libc/main.rs",
+      "churn": 1,
+      "complexity": 11.0,
+      "score": 11.0
+     },
+     {
+      "file": "src/arch/x86_64/sse2/packedpair.rs",
+      "churn": 1,
+      "complexity": 8.0,
+      "score": 8.0
+     },
+     {
+      "file": "src/cow.rs",
+      "churn": 1,
+      "complexity": 2.0,
+      "score": 2.0
+     },
+     {
+      "file": "src/arch/x86_64/memchr.rs",
+      "churn": 1,
+      "complexity": 0.0,
+      "score": 0.0
+     },
+     {
+      "file": "src/vector.rs",
+      "churn": 2,
+      "complexity": 0.0,
+      "score": 0.0
+     },
+     {
+      "file": "src/arch/x86_64/mod.rs",
+      "churn": 1,
+      "complexity": 0.0,
+      "score": 0.0
+     }
+    ],
+    "coupling": []
+   },
+   "seconds": 0.0
+  },
+  "depgraph": {
+   "status": "ok",
+   "metrics": {
+    "workspace_crates": 1,
+    "internal_edges": 0,
+    "max_fan_out": 0,
+    "max_fan_in": 0,
+    "crate_cycles": 0,
+    "total_deps": 7,
+    "dep_edges": 8
+   },
+   "top": {
+    "fan_out": [],
+    "fan_in": [],
+    "cycles": []
+   },
+   "seconds": 0.4
+  },
+  "unused_deps": {
+   "status": "ok",
+   "metrics": {
+    "unused": 0,
+    "machete_unused": 0,
+    "udeps_unused": 0,
+    "udeps_unused_normal": 0
+   },
+   "top": {
+    "machete": [],
+    "udeps": []
+   },
+   "seconds": 0.7
+  },
+  "clippy": {
+   "status": "ok",
+   "metrics": {
+    "warnings": 526,
+    "distinct_lints": 25,
+    "too_many_arguments": 0,
+    "type_complexity": 0,
+    "too_many_lines": 1,
+    "cognitive_complexity": 6,
+    "group_default": 7,
+    "group_pedantic": 342,
+    "group_restriction": 6,
+    "group_style": 171,
+    "build_errors": 0,
+    "source_allows": 0,
+    "strip_allows": true
+   },
+   "top": {
+    "lints": [
+     {
+      "lint": "doc_lazy_continuation",
+      "count": 169,
+      "group": "style"
+     },
+     {
+      "lint": "must_use_candidate",
+      "count": 136,
+      "group": "pedantic"
+     },
+     {
+      "lint": "inline_always",
+      "count": 91,
+      "group": "pedantic"
+     },
+     {
+      "lint": "elidable_lifetime_names",
+      "count": 42,
+      "group": "pedantic"
+     },
+     {
+      "lint": "doc_markdown",
+      "count": 26,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_ptr_alignment",
+      "count": 12,
+      "group": "pedantic"
+     },
+     {
+      "lint": "similar_names",
+      "count": 10,
+      "group": "pedantic"
+     },
+     {
+      "lint": "identity_op",
+      "count": 6,
+      "group": "default"
+     },
+     {
+      "lint": "cognitive_complexity",
+      "count": 6,
+      "group": "restriction"
+     },
+     {
+      "lint": "ptr_offset_by_literal",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "trivially_copy_pass_by_ref",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "ptr_as_ptr",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "wildcard_imports",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_possible_wrap",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_sign_loss",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_lossless",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "missing_panics_doc",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "needless_lifetimes",
+      "count": 1,
+      "group": "default"
+     },
+     {
+      "lint": "enum_glob_use",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "match_same_arms",
+      "count": 1,
+      "group": "pedantic"
+     }
+    ],
+    "too_many_lines": [
+     {
+      "file": "src/memmem/searcher.rs",
+      "line": 44,
+      "message": "this function has too many lines (112/80)"
+     }
+    ],
+    "cognitive_complexity": [
+     {
+      "file": "src/arch/generic/memchr.rs",
+      "line": 143,
+      "message": "the function has a cognitive complexity of (24/15)"
+     },
+     {
+      "file": "src/arch/generic/memchr.rs",
+      "line": 254,
+      "message": "the function has a cognitive complexity of (22/15)"
+     },
+     {
+      "file": "src/arch/generic/memchr.rs",
+      "line": 493,
+      "message": "the function has a cognitive complexity of (23/15)"
+     },
+     {
+      "file": "src/arch/generic/memchr.rs",
+      "line": 592,
+      "message": "the function has a cognitive complexity of (21/15)"
+     },
+     {
+      "file": "src/arch/generic/memchr.rs",
+      "line": 765,
+      "message": "the function has a cognitive complexity of (23/15)"
+     },
+     {
+      "file": "src/arch/generic/memchr.rs",
+      "line": 874,
+      "message": "the function has a cognitive complexity of (21/15)"
+     }
+    ],
+    "source_allows": []
+   },
+   "seconds": 1.0
+  },
+  "modules": {
+   "status": "ok",
+   "metrics": {
+    "modules": 29,
+    "items": 434,
+    "module_edges": 30,
+    "cycles": 1,
+    "modules_in_cycles": 2,
+    "largest_cycle": 2,
+    "max_fan_out": 5,
+    "max_fan_in": 6,
+    "reach_in_edges": 53,
+    "crates_analyzed": 1
+   },
+   "top": {
+    "cycles": [
+     {
+      "crate": "memchr",
+      "modules": [
+       "memchr::arch::all::twoway",
+       "memchr::memmem::searcher"
+      ],
+      "size": 2
+     }
+    ],
+    "fan_out": [
+     {
+      "crate": "memchr",
+      "module": "memchr::memmem::searcher",
+      "fan_out": 5
+     },
+     {
+      "crate": "memchr",
+      "module": "memchr::arch::generic::packedpair",
+      "fan_out": 4
+     },
+     {
+      "crate": "memchr",
+      "module": "memchr::arch::x86_64::avx2::memchr",
+      "fan_out": 3
+     },
+     {
+      "crate": "memchr",
+      "module": "memchr::arch::x86_64::sse2::memchr",
+      "fan_out": 3
+     },
+     {
+      "crate": "memchr",
+      "module": "memchr::memmem",
+      "fan_out": 3
+     }
+    ],
+    "reach_in": [
+     {
+      "crate": "memchr",
+      "from": "memchr::arch::all::memchr",
+      "to": "memchr::arch::generic::memchr",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "memchr",
+      "from": "memchr::arch::all::memchr",
+      "to": "memchr::ext::Pointer",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "memchr",
+      "from": "memchr::arch::all::memchr::OneIter",
+      "to": "memchr::arch::generic::memchr::Iter",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "memchr",
+      "from": "memchr::arch::all::memchr::ThreeIter",
+      "to": "memchr::arch::generic::memchr::Iter",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "memchr",
+      "from": "memchr::arch::all::memchr::TwoIter",
+      "to": "memchr::arch::generic::memchr::Iter",
+      "vis": "pub(crate)"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 1.6
+  },
+  "llvm_lines": {
+   "status": "ok",
+   "metrics": {
+    "llvm_lines": 15259,
+    "copies": 436,
+    "functions": 376,
+    "copies_per_fn": 1.16,
+    "max_copies": 9,
+    "own_lines": 13543,
+    "own_copies": 297,
+    "own_max_copies": 9
+   },
+   "top": {
+    "by_copies": [
+     {
+      "crate": "memchr",
+      "lines": 450,
+      "copies": 9,
+      "fn": "memchr::arch::generic::memchr::fwd_byte_by_byte"
+     },
+     {
+      "crate": "memchr",
+      "lines": 441,
+      "copies": 9,
+      "fn": "memchr::arch::generic::memchr::rev_byte_by_byte"
+     },
+     {
+      "crate": "memchr",
+      "lines": 35,
+      "copies": 5,
+      "fn": "<core::fmt::Arguments>::new"
+     },
+     {
+      "crate": "memchr",
+      "lines": 368,
+      "copies": 4,
+      "fn": "<memchr::arch::generic::memchr::Three>::search_chunk"
+     },
+     {
+      "crate": "memchr",
+      "lines": 284,
+      "copies": 4,
+      "fn": "<memchr::arch::generic::memchr::Two>::search_chunk"
+     }
+    ],
+    "own_by_copies": [
+     {
+      "crate": "memchr",
+      "lines": 450,
+      "copies": 9,
+      "fn": "memchr::arch::generic::memchr::fwd_byte_by_byte"
+     },
+     {
+      "crate": "memchr",
+      "lines": 441,
+      "copies": 9,
+      "fn": "memchr::arch::generic::memchr::rev_byte_by_byte"
+     },
+     {
+      "crate": "memchr",
+      "lines": 368,
+      "copies": 4,
+      "fn": "<memchr::arch::generic::memchr::Three>::search_chunk"
+     },
+     {
+      "crate": "memchr",
+      "lines": 284,
+      "copies": 4,
+      "fn": "<memchr::arch::generic::memchr::Two>::search_chunk"
+     },
+     {
+      "crate": "memchr",
+      "lines": 172,
+      "copies": 4,
+      "fn": "<memchr::arch::generic::memchr::One>::search_chunk"
+     },
+     {
+      "crate": "memchr",
+      "lines": 192,
+      "copies": 4,
+      "fn": "memchr::arch::generic::memchr::count_byte_by_byte"
+     },
+     {
+      "crate": "memchr",
+      "lines": 198,
+      "copies": 3,
+      "fn": "memchr::arch::generic::memchr::search_slice_with_raw"
+     },
+     {
+      "crate": "memchr",
+      "lines": 712,
+      "copies": 2,
+      "fn": "<memchr::arch::generic::memchr::One>::find_raw"
+     },
+     {
+      "crate": "memchr",
+      "lines": 644,
+      "copies": 2,
+      "fn": "<memchr::arch::generic::memchr::Three>::find_raw"
+     },
+     {
+      "crate": "memchr",
+      "lines": 646,
+      "copies": 2,
+      "fn": "<memchr::arch::generic::memchr::One>::rfind_raw"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 0.8
+  },
+  "geiger": {
+   "status": "ok",
+   "metrics": {
+    "own_unsafe": 2138,
+    "deps_unsafe": 0,
+    "packages": 1,
+    "forbid_unsafe": 0
+   },
+   "top": {
+    "own": [
+     {
+      "crate": "memchr",
+      "unsafe_used": 2138
+     }
+    ],
+    "deps": [],
+    "failures": []
+   },
+   "seconds": 1.0
+  }
+ },
+ "commit": "9a179612d1a534ccd33546b9b21b44cc4ab3dfa6",
+ "commit_date": "2026-12-05T21:05:53-05:00",
+ "workspace": ".",
+ "analyzed_crates": [
+  "memchr"
+ ],
+ "duration_s": 13.9,
+ "summary": {
+  "kloc": 68.0,
+  "clippy_per_kloc": 7.73,
+  "pedantic_per_kloc": 5.03,
+  "allows_per_kloc": 0.0,
+  "too_many_arguments": 0,
+  "type_complexity": 0,
+  "too_many_lines": 1,
+  "cognitive_complexity": 6,
+  "cognitive_p90": 2.0,
+  "cyclomatic_p90": 4.0,
+  "cognitive_max": 46.0,
+  "fns_cognitive_over_pct": 0.69,
+  "mi_mean": 27.65,
+  "files_low_mi": 24,
+  "max_nesting": 4,
+  "llvm_lines_per_kloc": 224.38,
+  "copies_per_fn": 1.16,
+  "own_max_copies": 9,
+  "module_cycles": 1,
+  "modules_in_cycles": 2,
+  "reach_in_per_kloc": 0.78,
+  "workspace_crates": 1,
+  "total_deps": 7,
+  "unused_deps": 0,
+  "clone_per_kloc": 0.03,
+  "unwrap_per_kloc": 0.07,
+  "shared_mut_per_kloc": 0.0,
+  "huge_matches": 1,
+  "deep_if_let": 0,
+  "god_structs": 0,
+  "big_impls": 0,
+  "pub_item_ratio": 0.506,
+  "lifetime_soup": 0,
+  "undocumented_unsafe": 2,
+  "geiger_own_unsafe": 2138,
+  "geiger_deps_unsafe": 0,
+  "hotspot_files": 2,
+  "hidden_coupling": 0,
+  "commits_1y": 13
+ },
+ "tools": {
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "clippy": "clippy 0.1.100 (20ddd01716 2026-11-25)",
+  "nightly": "rustc 1.102.0-nightly (0d885462f 2026-12-07)",
+  "rust-code-analysis": "rust-code-analysis-cli 0.0.25"
+ }
+}

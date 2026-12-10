@@ -1,0 +1,1144 @@
+{
+ "schema": 1,
+ "repo": "rust-lang/hashbrown",
+ "url": "https://github.com/rust-lang/hashbrown",
+ "rank": 2,
+ "crates": [
+  "hashbrown"
+ ],
+ "ran_at": "2026-12-10T04:52:57Z",
+ "runner": "local",
+ "checks": {
+  "smells": {
+   "status": "ok",
+   "metrics": {
+    "arc_mutex": 0,
+    "arc_rwlock": 0,
+    "big_impls": 6,
+    "clone_calls": 55,
+    "code_lines": 11338,
+    "deep_if_let": 0,
+    "deep_nesting_fns": 0,
+    "expect_calls": 1,
+    "fields": 176,
+    "files": 28,
+    "god_structs": 0,
+    "huge_matches": 0,
+    "impls": 406,
+    "items": 664,
+    "lifetime_soup_types": 0,
+    "matches": 90,
+    "max_if_let_depth": 1,
+    "max_impl_lines": 1745,
+    "max_match_arms": 3,
+    "max_nesting": 4,
+    "max_struct_fields": 6,
+    "max_type_lifetimes": 2,
+    "pub_fields": 7,
+    "pub_items": 352,
+    "rc_refcell": 0,
+    "structs": 101,
+    "unsafe_blocks": 299,
+    "unsafe_blocks_undocumented": 254,
+    "unsafe_fns": 99,
+    "unsafe_fns_undocumented": 44,
+    "unsafe_impls": 22,
+    "unwrap_calls": 1,
+    "shared_mut": 0,
+    "pub_item_ratio": 0.53,
+    "pub_field_ratio": 0.04,
+    "parse_errors": 0
+   },
+   "top": {
+    "big_impls": [
+     {
+      "file": "src/raw.rs",
+      "line": 1553,
+      "name": "RawTableInner",
+      "value": 1745
+     },
+     {
+      "file": "src/table.rs",
+      "line": 97,
+      "name": "HashTable < T , A >",
+      "value": 1484
+     },
+     {
+      "file": "src/map.rs",
+      "line": 1049,
+      "name": "HashMap < K , V , S , A >",
+      "value": 961
+     },
+     {
+      "file": "src/raw.rs",
+      "line": 608,
+      "name": "RawTable < T , A >",
+      "value": 870
+     },
+     {
+      "file": "src/set.rs",
+      "line": 612,
+      "name": "HashSet < T , S , A >",
+      "value": 594
+     },
+     {
+      "file": "src/map.rs",
+      "line": 488,
+      "name": "HashMap < K , V , S , A >",
+      "value": 560
+     }
+    ],
+    "undocumented_unsafe": [
+     {
+      "file": "src/alloc.rs",
+      "line": 73,
+      "name": "allocate",
+      "value": 1
+     },
+     {
+      "file": "src/alloc.rs",
+      "line": 88,
+      "name": "deallocate",
+      "value": 1
+     },
+     {
+      "file": "src/control/group/generic.rs",
+      "line": 74,
+      "name": "load",
+      "value": 1
+     },
+     {
+      "file": "src/control/group/generic.rs",
+      "line": 82,
+      "name": "load_aligned",
+      "value": 1
+     },
+     {
+      "file": "src/control/group/generic.rs",
+      "line": 90,
+      "name": "store_aligned",
+      "value": 1
+     },
+     {
+      "file": "src/control/group/lsx.rs",
+      "line": 45,
+      "name": "load",
+      "value": 1
+     },
+     {
+      "file": "src/control/group/lsx.rs",
+      "line": 53,
+      "name": "load_aligned",
+      "value": 1
+     },
+     {
+      "file": "src/control/group/lsx.rs",
+      "line": 61,
+      "name": "store_aligned",
+      "value": 1
+     },
+     {
+      "file": "src/control/group/lsx.rs",
+      "line": 70,
+      "name": "match_tag",
+      "value": 1
+     },
+     {
+      "file": "src/control/group/lsx.rs",
+      "line": 80,
+      "name": "match_empty",
+      "value": 1
+     },
+     {
+      "file": "src/control/group/lsx.rs",
+      "line": 90,
+      "name": "match_empty_or_deleted",
+      "value": 1
+     },
+     {
+      "file": "src/control/group/lsx.rs",
+      "line": 99,
+      "name": "match_full",
+      "value": 1
+     },
+     {
+      "file": "src/control/group/lsx.rs",
+      "line": 118,
+      "name": "convert_special_to_empty_and_full_to_deleted",
+      "value": 1
+     },
+     {
+      "file": "src/control/group/neon.rs",
+      "line": 43,
+      "name": "load",
+      "value": 1
+     },
+     {
+      "file": "src/control/group/neon.rs",
+      "line": 51,
+      "name": "load_aligned",
+      "value": 1
+     }
+    ],
+    "unwrap_files": [
+     {
+      "file": "src/map.rs",
+      "count": 1
+     },
+     {
+      "file": "src/raw.rs",
+      "count": 1
+     }
+    ],
+    "clone_files": [
+     {
+      "file": "src/table.rs",
+      "count": 13
+     },
+     {
+      "file": "src/set.rs",
+      "count": 12
+     },
+     {
+      "file": "src/map.rs",
+      "count": 10
+     },
+     {
+      "file": "src/raw.rs",
+      "count": 9
+     },
+     {
+      "file": "src/external_trait_impls/rayon/map.rs",
+      "count": 5
+     },
+     {
+      "file": "src/external_trait_impls/rayon/raw.rs",
+      "count": 3
+     },
+     {
+      "file": "src/external_trait_impls/rayon/table.rs",
+      "count": 2
+     },
+     {
+      "file": "src/raw_entry.rs",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 0.2
+  },
+  "complexity": {
+   "status": "ok",
+   "metrics": {
+    "files": 28,
+    "sloc": 23764,
+    "ploc": 11338,
+    "lloc": 2597,
+    "cloc": 10656,
+    "functions": 1190,
+    "cyclomatic_mean": 1.8,
+    "cyclomatic_p90": 3.0,
+    "cyclomatic_p99": 10.0,
+    "cyclomatic_max": 21.0,
+    "cognitive_mean": 0.57,
+    "cognitive_p90": 2.0,
+    "cognitive_p99": 8.11,
+    "cognitive_max": 31.0,
+    "fns_cognitive_over": 2,
+    "fns_cyclomatic_over": 11,
+    "fns_cognitive_over_pct": 0.17,
+    "fns_many_args": 4,
+    "mi_mean": 27.54,
+    "files_low_mi": 11,
+    "halstead_bugs": 62.2,
+    "halstead_effort_p90": 5886.86
+   },
+   "top": {
+    "cognitive": [
+     {
+      "file": "src/map.rs",
+      "line": 5374,
+      "name": "test_lots_of_insertions",
+      "cognitive": 31.0,
+      "cyclomatic": 14.0,
+      "sloc": 61.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/raw.rs",
+      "line": 2991,
+      "name": "rehash_in_place",
+      "cognitive": 18.0,
+      "cyclomatic": 10.0,
+      "sloc": 94.0,
+      "nargs": 4.0
+     },
+     {
+      "file": "src/map.rs",
+      "line": 6623,
+      "name": "get_test_map",
+      "cognitive": 14.0,
+      "cyclomatic": 15.0,
+      "sloc": 83.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "src/map.rs",
+      "line": 5211,
+      "name": "test_drops",
+      "cognitive": 12.0,
+      "cyclomatic": 14.0,
+      "sloc": 57.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/raw_entry.rs",
+      "line": 1585,
+      "name": "test_raw_entry",
+      "cognitive": 11.0,
+      "cyclomatic": 19.0,
+      "sloc": 99.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/map.rs",
+      "line": 5270,
+      "name": "test_into_iter_drops",
+      "cognitive": 10.0,
+      "cyclomatic": 15.0,
+      "sloc": 59.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/map.rs",
+      "line": 6781,
+      "name": "test_catch_panic_clone_from_when_len_is_equal",
+      "cognitive": 10.0,
+      "cyclomatic": 12.0,
+      "sloc": 61.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/map.rs",
+      "line": 6847,
+      "name": "test_catch_panic_clone_from_when_len_is_not_equal",
+      "cognitive": 10.0,
+      "cyclomatic": 12.0,
+      "sloc": 64.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/raw.rs",
+      "line": 3440,
+      "name": "clone_from_impl",
+      "cognitive": 10.0,
+      "cyclomatic": 6.0,
+      "sloc": 41.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/map.rs",
+      "line": 6324,
+      "name": "test_try_reserve",
+      "cognitive": 9.0,
+      "cyclomatic": 5.0,
+      "sloc": 32.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/raw.rs",
+      "line": 3005,
+      "name": "<anonymous>",
+      "cognitive": 9.0,
+      "cyclomatic": 4.0,
+      "sloc": 17.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/raw.rs",
+      "line": 3452,
+      "name": "<anonymous>",
+      "cognitive": 9.0,
+      "cyclomatic": 4.0,
+      "sloc": 11.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/map.rs",
+      "line": 6798,
+      "name": "<anonymous>",
+      "cognitive": 8.0,
+      "cyclomatic": 7.0,
+      "sloc": 20.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/map.rs",
+      "line": 6864,
+      "name": "<anonymous>",
+      "cognitive": 8.0,
+      "cyclomatic": 7.0,
+      "sloc": 23.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/raw.rs",
+      "line": 104,
+      "name": "capacity_to_buckets",
+      "cognitive": 7.0,
+      "cyclomatic": 8.0,
+      "sloc": 61.0,
+      "nargs": 2.0
+     }
+    ],
+    "low_mi_files": [
+     {
+      "file": "src/raw_entry.rs",
+      "sloc": 1729.0,
+      "cyclomatic": 138.0,
+      "cognitive": 30.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/set.rs",
+      "sloc": 3157.0,
+      "cyclomatic": 385.0,
+      "cognitive": 54.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/raw.rs",
+      "sloc": 4633.0,
+      "cyclomatic": 452.0,
+      "cognitive": 172.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/table.rs",
+      "sloc": 3201.0,
+      "cyclomatic": 292.0,
+      "cognitive": 19.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/map.rs",
+      "sloc": 7046.0,
+      "cyclomatic": 821.0,
+      "cognitive": 239.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/external_trait_impls/rayon/set.rs",
+      "sloc": 652.0,
+      "cyclomatic": 78.0,
+      "cognitive": 10.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/external_trait_impls/rayon/map.rs",
+      "sloc": 713.0,
+      "cyclomatic": 126.0,
+      "cognitive": 8.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/rustc_entry.rs",
+      "sloc": 629.0,
+      "cyclomatic": 62.0,
+      "cognitive": 11.0,
+      "mi": 3.3
+     },
+     {
+      "file": "src/external_trait_impls/rayon/table.rs",
+      "sloc": 245.0,
+      "cyclomatic": 49.0,
+      "cognitive": 1.0,
+      "mi": 15.1
+     },
+     {
+      "file": "src/external_trait_impls/rayon/raw.rs",
+      "sloc": 232.0,
+      "cyclomatic": 51.0,
+      "cognitive": 8.0,
+      "mi": 15.6
+     }
+    ]
+   },
+   "seconds": 0.5
+  },
+  "history": {
+   "status": "ok",
+   "metrics": {
+    "days": 365,
+    "commits": 60,
+    "files_changed": 26,
+    "churn_p90": 13.4,
+    "hotspot_files": 3,
+    "top10_score_share": 0.993,
+    "hidden_coupling_pairs": 7
+   },
+   "top": {
+    "hotspots": [
+     {
+      "file": "src/map.rs",
+      "churn": 25,
+      "complexity": 239.0,
+      "score": 5975.0
+     },
+     {
+      "file": "src/raw.rs",
+      "churn": 22,
+      "complexity": 172.0,
+      "score": 3784.0
+     },
+     {
+      "file": "src/set.rs",
+      "churn": 14,
+      "complexity": 54.0,
+      "score": 756.0
+     },
+     {
+      "file": "src/table.rs",
+      "churn": 12,
+      "complexity": 19.0,
+      "score": 228.0
+     },
+     {
+      "file": "src/raw_entry.rs",
+      "churn": 4,
+      "complexity": 30.0,
+      "score": 120.0
+     },
+     {
+      "file": "src/rustc_entry.rs",
+      "churn": 5,
+      "complexity": 11.0,
+      "score": 55.0
+     },
+     {
+      "file": "src/control/tag.rs",
+      "churn": 5,
+      "complexity": 7.0,
+      "score": 35.0
+     },
+     {
+      "file": "src/external_trait_impls/rayon/raw.rs",
+      "churn": 4,
+      "complexity": 8.0,
+      "score": 32.0
+     },
+     {
+      "file": "src/control/bitmask.rs",
+      "churn": 4,
+      "complexity": 8.0,
+      "score": 32.0
+     },
+     {
+      "file": "src/external_trait_impls/rayon/set.rs",
+      "churn": 3,
+      "complexity": 10.0,
+      "score": 30.0
+     },
+     {
+      "file": "src/external_trait_impls/rayon/map.rs",
+      "churn": 3,
+      "complexity": 8.0,
+      "score": 24.0
+     },
+     {
+      "file": "src/external_trait_impls/serde.rs",
+      "churn": 3,
+      "complexity": 6.0,
+      "score": 18.0
+     },
+     {
+      "file": "src/util.rs",
+      "churn": 3,
+      "complexity": 4.0,
+      "score": 12.0
+     },
+     {
+      "file": "src/lib.rs",
+      "churn": 11,
+      "complexity": 1.0,
+      "score": 11.0
+     },
+     {
+      "file": "src/alloc.rs",
+      "churn": 2,
+      "complexity": 3.0,
+      "score": 6.0
+     }
+    ],
+    "coupling": [
+     {
+      "a": "src/map.rs",
+      "b": "src/set.rs",
+      "together": 13,
+      "confidence": 0.93
+     },
+     {
+      "a": "src/map.rs",
+      "b": "src/table.rs",
+      "together": 9,
+      "confidence": 0.75
+     },
+     {
+      "a": "src/map.rs",
+      "b": "src/raw/mod.rs",
+      "together": 7,
+      "confidence": 0.7
+     },
+     {
+      "a": "src/set.rs",
+      "b": "src/table.rs",
+      "together": 6,
+      "confidence": 0.5
+     },
+     {
+      "a": "src/map.rs",
+      "b": "src/raw/alloc.rs",
+      "together": 5,
+      "confidence": 0.71
+     },
+     {
+      "a": "src/raw/mod.rs",
+      "b": "src/set.rs",
+      "together": 5,
+      "confidence": 0.5
+     },
+     {
+      "a": "src/raw/mod.rs",
+      "b": "src/table.rs",
+      "together": 5,
+      "confidence": 0.5
+     }
+    ]
+   },
+   "seconds": 0.0
+  },
+  "depgraph": {
+   "status": "ok",
+   "metrics": {
+    "workspace_crates": 1,
+    "internal_edges": 0,
+    "max_fan_out": 0,
+    "max_fan_in": 0,
+    "crate_cycles": 0,
+    "total_deps": 78,
+    "dep_edges": 125
+   },
+   "top": {
+    "fan_out": [],
+    "fan_in": [],
+    "cycles": []
+   },
+   "seconds": 1.0
+  },
+  "unused_deps": {
+   "status": "ok",
+   "metrics": {
+    "unused": 0,
+    "machete_unused": 0,
+    "udeps_unused": 0,
+    "udeps_unused_normal": 0
+   },
+   "top": {
+    "machete": [],
+    "udeps": []
+   },
+   "seconds": 2.0
+  },
+  "clippy": {
+   "status": "ok",
+   "metrics": {
+    "warnings": 164,
+    "distinct_lints": 17,
+    "too_many_arguments": 0,
+    "type_complexity": 0,
+    "too_many_lines": 0,
+    "cognitive_complexity": 0,
+    "group_nursery": 14,
+    "group_pedantic": 137,
+    "group_style": 13,
+    "build_errors": 0,
+    "source_allows": 29,
+    "strip_allows": true
+   },
+   "top": {
+    "lints": [
+     {
+      "lint": "must_use_candidate",
+      "count": 35,
+      "group": "pedantic"
+     },
+     {
+      "lint": "doc_markdown",
+      "count": 34,
+      "group": "pedantic"
+     },
+     {
+      "lint": "default_trait_access",
+      "count": 20,
+      "group": "pedantic"
+     },
+     {
+      "lint": "option_if_let_else",
+      "count": 14,
+      "group": "nursery"
+     },
+     {
+      "lint": "inline_always",
+      "count": 13,
+      "group": "pedantic"
+     },
+     {
+      "lint": "manual_map",
+      "count": 9,
+      "group": "style"
+     },
+     {
+      "lint": "ignored_unit_patterns",
+      "count": 8,
+      "group": "pedantic"
+     },
+     {
+      "lint": "iter_without_into_iter",
+      "count": 7,
+      "group": "pedantic"
+     },
+     {
+      "lint": "return_self_not_must_use",
+      "count": 6,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_possible_truncation",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_sign_loss",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "needless_pass_by_value",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "missing_safety_doc",
+      "count": 3,
+      "group": "style"
+     },
+     {
+      "lint": "cast_possible_wrap",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "missing_errors_doc",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_ptr_alignment",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "while_let_on_iterator",
+      "count": 1,
+      "group": "style"
+     }
+    ],
+    "source_allows": [
+     {
+      "lint": "use_self",
+      "count": 5
+     },
+     {
+      "lint": "cast_possible_truncation",
+      "count": 3
+     },
+     {
+      "lint": "needless_pass_by_value",
+      "count": 3
+     },
+     {
+      "lint": "inline_always",
+      "count": 3
+     },
+     {
+      "lint": "missing_safety_doc",
+      "count": 2
+     },
+     {
+      "lint": "cast_possible_wrap",
+      "count": 2
+     },
+     {
+      "lint": "cast_sign_loss",
+      "count": 2
+     },
+     {
+      "lint": "doc_markdown",
+      "count": 1
+     },
+     {
+      "lint": "manual_map",
+      "count": 1
+     },
+     {
+      "lint": "missing_errors_doc",
+      "count": 1
+     },
+     {
+      "lint": "module_name_repetitions",
+      "count": 1
+     },
+     {
+      "lint": "must_use_candidate",
+      "count": 1
+     },
+     {
+      "lint": "option_if_let_else",
+      "count": 1
+     },
+     {
+      "lint": "bool_assert_comparison",
+      "count": 1
+     },
+     {
+      "lint": "while_let_on_iterator",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 1.6
+  },
+  "modules": {
+   "status": "ok",
+   "metrics": {
+    "modules": 21,
+    "items": 763,
+    "module_edges": 23,
+    "cycles": 2,
+    "modules_in_cycles": 4,
+    "largest_cycle": 2,
+    "max_fan_out": 6,
+    "max_fan_in": 4,
+    "reach_in_edges": 94,
+    "crates_analyzed": 1
+   },
+   "top": {
+    "cycles": [
+     {
+      "crate": "hashbrown",
+      "modules": [
+       "hashbrown::control::bitmask",
+       "hashbrown::control::group::sse2"
+      ],
+      "size": 2
+     },
+     {
+      "crate": "hashbrown",
+      "modules": [
+       "hashbrown::map",
+       "hashbrown::raw_entry"
+      ],
+      "size": 2
+     }
+    ],
+    "fan_out": [
+     {
+      "crate": "hashbrown",
+      "module": "hashbrown::raw",
+      "fan_out": 6
+     },
+     {
+      "crate": "hashbrown",
+      "module": "hashbrown::map",
+      "fan_out": 3
+     },
+     {
+      "crate": "hashbrown",
+      "module": "hashbrown::set",
+      "fan_out": 3
+     },
+     {
+      "crate": "hashbrown",
+      "module": "hashbrown::control::group::sse2",
+      "fan_out": 2
+     },
+     {
+      "crate": "hashbrown",
+      "module": "hashbrown::hash_map",
+      "fan_out": 2
+     }
+    ],
+    "reach_in": [
+     {
+      "crate": "hashbrown",
+      "from": "hashbrown::alloc",
+      "to": "hashbrown::alloc::inner::do_alloc",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "hashbrown",
+      "from": "hashbrown::control",
+      "to": "hashbrown::control::bitmask::BitMask",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "hashbrown",
+      "from": "hashbrown::control",
+      "to": "hashbrown::control::bitmask::BitMaskIter",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "hashbrown",
+      "from": "hashbrown::control",
+      "to": "hashbrown::control::group::sse2::Group",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "hashbrown",
+      "from": "hashbrown::control",
+      "to": "hashbrown::control::tag::Tag",
+      "vis": "pub(crate)"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 10.7
+  },
+  "llvm_lines": {
+   "status": "ok",
+   "metrics": {
+    "llvm_lines": 758,
+    "copies": 49,
+    "functions": 48,
+    "copies_per_fn": 1.02,
+    "max_copies": 2,
+    "own_lines": 409,
+    "own_copies": 21,
+    "own_max_copies": 1
+   },
+   "top": {
+    "by_copies": [
+     {
+      "crate": "hashbrown",
+      "lines": 6,
+      "copies": 2,
+      "fn": "<*mut u8>::cast"
+     },
+     {
+      "crate": "hashbrown",
+      "lines": 92,
+      "copies": 1,
+      "fn": "<hashbrown::raw::RawIterHashIndices as core::iter::traits::iterator::Iterator>::next"
+     },
+     {
+      "crate": "hashbrown",
+      "lines": 61,
+      "copies": 1,
+      "fn": "core::ptr::copy_nonoverlapping::precondition_check"
+     },
+     {
+      "crate": "hashbrown",
+      "lines": 45,
+      "copies": 1,
+      "fn": "<hashbrown::control::bitmask::BitMaskIter as core::iter::traits::iterator::Iterator>::next"
+     },
+     {
+      "crate": "hashbrown",
+      "lines": 45,
+      "copies": 1,
+      "fn": "core::ub_checks::maybe_is_nonoverlapping::runtime"
+     }
+    ],
+    "own_by_copies": [
+     {
+      "crate": "hashbrown",
+      "lines": 92,
+      "copies": 1,
+      "fn": "<hashbrown::raw::RawIterHashIndices as core::iter::traits::iterator::Iterator>::next"
+     },
+     {
+      "crate": "hashbrown",
+      "lines": 45,
+      "copies": 1,
+      "fn": "<hashbrown::control::bitmask::BitMaskIter as core::iter::traits::iterator::Iterator>::next"
+     },
+     {
+      "crate": "hashbrown",
+      "lines": 43,
+      "copies": 1,
+      "fn": "<hashbrown::TryReserveError as core::fmt::Display>::fmt"
+     },
+     {
+      "crate": "hashbrown",
+      "lines": 33,
+      "copies": 1,
+      "fn": "<hashbrown::control::tag::Tag as core::fmt::Debug>::fmt"
+     },
+     {
+      "crate": "hashbrown",
+      "lines": 28,
+      "copies": 1,
+      "fn": "<hashbrown::control::bitmask::BitMask>::lowest_set_bit"
+     },
+     {
+      "crate": "hashbrown",
+      "lines": 27,
+      "copies": 1,
+      "fn": "hashbrown::raw::maximum_buckets_in"
+     },
+     {
+      "crate": "hashbrown",
+      "lines": 25,
+      "copies": 1,
+      "fn": "<hashbrown::raw::ProbeSeq>::move_next"
+     },
+     {
+      "crate": "hashbrown",
+      "lines": 18,
+      "copies": 1,
+      "fn": "hashbrown::raw::prev_pow2"
+     },
+     {
+      "crate": "hashbrown",
+      "lines": 15,
+      "copies": 1,
+      "fn": "<hashbrown::raw::RawTableInner>::num_ctrl_bytes"
+     },
+     {
+      "crate": "hashbrown",
+      "lines": 13,
+      "copies": 1,
+      "fn": "hashbrown::util::likely"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 1.7
+  },
+  "geiger": {
+   "status": "ok",
+   "metrics": {
+    "own_unsafe": 1500,
+    "deps_unsafe": 1069,
+    "packages": 17,
+    "forbid_unsafe": 0
+   },
+   "top": {
+    "own": [
+     {
+      "crate": "hashbrown",
+      "unsafe_used": 1500
+     }
+    ],
+    "deps": [
+     {
+      "package": "allocator-api2",
+      "unsafe_used": 864
+     },
+     {
+      "package": "foldhash",
+      "unsafe_used": 205
+     },
+     {
+      "package": "crossbeam-deque",
+      "unsafe_used": 0
+     },
+     {
+      "package": "crossbeam-epoch",
+      "unsafe_used": 0
+     },
+     {
+      "package": "crossbeam-utils",
+      "unsafe_used": 0
+     },
+     {
+      "package": "either",
+      "unsafe_used": 0
+     },
+     {
+      "package": "equivalent",
+      "unsafe_used": 0
+     },
+     {
+      "package": "proc-macro2",
+      "unsafe_used": 0
+     },
+     {
+      "package": "quote",
+      "unsafe_used": 0
+     },
+     {
+      "package": "rayon",
+      "unsafe_used": 0
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 2.2
+  }
+ },
+ "commit": "b904f429334da7da91aa10e3cabf43889e3cfc11",
+ "commit_date": "2026-12-07T19:04:58+00:00",
+ "workspace": ".",
+ "analyzed_crates": [
+  "hashbrown"
+ ],
+ "duration_s": 21.3,
+ "summary": {
+  "kloc": 23.8,
+  "clippy_per_kloc": 6.9,
+  "pedantic_per_kloc": 5.77,
+  "allows_per_kloc": 1.22,
+  "too_many_arguments": 0,
+  "type_complexity": 0,
+  "too_many_lines": 0,
+  "cognitive_complexity": 0,
+  "cognitive_p90": 2.0,
+  "cyclomatic_p90": 3.0,
+  "cognitive_max": 31.0,
+  "fns_cognitive_over_pct": 0.17,
+  "mi_mean": 27.54,
+  "files_low_mi": 11,
+  "max_nesting": 4,
+  "llvm_lines_per_kloc": 31.9,
+  "copies_per_fn": 1.02,
+  "own_max_copies": 1,
+  "module_cycles": 2,
+  "modules_in_cycles": 4,
+  "reach_in_per_kloc": 3.96,
+  "workspace_crates": 1,
+  "total_deps": 78,
+  "unused_deps": 0,
+  "clone_per_kloc": 2.31,
+  "unwrap_per_kloc": 0.08,
+  "shared_mut_per_kloc": 0.0,
+  "huge_matches": 0,
+  "deep_if_let": 0,
+  "god_structs": 0,
+  "big_impls": 6,
+  "pub_item_ratio": 0.53,
+  "lifetime_soup": 0,
+  "undocumented_unsafe": 254,
+  "geiger_own_unsafe": 1500,
+  "geiger_deps_unsafe": 1069,
+  "hotspot_files": 3,
+  "hidden_coupling": 7,
+  "commits_1y": 60
+ },
+ "tools": {
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "clippy": "clippy 0.1.100 (20ddd01716 2026-11-25)",
+  "nightly": "rustc 1.102.0-nightly (0d885462f 2026-12-07)",
+  "rust-code-analysis": "rust-code-analysis-cli 0.0.25"
+ }
+}

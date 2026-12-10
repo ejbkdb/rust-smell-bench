@@ -1,0 +1,873 @@
+{
+ "schema": 1,
+ "repo": "RustCrypto/traits",
+ "url": "https://github.com/RustCrypto/traits",
+ "rank": 20,
+ "crates": [
+  "digest",
+  "crypto-common"
+ ],
+ "ran_at": "2026-12-10T04:53:46Z",
+ "runner": "local",
+ "checks": {
+  "smells": {
+   "status": "ok",
+   "metrics": {
+    "arc_mutex": 0,
+    "arc_rwlock": 0,
+    "big_impls": 0,
+    "clone_calls": 26,
+    "code_lines": 9593,
+    "deep_if_let": 0,
+    "deep_nesting_fns": 0,
+    "expect_calls": 34,
+    "fields": 61,
+    "files": 69,
+    "god_structs": 0,
+    "huge_matches": 0,
+    "impls": 444,
+    "items": 399,
+    "lifetime_soup_types": 0,
+    "matches": 26,
+    "max_if_let_depth": 1,
+    "max_impl_lines": 286,
+    "max_match_arms": 12,
+    "max_nesting": 3,
+    "max_struct_fields": 5,
+    "max_type_lifetimes": 2,
+    "pub_fields": 28,
+    "pub_items": 337,
+    "rc_refcell": 0,
+    "structs": 47,
+    "unsafe_blocks": 4,
+    "unsafe_blocks_undocumented": 0,
+    "unsafe_fns": 0,
+    "unsafe_fns_undocumented": 0,
+    "unsafe_impls": 0,
+    "unwrap_calls": 6,
+    "shared_mut": 0,
+    "pub_item_ratio": 0.845,
+    "pub_field_ratio": 0.459,
+    "parse_errors": 0
+   },
+   "top": {
+    "unwrap_files": [
+     {
+      "file": "signature/src/signer.rs",
+      "count": 10
+     },
+     {
+      "file": "aead/src/dev.rs",
+      "count": 9
+     },
+     {
+      "file": "cipher/src/stream.rs",
+      "count": 5
+     },
+     {
+      "file": "aead/src/lib.rs",
+      "count": 2
+     },
+     {
+      "file": "digest/src/digest.rs",
+      "count": 2
+     },
+     {
+      "file": "elliptic-curve/src/public_key.rs",
+      "count": 2
+     },
+     {
+      "file": "elliptic-curve/src/scalar/nonzero.rs",
+      "count": 2
+     },
+     {
+      "file": "cipher/src/block.rs",
+      "count": 1
+     },
+     {
+      "file": "cipher/src/stream/core_api.rs",
+      "count": 1
+     },
+     {
+      "file": "cipher/src/stream/wrapper.rs",
+      "count": 1
+     }
+    ],
+    "clone_files": [
+     {
+      "file": "cipher/src/dev/block_cipher.rs",
+      "count": 8
+     },
+     {
+      "file": "digest/src/dev/mac.rs",
+      "count": 4
+     },
+     {
+      "file": "cipher/src/stream/wrapper.rs",
+      "count": 2
+     },
+     {
+      "file": "digest/src/mac.rs",
+      "count": 2
+     },
+     {
+      "file": "kem/src/lib.rs",
+      "count": 2
+     },
+     {
+      "file": "digest/src/block_api/ct_variable.rs",
+      "count": 1
+     },
+     {
+      "file": "digest/src/dev/fixed.rs",
+      "count": 1
+     },
+     {
+      "file": "digest/src/dev/xof.rs",
+      "count": 1
+     },
+     {
+      "file": "digest/src/digest.rs",
+      "count": 1
+     },
+     {
+      "file": "digest/src/xof_fixed.rs",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 0.1
+  },
+  "complexity": {
+   "status": "ok",
+   "metrics": {
+    "files": 69,
+    "sloc": 13952,
+    "ploc": 9586,
+    "lloc": 953,
+    "cloc": 2656,
+    "functions": 759,
+    "cyclomatic_mean": 1.57,
+    "cyclomatic_p90": 3.0,
+    "cyclomatic_p99": 7.84,
+    "cyclomatic_max": 18.0,
+    "cognitive_mean": 0.39,
+    "cognitive_p90": 1.0,
+    "cognitive_p99": 9.0,
+    "cognitive_max": 12.0,
+    "fns_cognitive_over": 0,
+    "fns_cyclomatic_over": 6,
+    "fns_cognitive_over_pct": 0.0,
+    "fns_many_args": 0,
+    "mi_mean": 26.22,
+    "files_low_mi": 25,
+    "halstead_bugs": 25.3,
+    "halstead_effort_p90": 2735.9
+   },
+   "top": {
+    "cognitive": [
+     {
+      "file": "digest/src/dev/mac.rs",
+      "line": 78,
+      "name": "reset_mac_test",
+      "cognitive": 12.0,
+      "cyclomatic": 15.0,
+      "sloc": 50.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "universal-hash/src/lib.rs",
+      "line": 61,
+      "name": "update",
+      "cognitive": 12.0,
+      "cyclomatic": 10.0,
+      "sloc": 31.0,
+      "nargs": 4.0
+     },
+     {
+      "file": "cipher/src/stream/core_api.rs",
+      "line": 299,
+      "name": "call",
+      "cognitive": 12.0,
+      "cyclomatic": 7.0,
+      "sloc": 31.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "universal-hash/src/lib.rs",
+      "line": 72,
+      "name": "call",
+      "cognitive": 12.0,
+      "cyclomatic": 5.0,
+      "sloc": 16.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "aead/src/dev.rs",
+      "line": 108,
+      "name": "fail_test",
+      "cognitive": 11.0,
+      "cyclomatic": 16.0,
+      "sloc": 79.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "cipher/src/stream/core_api.rs",
+      "line": 263,
+      "name": "call",
+      "cognitive": 11.0,
+      "cyclomatic": 6.0,
+      "sloc": 23.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "digest/src/dev/mac.rs",
+      "line": 39,
+      "name": "initialized_mac_test",
+      "cognitive": 9.0,
+      "cyclomatic": 11.0,
+      "sloc": 37.0,
+      "nargs": 4.0
+     },
+     {
+      "file": "digest/src/dev/xof.rs",
+      "line": 5,
+      "name": "xof_reset_test",
+      "cognitive": 9.0,
+      "cyclomatic": 11.0,
+      "sloc": 46.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "digest/src/dev/fixed.rs",
+      "line": 4,
+      "name": "fixed_reset_test",
+      "cognitive": 9.0,
+      "cyclomatic": 7.0,
+      "sloc": 35.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "cipher/src/dev/stream.rs",
+      "line": 21,
+      "name": "stream_cipher_test",
+      "cognitive": 8.0,
+      "cyclomatic": 5.0,
+      "sloc": 25.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "cipher/src/dev/block_mode.rs",
+      "line": 23,
+      "name": "encrypt",
+      "cognitive": 8.0,
+      "cyclomatic": 5.0,
+      "sloc": 35.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "cipher/src/dev/block_mode.rs",
+      "line": 60,
+      "name": "decrypt",
+      "cognitive": 8.0,
+      "cyclomatic": 5.0,
+      "sloc": 35.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "cipher/src/stream/core_api.rs",
+      "line": 219,
+      "name": "call",
+      "cognitive": 8.0,
+      "cyclomatic": 5.0,
+      "sloc": 15.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "aead/src/dev.rs",
+      "line": 30,
+      "name": "pass_test",
+      "cognitive": 6.0,
+      "cyclomatic": 18.0,
+      "sloc": 76.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "elliptic-curve/src/secret_key.rs",
+      "line": 473,
+      "name": "try_from",
+      "cognitive": 6.0,
+      "cyclomatic": 9.0,
+      "sloc": 21.0,
+      "nargs": 1.0
+     }
+    ],
+    "low_mi_files": [
+     {
+      "file": "elliptic-curve/src/public_key.rs",
+      "sloc": 543.0,
+      "cyclomatic": 104.0,
+      "cognitive": 2.0,
+      "mi": 0.0
+     },
+     {
+      "file": "elliptic-curve/src/scalar/nonzero.rs",
+      "sloc": 491.0,
+      "cyclomatic": 128.0,
+      "cognitive": 3.0,
+      "mi": 0.0
+     },
+     {
+      "file": "elliptic-curve/src/scalar/value.rs",
+      "sloc": 491.0,
+      "cyclomatic": 126.0,
+      "cognitive": 0.0,
+      "mi": 0.0
+     },
+     {
+      "file": "elliptic-curve/src/dev/mock_curve.rs",
+      "sloc": 1016.0,
+      "cyclomatic": 384.0,
+      "cognitive": 16.0,
+      "mi": 0.0
+     },
+     {
+      "file": "digest/src/buffer_macros/fixed.rs",
+      "sloc": 488.0,
+      "cyclomatic": 193.0,
+      "cognitive": 0.0,
+      "mi": 0.0
+     },
+     {
+      "file": "elliptic-curve/src/secret_key.rs",
+      "sloc": 516.0,
+      "cyclomatic": 90.0,
+      "cognitive": 17.0,
+      "mi": 0.3
+     },
+     {
+      "file": "elliptic-curve/src/point/non_identity.rs",
+      "sloc": 427.0,
+      "cyclomatic": 88.0,
+      "cognitive": 4.0,
+      "mi": 2.5
+     },
+     {
+      "file": "aead/src/lib.rs",
+      "sloc": 504.0,
+      "cyclomatic": 56.0,
+      "cognitive": 2.0,
+      "mi": 5.5
+     },
+     {
+      "file": "cipher/src/block.rs",
+      "sloc": 416.0,
+      "cyclomatic": 60.0,
+      "cognitive": 6.0,
+      "mi": 6.6
+     },
+     {
+      "file": "crypto-common/src/lib.rs",
+      "sloc": 398.0,
+      "cyclomatic": 64.0,
+      "cognitive": 0.0,
+      "mi": 8.0
+     }
+    ]
+   },
+   "seconds": 0.3
+  },
+  "history": {
+   "status": "ok",
+   "metrics": {
+    "days": 365,
+    "commits": 139,
+    "files_changed": 65,
+    "churn_p90": 11.0,
+    "hotspot_files": 1,
+    "top10_score_share": 0.85,
+    "hidden_coupling_pairs": 1
+   },
+   "top": {
+    "hotspots": [
+     {
+      "file": "cipher/src/stream/core_api.rs",
+      "churn": 6,
+      "complexity": 36.0,
+      "score": 216.0
+     },
+     {
+      "file": "elliptic-curve/src/secret_key.rs",
+      "churn": 11,
+      "complexity": 17.0,
+      "score": 187.0
+     },
+     {
+      "file": "elliptic-curve/src/dev/mock_curve.rs",
+      "churn": 10,
+      "complexity": 16.0,
+      "score": 160.0
+     },
+     {
+      "file": "universal-hash/src/lib.rs",
+      "churn": 5,
+      "complexity": 16.0,
+      "score": 80.0
+     },
+     {
+      "file": "password-hash/src/lib.rs",
+      "churn": 12,
+      "complexity": 6.0,
+      "score": 72.0
+     },
+     {
+      "file": "digest/src/mac.rs",
+      "churn": 4,
+      "complexity": 18.0,
+      "score": 72.0
+     },
+     {
+      "file": "aead/src/dev.rs",
+      "churn": 3,
+      "complexity": 17.0,
+      "score": 51.0
+     },
+     {
+      "file": "cipher/src/block/ctx.rs",
+      "churn": 2,
+      "complexity": 24.0,
+      "score": 48.0
+     },
+     {
+      "file": "digest/src/dev/mac.rs",
+      "churn": 2,
+      "complexity": 22.0,
+      "score": 44.0
+     },
+     {
+      "file": "cipher/src/stream/wrapper.rs",
+      "churn": 4,
+      "complexity": 8.0,
+      "score": 32.0
+     },
+     {
+      "file": "elliptic-curve/src/point/non_identity.rs",
+      "churn": 7,
+      "complexity": 4.0,
+      "score": 28.0
+     },
+     {
+      "file": "cipher/src/block.rs",
+      "churn": 3,
+      "complexity": 6.0,
+      "score": 18.0
+     },
+     {
+      "file": "cipher/src/dev/stream.rs",
+      "churn": 2,
+      "complexity": 8.0,
+      "score": 16.0
+     },
+     {
+      "file": "cipher/src/dev/block_mode.rs",
+      "churn": 1,
+      "complexity": 16.0,
+      "score": 16.0
+     },
+     {
+      "file": "elliptic-curve/src/scalar/nonzero.rs",
+      "churn": 5,
+      "complexity": 3.0,
+      "score": 15.0
+     }
+    ],
+    "coupling": [
+     {
+      "a": "elliptic-curve/src/point/non_identity.rs",
+      "b": "elliptic-curve/src/scalar/blinded.rs",
+      "together": 5,
+      "confidence": 1.0
+     }
+    ]
+   },
+   "seconds": 0.0
+  },
+  "depgraph": {
+   "status": "partial",
+   "metrics": {
+    "workspace_crates": 11,
+    "internal_edges": 7,
+    "max_fan_out": 1,
+    "max_fan_in": 7,
+    "crate_cycles": 0,
+    "total_deps": null,
+    "dep_edges": null
+   },
+   "top": {
+    "fan_out": [
+     {
+      "crate": "aead",
+      "fan_out": 1
+     },
+     {
+      "crate": "cipher",
+      "fan_out": 1
+     },
+     {
+      "crate": "crypto",
+      "fan_out": 1
+     },
+     {
+      "crate": "digest",
+      "fan_out": 1
+     },
+     {
+      "crate": "elliptic-curve",
+      "fan_out": 1
+     },
+     {
+      "crate": "universal-hash",
+      "fan_out": 1
+     },
+     {
+      "crate": "kem",
+      "fan_out": 1
+     }
+    ],
+    "fan_in": [
+     {
+      "crate": "crypto-common",
+      "fan_in": 7
+     }
+    ],
+    "cycles": []
+   },
+   "seconds": 0.4
+  },
+  "unused_deps": {
+   "status": "ok",
+   "metrics": {
+    "unused": 0,
+    "machete_unused": 0,
+    "udeps_unused": 0,
+    "udeps_unused_normal": 0
+   },
+   "top": {
+    "machete": [],
+    "udeps": []
+   },
+   "seconds": 3.2
+  },
+  "clippy": {
+   "status": "ok",
+   "metrics": {
+    "warnings": 15,
+    "distinct_lints": 5,
+    "too_many_arguments": 0,
+    "type_complexity": 0,
+    "too_many_lines": 0,
+    "cognitive_complexity": 0,
+    "group_pedantic": 14,
+    "group_restriction": 1,
+    "build_errors": 0,
+    "source_allows": 23,
+    "strip_allows": true
+   },
+   "top": {
+    "lints": [
+     {
+      "lint": "doc_markdown",
+      "count": 5,
+      "group": "pedantic"
+     },
+     {
+      "lint": "inline_always",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "default_trait_access",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "unwrap_used",
+      "count": 1,
+      "group": "restriction"
+     },
+     {
+      "lint": "used_underscore_binding",
+      "count": 1,
+      "group": "pedantic"
+     }
+    ],
+    "source_allows": [
+     {
+      "lint": "missing_errors_doc",
+      "count": 6
+     },
+     {
+      "lint": "cast_possible_truncation",
+      "count": 4
+     },
+     {
+      "lint": "unwrap_used",
+      "count": 3
+     },
+     {
+      "lint": "missing_panics_doc",
+      "count": 2
+     },
+     {
+      "lint": "unwrap_in_result",
+      "count": 2
+     },
+     {
+      "lint": "needless_range_loop",
+      "count": 1
+     },
+     {
+      "lint": "single_match",
+      "count": 1
+     },
+     {
+      "lint": "to_string_trait_impl",
+      "count": 1
+     },
+     {
+      "lint": "map_unwrap_or",
+      "count": 1
+     },
+     {
+      "lint": "trivially_copy_pass_by_ref",
+      "count": 1
+     },
+     {
+      "lint": "boxed_local",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 3.2
+  },
+  "modules": {
+   "status": "ok",
+   "metrics": {
+    "modules": 12,
+    "items": 100,
+    "module_edges": 3,
+    "cycles": 0,
+    "modules_in_cycles": 0,
+    "largest_cycle": 0,
+    "max_fan_out": 1,
+    "max_fan_in": 3,
+    "reach_in_edges": 0,
+    "crates_analyzed": 2
+   },
+   "top": {
+    "cycles": [],
+    "fan_out": [
+     {
+      "crate": "digest",
+      "module": "digest::block_api",
+      "fan_out": 1
+     },
+     {
+      "crate": "digest",
+      "module": "digest::block_api::ct_variable",
+      "fan_out": 1
+     },
+     {
+      "crate": "digest",
+      "module": "digest::xof_fixed",
+      "fan_out": 1
+     }
+    ],
+    "reach_in": [],
+    "failures": []
+   },
+   "seconds": 1.9
+  },
+  "llvm_lines": {
+   "status": "ok",
+   "metrics": {
+    "llvm_lines": 26588,
+    "copies": 1581,
+    "functions": 761,
+    "copies_per_fn": 2.08,
+    "max_copies": 77,
+    "own_lines": 18,
+    "own_copies": 3,
+    "own_max_copies": 1
+   },
+   "top": {
+    "by_copies": [
+     {
+      "crate": "crypto-common",
+      "lines": 250,
+      "copies": 77,
+      "fn": "<hybrid_array::Array as core::convert::Into>::into"
+     },
+     {
+      "crate": "crypto-common",
+      "lines": 202,
+      "copies": 77,
+      "fn": "<hybrid_array::Array as core::convert::From>::from"
+     },
+     {
+      "crate": "crypto-common",
+      "lines": 233,
+      "copies": 45,
+      "fn": "<core::result::Result as core::ops::try_trait::FromResidual>::from_residual"
+     },
+     {
+      "crate": "crypto-common",
+      "lines": 3960,
+      "copies": 44,
+      "fn": "hybrid_array::from_fn::try_from_fn_erased"
+     },
+     {
+      "crate": "crypto-common",
+      "lines": 2036,
+      "copies": 44,
+      "fn": "<hybrid_array::Array>::try_from_fn"
+     },
+     {
+      "crate": "digest",
+      "lines": 6,
+      "copies": 1,
+      "fn": "<digest::InvalidBufferSize as core::fmt::Display>::fmt"
+     },
+     {
+      "crate": "digest",
+      "lines": 6,
+      "copies": 1,
+      "fn": "<digest::InvalidOutputSize as core::fmt::Display>::fmt"
+     }
+    ],
+    "own_by_copies": [
+     {
+      "crate": "digest",
+      "lines": 6,
+      "copies": 1,
+      "fn": "<digest::InvalidBufferSize as core::fmt::Display>::fmt"
+     },
+     {
+      "crate": "digest",
+      "lines": 6,
+      "copies": 1,
+      "fn": "<digest::InvalidOutputSize as core::fmt::Display>::fmt"
+     },
+     {
+      "crate": "crypto-common",
+      "lines": 6,
+      "copies": 1,
+      "fn": "<crypto_common::hazmat::DeserializeStateError as core::fmt::Display>::fmt"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 4.4
+  },
+  "geiger": {
+   "status": "ok",
+   "metrics": {
+    "own_unsafe": 0,
+    "deps_unsafe": 212,
+    "packages": 6,
+    "forbid_unsafe": 2
+   },
+   "top": {
+    "own": [
+     {
+      "crate": "digest",
+      "unsafe_used": 0
+     },
+     {
+      "crate": "crypto-common",
+      "unsafe_used": 0
+     }
+    ],
+    "deps": [
+     {
+      "package": "hybrid-array",
+      "unsafe_used": 136
+     },
+     {
+      "package": "block-buffer",
+      "unsafe_used": 76
+     },
+     {
+      "package": "const-oid",
+      "unsafe_used": 0
+     },
+     {
+      "package": "crypto-common",
+      "unsafe_used": 0
+     },
+     {
+      "package": "typenum",
+      "unsafe_used": 0
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 6.0
+  }
+ },
+ "commit": "6c1eab1e083dca513e2feda52a622ee9a3541262",
+ "commit_date": "2026-11-13T12:06:15-07:00",
+ "workspace": ".",
+ "analyzed_crates": [
+  "digest",
+  "crypto-common"
+ ],
+ "duration_s": 21.2,
+ "summary": {
+  "kloc": 14.0,
+  "clippy_per_kloc": 1.08,
+  "pedantic_per_kloc": 1.0,
+  "allows_per_kloc": 1.65,
+  "too_many_arguments": 0,
+  "type_complexity": 0,
+  "too_many_lines": 0,
+  "cognitive_complexity": 0,
+  "cognitive_p90": 1.0,
+  "cyclomatic_p90": 3.0,
+  "cognitive_max": 12.0,
+  "fns_cognitive_over_pct": 0.0,
+  "mi_mean": 26.22,
+  "files_low_mi": 25,
+  "max_nesting": 3,
+  "llvm_lines_per_kloc": 1905.68,
+  "copies_per_fn": 2.08,
+  "own_max_copies": 1,
+  "module_cycles": 0,
+  "modules_in_cycles": 0,
+  "reach_in_per_kloc": 0.0,
+  "workspace_crates": 11,
+  "total_deps": null,
+  "unused_deps": 0,
+  "clone_per_kloc": 1.86,
+  "unwrap_per_kloc": 2.87,
+  "shared_mut_per_kloc": 0.0,
+  "huge_matches": 0,
+  "deep_if_let": 0,
+  "god_structs": 0,
+  "big_impls": 0,
+  "pub_item_ratio": 0.845,
+  "lifetime_soup": 0,
+  "undocumented_unsafe": 0,
+  "geiger_own_unsafe": 0,
+  "geiger_deps_unsafe": 212,
+  "hotspot_files": 1,
+  "hidden_coupling": 1,
+  "commits_1y": 139
+ },
+ "tools": {
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "clippy": "clippy 0.1.100 (20ddd01716 2026-11-25)",
+  "nightly": "rustc 1.102.0-nightly (0d885462f 2026-12-07)",
+  "rust-code-analysis": "rust-code-analysis-cli 0.0.25"
+ }
+}

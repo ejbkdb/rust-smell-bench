@@ -1,0 +1,1274 @@
+{
+ "schema": 1,
+ "repo": "dtolnay/syn",
+ "url": "https://github.com/dtolnay/syn",
+ "rank": 1,
+ "crates": [
+  "syn"
+ ],
+ "ran_at": "2026-12-10T04:52:57Z",
+ "runner": "local",
+ "checks": {
+  "smells": {
+   "status": "ok",
+   "metrics": {
+    "arc_mutex": 0,
+    "arc_rwlock": 0,
+    "big_impls": 1,
+    "clone_calls": 884,
+    "code_lines": 46036,
+    "deep_if_let": 0,
+    "deep_nesting_fns": 16,
+    "expect_calls": 3,
+    "fields": 128,
+    "files": 78,
+    "god_structs": 0,
+    "huge_matches": 15,
+    "impls": 1710,
+    "items": 1525,
+    "lifetime_soup_types": 0,
+    "matches": 555,
+    "max_if_let_depth": 2,
+    "max_impl_lines": 702,
+    "max_match_arms": 41,
+    "max_nesting": 7,
+    "max_struct_fields": 12,
+    "max_type_lifetimes": 2,
+    "pub_fields": 30,
+    "pub_items": 906,
+    "rc_refcell": 0,
+    "structs": 68,
+    "unsafe_blocks": 30,
+    "unsafe_blocks_undocumented": 30,
+    "unsafe_fns": 2,
+    "unsafe_fns_undocumented": 2,
+    "unsafe_impls": 3,
+    "unwrap_calls": 58,
+    "shared_mut": 0,
+    "pub_item_ratio": 0.594,
+    "pub_field_ratio": 0.234,
+    "parse_errors": 0
+   },
+   "top": {
+    "big_impls": [
+     {
+      "file": "src/parse.rs",
+      "line": 463,
+      "name": "ParseBuffer < 'a >",
+      "value": 702
+     }
+    ],
+    "deep_nesting": [
+     {
+      "file": "codegen/src/snapshot.rs",
+      "line": 147,
+      "name": "expand_impl_body",
+      "value": 7
+     },
+     {
+      "file": "src/scan_expr.rs",
+      "line": 198,
+      "name": "scan_expr",
+      "value": 6
+     },
+     {
+      "file": "src/whitespace.rs",
+      "line": 1,
+      "name": "skip",
+      "value": 6
+     },
+     {
+      "file": "codegen/src/clone.rs",
+      "line": 9,
+      "name": "expand_impl_body",
+      "value": 5
+     },
+     {
+      "file": "codegen/src/debug.rs",
+      "line": 44,
+      "name": "expand_impl_body",
+      "value": 5
+     },
+     {
+      "file": "codegen/src/eq.rs",
+      "line": 19,
+      "name": "expand_impl_body",
+      "value": 5
+     },
+     {
+      "file": "codegen/src/hash.rs",
+      "line": 19,
+      "name": "expand_impl_body",
+      "value": 5
+     },
+     {
+      "file": "codegen/src/visit.rs",
+      "line": 100,
+      "name": "node",
+      "value": 5
+     },
+     {
+      "file": "codegen/src/visit_mut.rs",
+      "line": 107,
+      "name": "node",
+      "value": 5
+     },
+     {
+      "file": "src/expr.rs",
+      "line": 1416,
+      "name": "parse_expr",
+      "value": 5
+     },
+     {
+      "file": "src/expr.rs",
+      "line": 1499,
+      "name": "parse_expr",
+      "value": 5
+     },
+     {
+      "file": "src/lit.rs",
+      "line": 1271,
+      "name": "parse_lit_str_cooked",
+      "value": 5
+     },
+     {
+      "file": "src/lit.rs",
+      "line": 1374,
+      "name": "parse_lit_byte_str_cooked",
+      "value": 5
+     },
+     {
+      "file": "src/lit.rs",
+      "line": 1453,
+      "name": "parse_lit_c_str_cooked",
+      "value": 5
+     },
+     {
+      "file": "src/lit.rs",
+      "line": 1700,
+      "name": "parse_lit_int",
+      "value": 5
+     }
+    ],
+    "huge_matches": [
+     {
+      "file": "src/expr.rs",
+      "line": 3295,
+      "name": "print_expr",
+      "value": 41
+     },
+     {
+      "file": "src/gen/clone.rs",
+      "line": 239,
+      "name": "clone",
+      "value": 41
+     },
+     {
+      "file": "src/gen/debug.rs",
+      "line": 419,
+      "name": "fmt",
+      "value": 41
+     },
+     {
+      "file": "src/gen/eq.rs",
+      "line": 279,
+      "name": "eq",
+      "value": 41
+     },
+     {
+      "file": "src/gen/hash.rs",
+      "line": 355,
+      "name": "hash",
+      "value": 41
+     },
+     {
+      "file": "src/gen/fold.rs",
+      "line": 1303,
+      "name": "fold_expr",
+      "value": 40
+     },
+     {
+      "file": "src/gen/visit.rs",
+      "line": 1284,
+      "name": "visit_expr",
+      "value": 40
+     },
+     {
+      "file": "src/gen/visit_mut.rs",
+      "line": 1288,
+      "name": "visit_expr_mut",
+      "value": 40
+     },
+     {
+      "file": "src/gen/eq.rs",
+      "line": 92,
+      "name": "eq",
+      "value": 29
+     },
+     {
+      "file": "src/gen/debug.rs",
+      "line": 103,
+      "name": "fmt",
+      "value": 28
+     },
+     {
+      "file": "src/gen/fold.rs",
+      "line": 1128,
+      "name": "fold_bin_op",
+      "value": 28
+     },
+     {
+      "file": "src/gen/hash.rs",
+      "line": 102,
+      "name": "hash",
+      "value": 28
+     },
+     {
+      "file": "src/gen/visit.rs",
+      "line": 1053,
+      "name": "visit_bin_op",
+      "value": 28
+     },
+     {
+      "file": "src/gen/visit_mut.rs",
+      "line": 1061,
+      "name": "visit_bin_op_mut",
+      "value": 28
+     },
+     {
+      "file": "src/op.rs",
+      "line": 176,
+      "name": "to_tokens",
+      "value": 28
+     }
+    ],
+    "undocumented_unsafe": [
+     {
+      "file": "src/buffer.rs",
+      "line": 87,
+      "name": "begin",
+      "value": 1
+     },
+     {
+      "file": "src/buffer.rs",
+      "line": 139,
+      "name": "create",
+      "value": 1
+     },
+     {
+      "file": "src/buffer.rs",
+      "line": 143,
+      "name": "create",
+      "value": 1
+     },
+     {
+      "file": "src/buffer.rs",
+      "line": 155,
+      "name": "entry",
+      "value": 1
+     },
+     {
+      "file": "src/buffer.rs",
+      "line": 165,
+      "name": "bump_ignore_group",
+      "value": 1
+     },
+     {
+      "file": "src/buffer.rs",
+      "line": 176,
+      "name": "ignore_none",
+      "value": 1
+     },
+     {
+      "file": "src/buffer.rs",
+      "line": 195,
+      "name": "ident",
+      "value": 1
+     },
+     {
+      "file": "src/buffer.rs",
+      "line": 214,
+      "name": "punct",
+      "value": 1
+     },
+     {
+      "file": "src/buffer.rs",
+      "line": 230,
+      "name": "peek_punct",
+      "value": 1
+     },
+     {
+      "file": "src/buffer.rs",
+      "line": 243,
+      "name": "literal",
+      "value": 1
+     },
+     {
+      "file": "src/buffer.rs",
+      "line": 254,
+      "name": "lifetime",
+      "value": 1
+     },
+     {
+      "file": "src/buffer.rs",
+      "line": 279,
+      "name": "group",
+      "value": 1
+     },
+     {
+      "file": "src/buffer.rs",
+      "line": 280,
+      "name": "group",
+      "value": 1
+     },
+     {
+      "file": "src/buffer.rs",
+      "line": 281,
+      "name": "group",
+      "value": 1
+     },
+     {
+      "file": "src/buffer.rs",
+      "line": 295,
+      "name": "any_group",
+      "value": 1
+     }
+    ],
+    "unwrap_files": [
+     {
+      "file": "codegen/src/parse.rs",
+      "count": 11
+     },
+     {
+      "file": "src/lit.rs",
+      "count": 11
+     },
+     {
+      "file": "src/attr.rs",
+      "count": 6
+     },
+     {
+      "file": "src/classify.rs",
+      "count": 4
+     },
+     {
+      "file": "src/path.rs",
+      "count": 4
+     },
+     {
+      "file": "src/expr.rs",
+      "count": 3
+     },
+     {
+      "file": "src/generics.rs",
+      "count": 3
+     },
+     {
+      "file": "src/item.rs",
+      "count": 2
+     },
+     {
+      "file": "src/token.rs",
+      "count": 2
+     },
+     {
+      "file": "src/ty.rs",
+      "count": 2
+     }
+    ],
+    "clone_files": [
+     {
+      "file": "src/gen/clone.rs",
+      "count": 815
+     },
+     {
+      "file": "src/punctuated.rs",
+      "count": 16
+     },
+     {
+      "file": "src/lit.rs",
+      "count": 15
+     },
+     {
+      "file": "src/buffer.rs",
+      "count": 8
+     },
+     {
+      "file": "codegen/src/parse.rs",
+      "count": 5
+     },
+     {
+      "file": "src/tt.rs",
+      "count": 4
+     },
+     {
+      "file": "codegen/src/operand.rs",
+      "count": 3
+     },
+     {
+      "file": "src/parse.rs",
+      "count": 3
+     },
+     {
+      "file": "codegen/src/util.rs",
+      "count": 2
+     },
+     {
+      "file": "src/attr.rs",
+      "count": 2
+     }
+    ]
+   },
+   "seconds": 0.4
+  },
+  "complexity": {
+   "status": "ok",
+   "metrics": {
+    "files": 78,
+    "sloc": 54985,
+    "ploc": 46026,
+    "lloc": 9478,
+    "cloc": 6230,
+    "functions": 3329,
+    "cyclomatic_mean": 3.18,
+    "cyclomatic_p90": 6.0,
+    "cyclomatic_p99": 29.0,
+    "cyclomatic_max": 121.0,
+    "cognitive_mean": 1.18,
+    "cognitive_p90": 2.0,
+    "cognitive_p99": 20.0,
+    "cognitive_max": 123.0,
+    "fns_cognitive_over": 46,
+    "fns_cyclomatic_over": 160,
+    "fns_cognitive_over_pct": 1.38,
+    "fns_many_args": 1,
+    "mi_mean": 21.12,
+    "files_low_mi": 44,
+    "halstead_bugs": 242.7,
+    "halstead_effort_p90": 8656.47
+   },
+   "top": {
+    "cognitive": [
+     {
+      "file": "src/fixup.rs",
+      "line": 504,
+      "name": "scan_right",
+      "cognitive": 123.0,
+      "cyclomatic": 101.0,
+      "sloc": 286.0,
+      "nargs": 5.0
+     },
+     {
+      "file": "src/ty.rs",
+      "line": 345,
+      "name": "ambig_ty",
+      "cognitive": 122.0,
+      "cyclomatic": 121.0,
+      "sloc": 336.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "src/item.rs",
+      "line": 1178,
+      "name": "parse_rest_of_item",
+      "cognitive": 92.0,
+      "cyclomatic": 120.0,
+      "sloc": 249.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "src/stmt.rs",
+      "line": 236,
+      "name": "parse_stmt",
+      "cognitive": 56.0,
+      "cyclomatic": 55.0,
+      "sloc": 68.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "codegen/src/snapshot.rs",
+      "line": 147,
+      "name": "expand_impl_body",
+      "cognitive": 53.0,
+      "cyclomatic": 34.0,
+      "sloc": 170.0,
+      "nargs": 4.0
+     },
+     {
+      "file": "src/expr.rs",
+      "line": 1902,
+      "name": "atom_expr",
+      "cognitive": 52.0,
+      "cyclomatic": 58.0,
+      "sloc": 77.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/scan_expr.rs",
+      "line": 198,
+      "name": "scan_expr",
+      "cognitive": 48.0,
+      "cyclomatic": 58.0,
+      "sloc": 73.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "codegen/src/eq.rs",
+      "line": 19,
+      "name": "expand_impl_body",
+      "cognitive": 47.0,
+      "cyclomatic": 27.0,
+      "sloc": 91.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/whitespace.rs",
+      "line": 1,
+      "name": "skip",
+      "cognitive": 40.0,
+      "cyclomatic": 24.0,
+      "sloc": 60.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "codegen/src/hash.rs",
+      "line": 19,
+      "name": "expand_impl_body",
+      "cognitive": 38.0,
+      "cyclomatic": 24.0,
+      "sloc": 96.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/classify.rs",
+      "line": 184,
+      "name": "expr_trailing_brace",
+      "cognitive": 36.0,
+      "cyclomatic": 58.0,
+      "sloc": 128.0,
+      "nargs": 5.0
+     },
+     {
+      "file": "src/lit.rs",
+      "line": 1791,
+      "name": "parse_lit_float",
+      "cognitive": 35.0,
+      "cyclomatic": 28.0,
+      "sloc": 90.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "codegen/src/snapshot.rs",
+      "line": 230,
+      "name": "<anonymous>",
+      "cognitive": 34.0,
+      "cyclomatic": 16.0,
+      "sloc": 66.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "codegen/src/parse.rs",
+      "line": 536,
+      "name": "do_load_file",
+      "cognitive": 32.0,
+      "cyclomatic": 23.0,
+      "sloc": 104.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "codegen/src/eq.rs",
+      "line": 27,
+      "name": "<anonymous>",
+      "cognitive": 32.0,
+      "cyclomatic": 14.0,
+      "sloc": 48.0,
+      "nargs": 0.0
+     }
+    ],
+    "low_mi_files": [
+     {
+      "file": "src/lit.rs",
+      "sloc": 1881.0,
+      "cyclomatic": 497.0,
+      "cognitive": 186.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/stmt.rs",
+      "sloc": 536.0,
+      "cyclomatic": 139.0,
+      "cognitive": 88.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/buffer.rs",
+      "sloc": 462.0,
+      "cyclomatic": 112.0,
+      "cognitive": 47.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/data.rs",
+      "sloc": 489.0,
+      "cyclomatic": 110.0,
+      "cognitive": 27.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/item.rs",
+      "sloc": 3923.0,
+      "cyclomatic": 1013.0,
+      "cognitive": 383.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/punctuated.rs",
+      "sloc": 1200.0,
+      "cyclomatic": 295.0,
+      "cognitive": 63.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/generics.rs",
+      "sloc": 1490.0,
+      "cyclomatic": 381.0,
+      "cognitive": 178.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/token.rs",
+      "sloc": 1103.0,
+      "cyclomatic": 135.0,
+      "cognitive": 37.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/attr.rs",
+      "sloc": 841.0,
+      "cyclomatic": 127.0,
+      "cognitive": 31.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/parse.rs",
+      "sloc": 1420.0,
+      "cyclomatic": 152.0,
+      "cognitive": 32.0,
+      "mi": 0.0
+     }
+    ]
+   },
+   "seconds": 0.8
+  },
+  "history": {
+   "status": "ok",
+   "metrics": {
+    "days": 365,
+    "commits": 149,
+    "files_changed": 60,
+    "churn_p90": 30.2,
+    "hotspot_files": 2,
+    "top10_score_share": 0.872,
+    "hidden_coupling_pairs": 4
+   },
+   "top": {
+    "hotspots": [
+     {
+      "file": "src/item.rs",
+      "churn": 39,
+      "complexity": 383.0,
+      "score": 14937.0
+     },
+     {
+      "file": "src/expr.rs",
+      "churn": 26,
+      "complexity": 434.0,
+      "score": 11284.0
+     },
+     {
+      "file": "src/gen/visit.rs",
+      "churn": 33,
+      "complexity": 242.0,
+      "score": 7986.0
+     },
+     {
+      "file": "src/gen/eq.rs",
+      "churn": 30,
+      "complexity": 160.0,
+      "score": 4800.0
+     },
+     {
+      "file": "src/gen/visit_mut.rs",
+      "churn": 35,
+      "complexity": 133.0,
+      "score": 4655.0
+     },
+     {
+      "file": "src/ty.rs",
+      "churn": 23,
+      "complexity": 177.0,
+      "score": 4071.0
+     },
+     {
+      "file": "src/generics.rs",
+      "churn": 16,
+      "complexity": 178.0,
+      "score": 2848.0
+     },
+     {
+      "file": "src/gen/fold.rs",
+      "churn": 34,
+      "complexity": 33.0,
+      "score": 1122.0
+     },
+     {
+      "file": "src/lit.rs",
+      "churn": 6,
+      "complexity": 186.0,
+      "score": 1116.0
+     },
+     {
+      "file": "src/gen/debug.rs",
+      "churn": 31,
+      "complexity": 33.0,
+      "score": 1023.0
+     },
+     {
+      "file": "src/gen/hash.rs",
+      "churn": 30,
+      "complexity": 32.0,
+      "score": 960.0
+     },
+     {
+      "file": "src/gen/clone.rs",
+      "churn": 30,
+      "complexity": 28.0,
+      "score": 840.0
+     },
+     {
+      "file": "src/pat.rs",
+      "churn": 8,
+      "complexity": 96.0,
+      "score": 768.0
+     },
+     {
+      "file": "src/path.rs",
+      "churn": 8,
+      "complexity": 93.0,
+      "score": 744.0
+     },
+     {
+      "file": "src/stmt.rs",
+      "churn": 7,
+      "complexity": 88.0,
+      "score": 616.0
+     }
+    ],
+    "coupling": [
+     {
+      "a": "src/expr.rs",
+      "b": "src/generics.rs",
+      "together": 9,
+      "confidence": 0.56
+     },
+     {
+      "a": "src/generics.rs",
+      "b": "src/item.rs",
+      "together": 9,
+      "confidence": 0.56
+     },
+     {
+      "a": "src/generics.rs",
+      "b": "src/ty.rs",
+      "together": 8,
+      "confidence": 0.5
+     },
+     {
+      "a": "src/data.rs",
+      "b": "src/item.rs",
+      "together": 5,
+      "confidence": 0.62
+     }
+    ]
+   },
+   "seconds": 0.0
+  },
+  "depgraph": {
+   "status": "ok",
+   "metrics": {
+    "workspace_crates": 7,
+    "internal_edges": 3,
+    "max_fan_out": 1,
+    "max_fan_in": 1,
+    "crate_cycles": 0,
+    "total_deps": 214,
+    "dep_edges": 514
+   },
+   "top": {
+    "fan_out": [
+     {
+      "crate": "syn",
+      "fan_out": 1
+     },
+     {
+      "crate": "dump-syntax",
+      "fan_out": 1
+     },
+     {
+      "crate": "heapsize-example",
+      "fan_out": 1
+     }
+    ],
+    "fan_in": [
+     {
+      "crate": "syn-test-suite",
+      "fan_in": 1
+     },
+     {
+      "crate": "syn",
+      "fan_in": 1
+     },
+     {
+      "crate": "heapsize",
+      "fan_in": 1
+     }
+    ],
+    "cycles": []
+   },
+   "seconds": 1.4
+  },
+  "unused_deps": {
+   "status": "ok",
+   "metrics": {
+    "unused": 0,
+    "machete_unused": 0,
+    "udeps_unused": 0,
+    "udeps_unused_normal": 0
+   },
+   "top": {
+    "machete": [],
+    "udeps": []
+   },
+   "seconds": 2.9
+  },
+  "clippy": {
+   "status": "ok",
+   "metrics": {
+    "warnings": 388,
+    "distinct_lints": 33,
+    "too_many_arguments": 0,
+    "type_complexity": 0,
+    "too_many_lines": 3,
+    "cognitive_complexity": 2,
+    "group_default": 97,
+    "group_pedantic": 286,
+    "group_perf": 1,
+    "group_restriction": 2,
+    "group_style": 2,
+    "build_errors": 0,
+    "source_allows": 213,
+    "strip_allows": true
+   },
+   "top": {
+    "lints": [
+     {
+      "lint": "clone_on_copy",
+      "count": 88,
+      "group": "default"
+     },
+     {
+      "lint": "must_use_candidate",
+      "count": 86,
+      "group": "pedantic"
+     },
+     {
+      "lint": "missing_errors_doc",
+      "count": 47,
+      "group": "pedantic"
+     },
+     {
+      "lint": "elidable_lifetime_names",
+      "count": 44,
+      "group": "pedantic"
+     },
+     {
+      "lint": "doc_markdown",
+      "count": 20,
+      "group": "pedantic"
+     },
+     {
+      "lint": "expl_impl_clone_on_copy",
+      "count": 18,
+      "group": "pedantic"
+     },
+     {
+      "lint": "uninlined_format_args",
+      "count": 12,
+      "group": "pedantic"
+     },
+     {
+      "lint": "missing_panics_doc",
+      "count": 11,
+      "group": "pedantic"
+     },
+     {
+      "lint": "items_after_statements",
+      "count": 6,
+      "group": "pedantic"
+     },
+     {
+      "lint": "derivable_impls",
+      "count": 6,
+      "group": "default"
+     },
+     {
+      "lint": "redundant_else",
+      "count": 6,
+      "group": "pedantic"
+     },
+     {
+      "lint": "single_match_else",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "manual_let_else",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "manual_assert",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_lossless",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_possible_wrap",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "default_trait_access",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "too_many_lines",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "needless_pass_by_value",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "needless_update",
+      "count": 2,
+      "group": "default"
+     }
+    ],
+    "too_many_lines": [
+     {
+      "file": "src/path.rs",
+      "line": 317,
+      "message": "this function has too many lines (81/80)"
+     },
+     {
+      "file": "src/precedence.rs",
+      "line": 91,
+      "message": "this function has too many lines (88/80)"
+     },
+     {
+      "file": "src/ty.rs",
+      "line": 345,
+      "message": "this function has too many lines (324/80)"
+     }
+    ],
+    "cognitive_complexity": [
+     {
+      "file": "src/op.rs",
+      "line": 87,
+      "message": "the function has a cognitive complexity of (29/15)"
+     },
+     {
+      "file": "src/ty.rs",
+      "line": 345,
+      "message": "the function has a cognitive complexity of (31/15)"
+     }
+    ],
+    "source_allows": [
+     {
+      "lint": "uninlined_format_args",
+      "count": 27
+     },
+     {
+      "lint": "elidable_lifetime_names",
+      "count": 24
+     },
+     {
+      "lint": "needless_lifetimes",
+      "count": 24
+     },
+     {
+      "lint": "too_many_lines",
+      "count": 8
+     },
+     {
+      "lint": "manual_let_else",
+      "count": 8
+     },
+     {
+      "lint": "match_like_matches_macro",
+      "count": 8
+     },
+     {
+      "lint": "match_wildcard_for_single_variants",
+      "count": 6
+     },
+     {
+      "lint": "needless_pass_by_ref_mut",
+      "count": 6
+     },
+     {
+      "lint": "let_underscore_untyped",
+      "count": 5
+     },
+     {
+      "lint": "manual_assert",
+      "count": 5
+     },
+     {
+      "lint": "expl_impl_clone_on_copy",
+      "count": 5
+     },
+     {
+      "lint": "needless_raw_string_hashes",
+      "count": 4
+     },
+     {
+      "lint": "items_after_statements",
+      "count": 4
+     },
+     {
+      "lint": "assert_is_empty",
+      "count": 4
+     },
+     {
+      "lint": "non_ascii_literal",
+      "count": 3
+     }
+    ]
+   },
+   "seconds": 3.4
+  },
+  "modules": {
+   "status": "failed",
+   "error": "cargo-modules failed on all crates: ' (5365) panicked at /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ra_ap_syntax-0.0.328/src/ast/make.rs:438:5:\nFailed to make ast node `ra_ap_syntax::ast::generated::nodes::Path` from text fn f(x: gen) {}\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n",
+   "detail": "",
+   "seconds": 24.2
+  },
+  "llvm_lines": {
+   "status": "ok",
+   "metrics": {
+    "llvm_lines": 104102,
+    "copies": 4339,
+    "functions": 2172,
+    "copies_per_fn": 2,
+    "max_copies": 324,
+    "own_lines": 62869,
+    "own_copies": 2243,
+    "own_max_copies": 122
+   },
+   "top": {
+    "by_copies": [
+     {
+      "crate": "syn",
+      "lines": 5368,
+      "copies": 324,
+      "fn": "core::ptr::drop_glue"
+     },
+     {
+      "crate": "syn",
+      "lines": 1349,
+      "copies": 200,
+      "fn": "<core::result::Result as core::ops::try_trait::FromResidual>::from_residual"
+     },
+     {
+      "crate": "syn",
+      "lines": 2834,
+      "copies": 137,
+      "fn": "<core::result::Result as core::ops::try_trait::Try>::branch"
+     },
+     {
+      "crate": "syn",
+      "lines": 488,
+      "copies": 122,
+      "fn": "<syn::parse::ParseBuffer>::parse"
+     },
+     {
+      "crate": "syn",
+      "lines": 544,
+      "copies": 68,
+      "fn": "<syn::parse::ParseBuffer>::peek"
+     }
+    ],
+    "own_by_copies": [
+     {
+      "crate": "syn",
+      "lines": 488,
+      "copies": 122,
+      "fn": "<syn::parse::ParseBuffer>::parse"
+     },
+     {
+      "crate": "syn",
+      "lines": 544,
+      "copies": 68,
+      "fn": "<syn::parse::ParseBuffer>::peek"
+     },
+     {
+      "crate": "syn",
+      "lines": 145,
+      "copies": 29,
+      "fn": "<syn::lookahead::Lookahead1>::peek"
+     },
+     {
+      "crate": "syn",
+      "lines": 1561,
+      "copies": 21,
+      "fn": "<syn::parse::ParseBuffer>::step"
+     },
+     {
+      "crate": "syn",
+      "lines": 743,
+      "copies": 15,
+      "fn": "<syn::token::Paren>::surround"
+     },
+     {
+      "crate": "syn",
+      "lines": 75,
+      "copies": 15,
+      "fn": "<syn::parse::ParseBuffer>::peek2"
+     },
+     {
+      "crate": "syn",
+      "lines": 77,
+      "copies": 13,
+      "fn": "<syn::punctuated::Pair::End as core::ops::function::FnOnce>::call_once"
+     },
+     {
+      "crate": "syn",
+      "lines": 78,
+      "copies": 13,
+      "fn": "<syn::punctuated::Punctuated>::new"
+     },
+     {
+      "crate": "syn",
+      "lines": 76,
+      "copies": 13,
+      "fn": "syn::punctuated::Pair::End"
+     },
+     {
+      "crate": "syn",
+      "lines": 912,
+      "copies": 12,
+      "fn": "<syn::punctuated::Punctuated>::push_punct"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 5.1
+  },
+  "geiger": {
+   "status": "ok",
+   "metrics": {
+    "own_unsafe": 93,
+    "deps_unsafe": 21,
+    "packages": 4,
+    "forbid_unsafe": 0
+   },
+   "top": {
+    "own": [
+     {
+      "crate": "syn",
+      "unsafe_used": 93
+     }
+    ],
+    "deps": [
+     {
+      "package": "proc-macro2",
+      "unsafe_used": 17
+     },
+     {
+      "package": "unicode-ident",
+      "unsafe_used": 4
+     },
+     {
+      "package": "quote",
+      "unsafe_used": 0
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 6.9
+  }
+ },
+ "commit": "e5a358030b0a125d0e9a60daf305a596ee37eeb5",
+ "commit_date": "2026-12-09T17:52:09-08:00",
+ "workspace": ".",
+ "analyzed_crates": [
+  "syn"
+ ],
+ "duration_s": 47.0,
+ "summary": {
+  "kloc": 55.0,
+  "clippy_per_kloc": 7.06,
+  "pedantic_per_kloc": 5.2,
+  "allows_per_kloc": 3.87,
+  "too_many_arguments": 0,
+  "type_complexity": 0,
+  "too_many_lines": 3,
+  "cognitive_complexity": 2,
+  "cognitive_p90": 2.0,
+  "cyclomatic_p90": 6.0,
+  "cognitive_max": 123.0,
+  "fns_cognitive_over_pct": 1.38,
+  "mi_mean": 21.12,
+  "files_low_mi": 44,
+  "max_nesting": 7,
+  "llvm_lines_per_kloc": 1893.28,
+  "copies_per_fn": 2,
+  "own_max_copies": 122,
+  "module_cycles": null,
+  "modules_in_cycles": null,
+  "reach_in_per_kloc": null,
+  "workspace_crates": 7,
+  "total_deps": 214,
+  "unused_deps": 0,
+  "clone_per_kloc": 16.08,
+  "unwrap_per_kloc": 1.11,
+  "shared_mut_per_kloc": 0.0,
+  "huge_matches": 15,
+  "deep_if_let": 0,
+  "god_structs": 0,
+  "big_impls": 1,
+  "pub_item_ratio": 0.594,
+  "lifetime_soup": 0,
+  "undocumented_unsafe": 30,
+  "geiger_own_unsafe": 93,
+  "geiger_deps_unsafe": 21,
+  "hotspot_files": 2,
+  "hidden_coupling": 4,
+  "commits_1y": 149
+ },
+ "tools": {
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "clippy": "clippy 0.1.100 (20ddd01716 2026-11-25)",
+  "nightly": "rustc 1.102.0-nightly (0d885462f 2026-12-07)",
+  "rust-code-analysis": "rust-code-analysis-cli 0.0.25"
+ }
+}

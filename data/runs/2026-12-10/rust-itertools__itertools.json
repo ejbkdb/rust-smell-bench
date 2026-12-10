@@ -1,0 +1,998 @@
+{
+ "schema": 1,
+ "repo": "rust-itertools/itertools",
+ "url": "https://github.com/rust-itertools/itertools",
+ "rank": 18,
+ "crates": [
+  "itertools"
+ ],
+ "ran_at": "2026-12-10T04:53:42Z",
+ "runner": "local",
+ "checks": {
+  "smells": {
+   "status": "ok",
+   "metrics": {
+    "arc_mutex": 0,
+    "arc_rwlock": 0,
+    "big_impls": 1,
+    "clone_calls": 33,
+    "code_lines": 9111,
+    "deep_if_let": 0,
+    "deep_nesting_fns": 1,
+    "expect_calls": 0,
+    "fields": 183,
+    "files": 53,
+    "god_structs": 0,
+    "huge_matches": 0,
+    "impls": 273,
+    "items": 437,
+    "lifetime_soup_types": 0,
+    "matches": 156,
+    "max_if_let_depth": 2,
+    "max_impl_lines": 551,
+    "max_match_arms": 5,
+    "max_nesting": 5,
+    "max_struct_fields": 10,
+    "max_type_lifetimes": 2,
+    "pub_fields": 8,
+    "pub_items": 312,
+    "rc_refcell": 2,
+    "structs": 92,
+    "unsafe_blocks": 9,
+    "unsafe_blocks_undocumented": 4,
+    "unsafe_fns": 1,
+    "unsafe_fns_undocumented": 0,
+    "unsafe_impls": 0,
+    "unwrap_calls": 11,
+    "shared_mut": 2,
+    "pub_item_ratio": 0.714,
+    "pub_field_ratio": 0.044,
+    "parse_errors": 0
+   },
+   "top": {
+    "big_impls": [
+     {
+      "file": "src/grouping_map.rs",
+      "line": 69,
+      "name": "GroupingMap < I , S >",
+      "value": 551
+     }
+    ],
+    "deep_nesting": [
+     {
+      "file": "src/array_impl.rs",
+      "line": 134,
+      "name": "next",
+      "value": 5
+     }
+    ],
+    "undocumented_unsafe": [
+     {
+      "file": "src/either_or_both.rs",
+      "line": 393,
+      "name": "insert_left",
+      "value": 1
+     },
+     {
+      "file": "src/either_or_both.rs",
+      "line": 435,
+      "name": "insert_right",
+      "value": 1
+     },
+     {
+      "file": "src/next_array.rs",
+      "line": 118,
+      "name": "drop",
+      "value": 1
+     },
+     {
+      "file": "src/next_array.rs",
+      "line": 133,
+      "name": "slice_assume_init_mut",
+      "value": 1
+     }
+    ],
+    "unwrap_files": [
+     {
+      "file": "src/lib.rs",
+      "count": 4
+     },
+     {
+      "file": "src/adaptors/multi_product.rs",
+      "count": 1
+     },
+     {
+      "file": "src/combinations.rs",
+      "count": 1
+     },
+     {
+      "file": "src/combinations_with_replacement.rs",
+      "count": 1
+     },
+     {
+      "file": "src/groupbylazy.rs",
+      "count": 1
+     },
+     {
+      "file": "src/permutations.rs",
+      "count": 1
+     },
+     {
+      "file": "src/powerset.rs",
+      "count": 1
+     },
+     {
+      "file": "src/zip_longest.rs",
+      "count": 1
+     }
+    ],
+    "clone_files": [
+     {
+      "file": "src/adaptors/mod.rs",
+      "count": 6
+     },
+     {
+      "file": "src/array_impl.rs",
+      "count": 4
+     },
+     {
+      "file": "src/diff.rs",
+      "count": 4
+     },
+     {
+      "file": "src/adaptors/multi_product.rs",
+      "count": 3
+     },
+     {
+      "file": "src/format.rs",
+      "count": 2
+     },
+     {
+      "file": "src/lazy_buffer.rs",
+      "count": 2
+     },
+     {
+      "file": "src/tee.rs",
+      "count": 2
+     },
+     {
+      "file": "src/tuple_impl.rs",
+      "count": 2
+     },
+     {
+      "file": "src/unique_impl.rs",
+      "count": 2
+     },
+     {
+      "file": "src/grouping_map.rs",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 0.1
+  },
+  "complexity": {
+   "status": "ok",
+   "metrics": {
+    "files": 53,
+    "sloc": 15647,
+    "ploc": 9105,
+    "lloc": 1372,
+    "cloc": 5402,
+    "functions": 859,
+    "cyclomatic_mean": 2.14,
+    "cyclomatic_p90": 4.0,
+    "cyclomatic_p99": 10.42,
+    "cyclomatic_max": 18.0,
+    "cognitive_mean": 0.89,
+    "cognitive_p90": 3.0,
+    "cognitive_p99": 10.0,
+    "cognitive_max": 25.0,
+    "fns_cognitive_over": 3,
+    "fns_cyclomatic_over": 9,
+    "fns_cognitive_over_pct": 0.35,
+    "fns_many_args": 0,
+    "mi_mean": 24.66,
+    "files_low_mi": 19,
+    "halstead_bugs": 42.9,
+    "halstead_effort_p90": 6330.19
+   },
+   "top": {
+    "cognitive": [
+     {
+      "file": "src/array_impl.rs",
+      "line": 134,
+      "name": "next",
+      "cognitive": 25.0,
+      "cyclomatic": 13.0,
+      "sloc": 81.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/minmax.rs",
+      "line": 48,
+      "name": "minmax_impl",
+      "cognitive": 22.0,
+      "cyclomatic": 18.0,
+      "sloc": 69.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 3055,
+      "name": "tree_reduce",
+      "cognitive": 16.0,
+      "cyclomatic": 13.0,
+      "sloc": 62.0,
+      "nargs": 7.0
+     },
+     {
+      "file": "src/permutations.rs",
+      "line": 66,
+      "name": "next",
+      "cognitive": 15.0,
+      "cyclomatic": 12.0,
+      "sloc": 52.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/groupbylazy.rs",
+      "line": 182,
+      "name": "step_buffering",
+      "cognitive": 13.0,
+      "cyclomatic": 9.0,
+      "sloc": 40.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/grouping_map.rs",
+      "line": 509,
+      "name": "minmax_by",
+      "cognitive": 11.0,
+      "cyclomatic": 9.0,
+      "sloc": 27.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/adaptors/multi_product.rs",
+      "line": 103,
+      "name": "next",
+      "cognitive": 11.0,
+      "cyclomatic": 9.0,
+      "sloc": 34.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/grouping_map.rs",
+      "line": 513,
+      "name": "<anonymous>",
+      "cognitive": 11.0,
+      "cyclomatic": 8.0,
+      "sloc": 22.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/flatten_ok.rs",
+      "line": 41,
+      "name": "next",
+      "cognitive": 10.0,
+      "cyclomatic": 9.0,
+      "sloc": 33.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/flatten_ok.rs",
+      "line": 123,
+      "name": "next_back",
+      "cognitive": 10.0,
+      "cyclomatic": 9.0,
+      "sloc": 33.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 3084,
+      "name": "inner",
+      "cognitive": 9.0,
+      "cyclomatic": 7.0,
+      "sloc": 27.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "src/multipeek_impl.rs",
+      "line": 68,
+      "name": "peeking_next",
+      "cognitive": 9.0,
+      "cyclomatic": 6.0,
+      "sloc": 17.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/groupbylazy.rs",
+      "line": 132,
+      "name": "lookup_buffer",
+      "cognitive": 8.0,
+      "cyclomatic": 10.0,
+      "sloc": 34.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/adaptors/multi_product.rs",
+      "line": 138,
+      "name": "count",
+      "cognitive": 8.0,
+      "cyclomatic": 9.0,
+      "sloc": 32.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/combinations_with_replacement.rs",
+      "line": 125,
+      "name": "nth",
+      "cognitive": 8.0,
+      "cyclomatic": 7.0,
+      "sloc": 17.0,
+      "nargs": 2.0
+     }
+    ],
+    "low_mi_files": [
+     {
+      "file": "src/groupbylazy.rs",
+      "sloc": 673.0,
+      "cyclomatic": 109.0,
+      "cognitive": 48.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/either_or_both.rs",
+      "sloc": 514.0,
+      "cyclomatic": 115.0,
+      "cognitive": 35.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "sloc": 5336.0,
+      "cyclomatic": 294.0,
+      "cognitive": 72.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/adaptors/mod.rs",
+      "sloc": 1273.0,
+      "cyclomatic": 253.0,
+      "cognitive": 73.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/grouping_map.rs",
+      "sloc": 619.0,
+      "cyclomatic": 57.0,
+      "cognitive": 19.0,
+      "mi": 4.4
+     },
+     {
+      "file": "src/merge_join.rs",
+      "sloc": 348.0,
+      "cyclomatic": 78.0,
+      "cognitive": 18.0,
+      "mi": 6.2
+     },
+     {
+      "file": "src/tuple_impl.rs",
+      "sloc": 402.0,
+      "cyclomatic": 56.0,
+      "cognitive": 13.0,
+      "mi": 8.4
+     },
+     {
+      "file": "src/combinations.rs",
+      "sloc": 318.0,
+      "cyclomatic": 59.0,
+      "cognitive": 26.0,
+      "mi": 10.8
+     },
+     {
+      "file": "src/peeking_take_while.rs",
+      "sloc": 274.0,
+      "cyclomatic": 64.0,
+      "cognitive": 17.0,
+      "mi": 11.3
+     },
+     {
+      "file": "src/adaptors/coalesce.rs",
+      "sloc": 288.0,
+      "cyclomatic": 57.0,
+      "cognitive": 12.0,
+      "mi": 12.3
+     }
+    ]
+   },
+   "seconds": 0.3
+  },
+  "history": {
+   "status": "ok",
+   "metrics": {
+    "days": 365,
+    "commits": 40,
+    "files_changed": 19,
+    "churn_p90": 3.0,
+    "hotspot_files": 3,
+    "top10_score_share": 0.985,
+    "hidden_coupling_pairs": 0
+   },
+   "top": {
+    "hotspots": [
+     {
+      "file": "src/lib.rs",
+      "churn": 27,
+      "complexity": 72.0,
+      "score": 1944.0
+     },
+     {
+      "file": "src/adaptors/mod.rs",
+      "churn": 3,
+      "complexity": 73.0,
+      "score": 219.0
+     },
+     {
+      "file": "src/groupbylazy.rs",
+      "churn": 3,
+      "complexity": 48.0,
+      "score": 144.0
+     },
+     {
+      "file": "src/array_impl.rs",
+      "churn": 2,
+      "complexity": 31.0,
+      "score": 62.0
+     },
+     {
+      "file": "src/either_or_both.rs",
+      "churn": 1,
+      "complexity": 35.0,
+      "score": 35.0
+     },
+     {
+      "file": "src/grouping_map.rs",
+      "churn": 1,
+      "complexity": 19.0,
+      "score": 19.0
+     },
+     {
+      "file": "src/pad_tail.rs",
+      "churn": 2,
+      "complexity": 7.0,
+      "score": 14.0
+     },
+     {
+      "file": "src/take_while_inclusive.rs",
+      "churn": 1,
+      "complexity": 13.0,
+      "score": 13.0
+     },
+     {
+      "file": "src/unique_impl.rs",
+      "churn": 2,
+      "complexity": 6.0,
+      "score": 12.0
+     },
+     {
+      "file": "src/multipeek_impl.rs",
+      "churn": 1,
+      "complexity": 11.0,
+      "score": 11.0
+     },
+     {
+      "file": "src/k_smallest.rs",
+      "churn": 1,
+      "complexity": 11.0,
+      "score": 11.0
+     },
+     {
+      "file": "src/heap.rs",
+      "churn": 1,
+      "complexity": 6.0,
+      "score": 6.0
+     },
+     {
+      "file": "src/exactly_one_err.rs",
+      "churn": 1,
+      "complexity": 6.0,
+      "score": 6.0
+     },
+     {
+      "file": "src/kmerge_impl.rs",
+      "churn": 1,
+      "complexity": 5.0,
+      "score": 5.0
+     },
+     {
+      "file": "src/zip_eq_impl.rs",
+      "churn": 2,
+      "complexity": 2.0,
+      "score": 4.0
+     }
+    ],
+    "coupling": []
+   },
+   "seconds": 0.0
+  },
+  "depgraph": {
+   "status": "ok",
+   "metrics": {
+    "workspace_crates": 1,
+    "internal_edges": 0,
+    "max_fan_out": 0,
+    "max_fan_in": 0,
+    "crate_cycles": 0,
+    "total_deps": 84,
+    "dep_edges": 136
+   },
+   "top": {
+    "fan_out": [],
+    "fan_in": [],
+    "cycles": []
+   },
+   "seconds": 0.9
+  },
+  "unused_deps": {
+   "status": "ok",
+   "metrics": {
+    "unused": 0,
+    "machete_unused": 0,
+    "udeps_unused": 0,
+    "udeps_unused_normal": 0
+   },
+   "top": {
+    "machete": [],
+    "udeps": []
+   },
+   "seconds": 2.1
+  },
+  "clippy": {
+   "status": "ok",
+   "metrics": {
+    "warnings": 129,
+    "distinct_lints": 26,
+    "too_many_arguments": 0,
+    "type_complexity": 0,
+    "too_many_lines": 0,
+    "cognitive_complexity": 0,
+    "group_pedantic": 128,
+    "group_style": 1,
+    "build_errors": 0,
+    "source_allows": 16,
+    "strip_allows": true
+   },
+   "top": {
+    "lints": [
+     {
+      "lint": "doc_markdown",
+      "count": 22,
+      "group": "pedantic"
+     },
+     {
+      "lint": "ignored_unit_patterns",
+      "count": 17,
+      "group": "pedantic"
+     },
+     {
+      "lint": "missing_fields_in_debug",
+      "count": 14,
+      "group": "pedantic"
+     },
+     {
+      "lint": "missing_errors_doc",
+      "count": 10,
+      "group": "pedantic"
+     },
+     {
+      "lint": "inline_always",
+      "count": 9,
+      "group": "pedantic"
+     },
+     {
+      "lint": "must_use_candidate",
+      "count": 5,
+      "group": "pedantic"
+     },
+     {
+      "lint": "elidable_lifetime_names",
+      "count": 5,
+      "group": "pedantic"
+     },
+     {
+      "lint": "map_unwrap_or",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "semicolon_if_nothing_returned",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "redundant_closure_for_method_calls",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "manual_assert_eq",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "match_bool",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "zero_sized_map_values",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "option_option",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "single_match_else",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "into_iter_without_iter",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "match_same_arms",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "match_wildcard_for_single_variants",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "if_not_else",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "return_self_not_must_use",
+      "count": 2,
+      "group": "pedantic"
+     }
+    ],
+    "source_allows": [
+     {
+      "lint": "explicit_counter_loop",
+      "count": 4
+     },
+     {
+      "lint": "unused_enumerate_index",
+      "count": 4
+     },
+     {
+      "lint": "double_ended_iterator_last",
+      "count": 3
+     },
+     {
+      "lint": "type_complexity",
+      "count": 2
+     },
+     {
+      "lint": "unnecessary_fold",
+      "count": 2
+     },
+     {
+      "lint": "absurd_extreme_comparisons",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 2.2
+  },
+  "modules": {
+   "status": "ok",
+   "metrics": {
+    "modules": 57,
+    "items": 792,
+    "module_edges": 89,
+    "cycles": 0,
+    "modules_in_cycles": 0,
+    "largest_cycle": 0,
+    "max_fan_out": 37,
+    "max_fan_in": 19,
+    "reach_in_edges": 23,
+    "crates_analyzed": 1
+   },
+   "top": {
+    "cycles": [],
+    "fan_out": [
+     {
+      "crate": "itertools",
+      "module": "itertools::structs",
+      "fan_out": 37
+     },
+     {
+      "crate": "itertools",
+      "module": "itertools::free",
+      "fan_out": 9
+     },
+     {
+      "crate": "itertools",
+      "module": "itertools::combinations_with_replacement",
+      "fan_out": 3
+     },
+     {
+      "crate": "itertools",
+      "module": "itertools::merge_join",
+      "fan_out": 3
+     },
+     {
+      "crate": "itertools",
+      "module": "itertools::peeking_take_while",
+      "fan_out": 3
+     }
+    ],
+    "reach_in": [
+     {
+      "crate": "itertools",
+      "from": "itertools::adaptors",
+      "to": "itertools::size_hint",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "itertools",
+      "from": "itertools::adaptors::coalesce",
+      "to": "itertools::size_hint",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "itertools",
+      "from": "itertools::adaptors::multi_product",
+      "to": "itertools::size_hint",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "itertools",
+      "from": "itertools::exactly_one_err",
+      "to": "itertools::size_hint",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "itertools",
+      "from": "itertools::flatten_ok",
+      "to": "itertools::size_hint",
+      "vis": "pub(crate)"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 13.1
+  },
+  "llvm_lines": {
+   "status": "ok",
+   "metrics": {
+    "llvm_lines": 3313,
+    "copies": 90,
+    "functions": 79,
+    "copies_per_fn": 1.14,
+    "max_copies": 4,
+    "own_lines": 1023,
+    "own_copies": 21,
+    "own_max_copies": 1
+   },
+   "top": {
+    "by_copies": [
+     {
+      "crate": "itertools",
+      "lines": 44,
+      "copies": 4,
+      "fn": "core::ptr::swap_chunk"
+     },
+     {
+      "crate": "itertools",
+      "lines": 241,
+      "copies": 3,
+      "fn": "<core::slice::iter::Iter as core::iter::traits::iterator::Iterator>::try_fold"
+     },
+     {
+      "crate": "itertools",
+      "lines": 135,
+      "copies": 3,
+      "fn": "<core::iter::adapters::enumerate::Enumerate as core::iter::traits::iterator::Iterator>::try_fold::enumerate::{closure#0}"
+     },
+     {
+      "crate": "itertools",
+      "lines": 55,
+      "copies": 3,
+      "fn": "<core::iter::adapters::enumerate::Enumerate as core::iter::traits::iterator::Iterator>::try_fold"
+     },
+     {
+      "crate": "itertools",
+      "lines": 297,
+      "copies": 2,
+      "fn": "<core::ops::range::RangeInclusive as core::iter::range::RangeInclusiveIteratorImpl>::spec_try_fold"
+     }
+    ],
+    "own_by_copies": [
+     {
+      "crate": "itertools",
+      "lines": 170,
+      "copies": 1,
+      "fn": "itertools::adaptors::checked_binomial"
+     },
+     {
+      "crate": "itertools",
+      "lines": 104,
+      "copies": 1,
+      "fn": "itertools::permutations::advance"
+     },
+     {
+      "crate": "itertools",
+      "lines": 100,
+      "copies": 1,
+      "fn": "itertools::tuple_impl::add_then_div"
+     },
+     {
+      "crate": "itertools",
+      "lines": 89,
+      "copies": 1,
+      "fn": "<itertools::permutations::PermutationState>::size_hint_for"
+     },
+     {
+      "crate": "itertools",
+      "lines": 78,
+      "copies": 1,
+      "fn": "itertools::combinations_with_replacement::remaining_for::{closure#1}"
+     },
+     {
+      "crate": "itertools",
+      "lines": 75,
+      "copies": 1,
+      "fn": "itertools::combinations::remaining_for::{closure#0}"
+     },
+     {
+      "crate": "itertools",
+      "lines": 62,
+      "copies": 1,
+      "fn": "itertools::combinations_with_replacement::remaining_for::{closure#0}"
+     },
+     {
+      "crate": "itertools",
+      "lines": 50,
+      "copies": 1,
+      "fn": "itertools::powerset::remaining_for::{closure#0}"
+     },
+     {
+      "crate": "itertools",
+      "lines": 48,
+      "copies": 1,
+      "fn": "itertools::combinations::remaining_for"
+     },
+     {
+      "crate": "itertools",
+      "lines": 48,
+      "copies": 1,
+      "fn": "itertools::combinations_with_replacement::remaining_for"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 2.2
+  },
+  "geiger": {
+   "status": "ok",
+   "metrics": {
+    "own_unsafe": 23,
+    "deps_unsafe": 2,
+    "packages": 9,
+    "forbid_unsafe": 0
+   },
+   "top": {
+    "own": [
+     {
+      "crate": "itertools",
+      "unsafe_used": 23
+     }
+    ],
+    "deps": [
+     {
+      "package": "either",
+      "unsafe_used": 2
+     },
+     {
+      "package": "proc-macro2",
+      "unsafe_used": 0
+     },
+     {
+      "package": "quote",
+      "unsafe_used": 0
+     },
+     {
+      "package": "serde",
+      "unsafe_used": 0
+     },
+     {
+      "package": "serde_core",
+      "unsafe_used": 0
+     },
+     {
+      "package": "serde_derive",
+      "unsafe_used": 0
+     },
+     {
+      "package": "syn",
+      "unsafe_used": 0
+     },
+     {
+      "package": "unicode-ident",
+      "unsafe_used": 0
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 3.2
+  }
+ },
+ "commit": "5860bd99cb36e5ba63273a8bda4a3cdd7fb74a57",
+ "commit_date": "2026-12-07T09:17:33+00:00",
+ "workspace": ".",
+ "analyzed_crates": [
+  "itertools"
+ ],
+ "duration_s": 25.8,
+ "summary": {
+  "kloc": 15.6,
+  "clippy_per_kloc": 8.24,
+  "pedantic_per_kloc": 8.18,
+  "allows_per_kloc": 1.02,
+  "too_many_arguments": 0,
+  "type_complexity": 0,
+  "too_many_lines": 0,
+  "cognitive_complexity": 0,
+  "cognitive_p90": 3.0,
+  "cyclomatic_p90": 4.0,
+  "cognitive_max": 25.0,
+  "fns_cognitive_over_pct": 0.35,
+  "mi_mean": 24.66,
+  "files_low_mi": 19,
+  "max_nesting": 5,
+  "llvm_lines_per_kloc": 211.73,
+  "copies_per_fn": 1.14,
+  "own_max_copies": 1,
+  "module_cycles": 0,
+  "modules_in_cycles": 0,
+  "reach_in_per_kloc": 1.47,
+  "workspace_crates": 1,
+  "total_deps": 84,
+  "unused_deps": 0,
+  "clone_per_kloc": 2.11,
+  "unwrap_per_kloc": 0.7,
+  "shared_mut_per_kloc": 0.13,
+  "huge_matches": 0,
+  "deep_if_let": 0,
+  "god_structs": 0,
+  "big_impls": 1,
+  "pub_item_ratio": 0.714,
+  "lifetime_soup": 0,
+  "undocumented_unsafe": 4,
+  "geiger_own_unsafe": 23,
+  "geiger_deps_unsafe": 2,
+  "hotspot_files": 3,
+  "hidden_coupling": 0,
+  "commits_1y": 40
+ },
+ "tools": {
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "clippy": "clippy 0.1.100 (20ddd01716 2026-11-25)",
+  "nightly": "rustc 1.102.0-nightly (0d885462f 2026-12-07)",
+  "rust-code-analysis": "rust-code-analysis-cli 0.0.25"
+ }
+}

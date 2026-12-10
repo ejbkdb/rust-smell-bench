@@ -1,0 +1,944 @@
+{
+ "schema": 1,
+ "repo": "rust-lang/socket2",
+ "url": "https://github.com/rust-lang/socket2",
+ "rank": 37,
+ "crates": [
+  "socket2"
+ ],
+ "ran_at": "2026-12-10T04:54:19Z",
+ "runner": "local",
+ "checks": {
+  "smells": {
+   "status": "ok",
+   "metrics": {
+    "arc_mutex": 0,
+    "arc_rwlock": 0,
+    "big_impls": 4,
+    "clone_calls": 0,
+    "code_lines": 5812,
+    "deep_if_let": 0,
+    "deep_nesting_fns": 0,
+    "expect_calls": 0,
+    "fields": 26,
+    "files": 6,
+    "god_structs": 0,
+    "huge_matches": 0,
+    "impls": 83,
+    "items": 432,
+    "lifetime_soup_types": 6,
+    "matches": 30,
+    "max_if_let_depth": 1,
+    "max_impl_lines": 1471,
+    "max_match_arms": 4,
+    "max_nesting": 4,
+    "max_struct_fields": 3,
+    "max_type_lifetimes": 3,
+    "pub_fields": 0,
+    "pub_items": 265,
+    "rc_refcell": 0,
+    "structs": 17,
+    "unsafe_blocks": 211,
+    "unsafe_blocks_undocumented": 169,
+    "unsafe_fns": 13,
+    "unsafe_fns_undocumented": 9,
+    "unsafe_impls": 6,
+    "unwrap_calls": 1,
+    "shared_mut": 0,
+    "pub_item_ratio": 0.613,
+    "pub_field_ratio": 0.0,
+    "parse_errors": 0
+   },
+   "top": {
+    "big_impls": [
+     {
+      "file": "src/sys/unix.rs",
+      "line": 1578,
+      "name": "crate :: Socket",
+      "value": 1471
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 79,
+      "name": "Socket",
+      "value": 664
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 1201,
+      "name": "Socket",
+      "value": 574
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 1776,
+      "name": "Socket",
+      "value": 502
+     }
+    ],
+    "lifetime_soup": [
+     {
+      "file": "src/lib.rs",
+      "line": 596,
+      "name": "MsgHdr",
+      "value": 3
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 608,
+      "name": "MsgHdr < 'addr , 'bufs , 'control >",
+      "value": 3
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 663,
+      "name": "MsgHdr < 'name , 'bufs , 'control >",
+      "value": 3
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 673,
+      "name": "MsgHdrMut",
+      "value": 3
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 689,
+      "name": "MsgHdrMut < 'addr , 'bufs , 'control >",
+      "value": 3
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 746,
+      "name": "MsgHdrMut < 'name , 'bufs , 'control >",
+      "value": 3
+     }
+    ],
+    "undocumented_unsafe": [
+     {
+      "file": "src/sockaddr.rs",
+      "line": 332,
+      "name": "as_socket",
+      "value": 1
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 92,
+      "name": "from_raw",
+      "value": 1
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 339,
+      "name": "r#type",
+      "value": 1
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 879,
+      "name": "broadcast",
+      "value": 1
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 890,
+      "name": "set_broadcast",
+      "value": 1
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 906,
+      "name": "take_error",
+      "value": 1
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 919,
+      "name": "keepalive",
+      "value": 1
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 929,
+      "name": "set_keepalive",
+      "value": 1
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 945,
+      "name": "linger",
+      "value": 1
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 967,
+      "name": "set_linger",
+      "value": 1
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 977,
+      "name": "out_of_band_inline",
+      "value": 1
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 991,
+      "name": "set_out_of_band_inline",
+      "value": 1
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 1008,
+      "name": "passcred",
+      "value": 1
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 1020,
+      "name": "set_passcred",
+      "value": 1
+     },
+     {
+      "file": "src/socket.rs",
+      "line": 1040,
+      "name": "priority",
+      "value": 1
+     }
+    ],
+    "unwrap_files": [
+     {
+      "file": "src/sys/unix.rs",
+      "count": 1
+     }
+    ],
+    "clone_files": []
+   },
+   "seconds": 0.1
+  },
+  "complexity": {
+   "status": "ok",
+   "metrics": {
+    "files": 6,
+    "sloc": 8510,
+    "ploc": 5790,
+    "lloc": 647,
+    "cloc": 2111,
+    "functions": 574,
+    "cyclomatic_mean": 1.57,
+    "cyclomatic_p90": 3.0,
+    "cyclomatic_p99": 7.54,
+    "cyclomatic_max": 13.0,
+    "cognitive_mean": 0.22,
+    "cognitive_p90": 1.0,
+    "cognitive_p99": 4.0,
+    "cognitive_max": 8.0,
+    "fns_cognitive_over": 0,
+    "fns_cyclomatic_over": 2,
+    "fns_cognitive_over_pct": 0.0,
+    "fns_many_args": 0,
+    "mi_mean": 5.05,
+    "files_low_mi": 5,
+    "halstead_bugs": 22.0,
+    "halstead_effort_p90": 3663.97
+   },
+   "top": {
+    "cognitive": [
+     {
+      "file": "src/sys/windows.rs",
+      "line": 355,
+      "name": "poll_connect",
+      "cognitive": 8.0,
+      "cyclomatic": 13.0,
+      "sloc": 48.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 1046,
+      "name": "poll_connect",
+      "cognitive": 8.0,
+      "cyclomatic": 12.0,
+      "sloc": 41.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 583,
+      "name": "peek_sender",
+      "cognitive": 6.0,
+      "cyclomatic": 9.0,
+      "sloc": 31.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 586,
+      "name": "<anonymous>",
+      "cognitive": 6.0,
+      "cyclomatic": 7.0,
+      "sloc": 24.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 791,
+      "name": "copy_and_pad_with_spaces",
+      "cognitive": 5.0,
+      "cyclomatic": 4.0,
+      "sloc": 18.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 1349,
+      "name": "set_tcp_keepalive",
+      "cognitive": 4.0,
+      "cyclomatic": 9.0,
+      "sloc": 53.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 306,
+      "name": "socket",
+      "cognitive": 4.0,
+      "cyclomatic": 3.0,
+      "sloc": 30.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 742,
+      "name": "unix_sockaddr",
+      "cognitive": 3.0,
+      "cyclomatic": 7.0,
+      "sloc": 43.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/sockaddr.rs",
+      "line": 311,
+      "name": "as_socket",
+      "cognitive": 3.0,
+      "cyclomatic": 3.0,
+      "sloc": 29.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 405,
+      "name": "clamp",
+      "cognitive": 3.0,
+      "cyclomatic": 3.0,
+      "sloc": 12.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 938,
+      "name": "path_len",
+      "cognitive": 3.0,
+      "cyclomatic": 3.0,
+      "sloc": 14.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 1301,
+      "name": "from_timeval",
+      "cognitive": 3.0,
+      "cyclomatic": 3.0,
+      "sloc": 9.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 2656,
+      "name": "tcp_user_timeout",
+      "cognitive": 3.0,
+      "cyclomatic": 3.0,
+      "sloc": 12.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "line": 2659,
+      "name": "<anonymous>",
+      "cognitive": 3.0,
+      "cyclomatic": 2.0,
+      "sloc": 7.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "line": 615,
+      "name": "recv_from_vectored",
+      "cognitive": 2.0,
+      "cyclomatic": 9.0,
+      "sloc": 39.0,
+      "nargs": 3.0
+     }
+    ],
+    "low_mi_files": [
+     {
+      "file": "src/lib.rs",
+      "sloc": 784.0,
+      "cyclomatic": 69.0,
+      "cognitive": 1.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/sockaddr.rs",
+      "sloc": 681.0,
+      "cyclomatic": 68.0,
+      "cognitive": 6.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/socket.rs",
+      "sloc": 2530.0,
+      "cyclomatic": 218.0,
+      "cognitive": 5.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "sloc": 1219.0,
+      "cyclomatic": 201.0,
+      "cognitive": 40.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/sys/unix.rs",
+      "sloc": 3175.0,
+      "cyclomatic": 328.0,
+      "cognitive": 56.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/sockref.rs",
+      "sloc": 121.0,
+      "cyclomatic": 13.0,
+      "cognitive": 0.0,
+      "mi": 30.3
+     }
+    ]
+   },
+   "seconds": 0.2
+  },
+  "history": {
+   "status": "ok",
+   "metrics": {
+    "days": 365,
+    "commits": 26,
+    "files_changed": 6,
+    "churn_p90": 14.5,
+    "hotspot_files": 1,
+    "top10_score_share": 1.0,
+    "hidden_coupling_pairs": 1
+   },
+   "top": {
+    "hotspots": [
+     {
+      "file": "src/sys/unix.rs",
+      "churn": 16,
+      "complexity": 56.0,
+      "score": 896.0
+     },
+     {
+      "file": "src/sys/windows.rs",
+      "churn": 4,
+      "complexity": 40.0,
+      "score": 160.0
+     },
+     {
+      "file": "src/socket.rs",
+      "churn": 13,
+      "complexity": 5.0,
+      "score": 65.0
+     },
+     {
+      "file": "src/sockaddr.rs",
+      "churn": 5,
+      "complexity": 6.0,
+      "score": 30.0
+     },
+     {
+      "file": "src/lib.rs",
+      "churn": 10,
+      "complexity": 1.0,
+      "score": 10.0
+     },
+     {
+      "file": "src/sockref.rs",
+      "churn": 1,
+      "complexity": 0.0,
+      "score": 0.0
+     }
+    ],
+    "coupling": [
+     {
+      "a": "src/socket.rs",
+      "b": "src/sys/unix.rs",
+      "together": 9,
+      "confidence": 0.69
+     }
+    ]
+   },
+   "seconds": 0.0
+  },
+  "depgraph": {
+   "status": "ok",
+   "metrics": {
+    "workspace_crates": 1,
+    "internal_edges": 0,
+    "max_fan_out": 0,
+    "max_fan_in": 0,
+    "crate_cycles": 0,
+    "total_deps": 3,
+    "dep_edges": 3
+   },
+   "top": {
+    "fan_out": [],
+    "fan_in": [],
+    "cycles": []
+   },
+   "seconds": 0.3
+  },
+  "unused_deps": {
+   "status": "ok",
+   "metrics": {
+    "unused": 0,
+    "machete_unused": 0,
+    "udeps_unused": 0,
+    "udeps_unused_normal": 0
+   },
+   "top": {
+    "machete": [],
+    "udeps": []
+   },
+   "seconds": 1.4
+  },
+  "clippy": {
+   "status": "ok",
+   "metrics": {
+    "warnings": 239,
+    "distinct_lints": 24,
+    "too_many_arguments": 0,
+    "type_complexity": 0,
+    "too_many_lines": 0,
+    "cognitive_complexity": 0,
+    "group_default": 3,
+    "group_pedantic": 232,
+    "group_style": 4,
+    "build_errors": 0,
+    "source_allows": 10,
+    "strip_allows": true
+   },
+   "top": {
+    "lints": [
+     {
+      "lint": "missing_errors_doc",
+      "count": 95,
+      "group": "pedantic"
+     },
+     {
+      "lint": "must_use_candidate",
+      "count": 33,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_possible_truncation",
+      "count": 24,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_sign_loss",
+      "count": 17,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_lossless",
+      "count": 13,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_possible_wrap",
+      "count": 10,
+      "group": "pedantic"
+     },
+     {
+      "lint": "return_self_not_must_use",
+      "count": 9,
+      "group": "pedantic"
+     },
+     {
+      "lint": "elidable_lifetime_names",
+      "count": 8,
+      "group": "pedantic"
+     },
+     {
+      "lint": "ptr_as_ptr",
+      "count": 5,
+      "group": "pedantic"
+     },
+     {
+      "lint": "trivially_copy_pass_by_ref",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "new_without_default",
+      "count": 3,
+      "group": "style"
+     },
+     {
+      "lint": "missing_panics_doc",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "needless_pass_by_value",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "borrow_as_ptr",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "used_underscore_items",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "needless_lifetimes",
+      "count": 2,
+      "group": "default"
+     },
+     {
+      "lint": "if_not_else",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "len_without_is_empty",
+      "count": 1,
+      "group": "style"
+     },
+     {
+      "lint": "inline_always",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "unnecessary_wraps",
+      "count": 1,
+      "group": "pedantic"
+     }
+    ],
+    "source_allows": [
+     {
+      "lint": "new_without_default",
+      "count": 3
+     },
+     {
+      "lint": "type_complexity",
+      "count": 2
+     },
+     {
+      "lint": "bool_assert_comparison",
+      "count": 1
+     },
+     {
+      "lint": "needless_lifetimes",
+      "count": 1
+     },
+     {
+      "lint": "len_without_is_empty",
+      "count": 1
+     },
+     {
+      "lint": "eq_op",
+      "count": 1
+     },
+     {
+      "lint": "unnecessary_cast",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 1.8
+  },
+  "modules": {
+   "status": "ok",
+   "metrics": {
+    "modules": 5,
+    "items": 190,
+    "module_edges": 5,
+    "cycles": 1,
+    "modules_in_cycles": 2,
+    "largest_cycle": 2,
+    "max_fan_out": 2,
+    "max_fan_in": 2,
+    "reach_in_edges": 6,
+    "crates_analyzed": 1
+   },
+   "top": {
+    "cycles": [
+     {
+      "crate": "socket2",
+      "modules": [
+       "socket2::socket",
+       "socket2::sys"
+      ],
+      "size": 2
+     }
+    ],
+    "fan_out": [
+     {
+      "crate": "socket2",
+      "module": "socket2::socket",
+      "fan_out": 2
+     },
+     {
+      "crate": "socket2",
+      "module": "socket2::sys",
+      "fan_out": 2
+     },
+     {
+      "crate": "socket2",
+      "module": "socket2::sockref",
+      "fan_out": 1
+     }
+    ],
+    "reach_in": [
+     {
+      "crate": "socket2",
+      "from": "socket2",
+      "to": "socket2::socket",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "socket2",
+      "from": "socket2::socket",
+      "to": "socket2::sys",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "socket2",
+      "from": "socket2::socket",
+      "to": "socket2::sys::Bool",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "socket2",
+      "from": "socket2::socket",
+      "to": "socket2::sys::getsockopt",
+      "vis": "pub(crate) unsafe"
+     },
+     {
+      "crate": "socket2",
+      "from": "socket2::socket",
+      "to": "socket2::sys::setsockopt",
+      "vis": "pub(crate) unsafe"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 1.5
+  },
+  "llvm_lines": {
+   "status": "ok",
+   "metrics": {
+    "llvm_lines": 12009,
+    "copies": 632,
+    "functions": 484,
+    "copies_per_fn": 1.31,
+    "max_copies": 59,
+    "own_lines": 5254,
+    "own_copies": 320,
+    "own_max_copies": 8
+   },
+   "top": {
+    "by_copies": [
+     {
+      "crate": "socket2",
+      "lines": 1553,
+      "copies": 59,
+      "fn": "<core::result::Result>::map"
+     },
+     {
+      "crate": "socket2",
+      "lines": 12,
+      "copies": 12,
+      "fn": "core::mem::size_of"
+     },
+     {
+      "crate": "socket2",
+      "lines": 65,
+      "copies": 10,
+      "fn": "core::ptr::drop_glue"
+     },
+     {
+      "crate": "socket2",
+      "lines": 290,
+      "copies": 8,
+      "fn": "socket2::sys::setsockopt"
+     },
+     {
+      "crate": "socket2",
+      "lines": 32,
+      "copies": 8,
+      "fn": "socket2::sys::setsockopt::{closure#0}"
+     }
+    ],
+    "own_by_copies": [
+     {
+      "crate": "socket2",
+      "lines": 290,
+      "copies": 8,
+      "fn": "socket2::sys::setsockopt"
+     },
+     {
+      "crate": "socket2",
+      "lines": 32,
+      "copies": 8,
+      "fn": "socket2::sys::setsockopt::{closure#0}"
+     },
+     {
+      "crate": "socket2",
+      "lines": 219,
+      "copies": 6,
+      "fn": "<socket2::sockaddr::SockAddr>::try_init::{closure#0}"
+     },
+     {
+      "crate": "socket2",
+      "lines": 148,
+      "copies": 6,
+      "fn": "<socket2::sockaddr::SockAddr>::try_init"
+     },
+     {
+      "crate": "socket2",
+      "lines": 161,
+      "copies": 4,
+      "fn": "socket2::sys::getsockopt"
+     },
+     {
+      "crate": "socket2",
+      "lines": 114,
+      "copies": 4,
+      "fn": "socket2::sys::getsockopt::{closure#0}"
+     },
+     {
+      "crate": "socket2",
+      "lines": 20,
+      "copies": 4,
+      "fn": "<socket2::socket::Socket as core::convert::From>::from"
+     },
+     {
+      "crate": "socket2",
+      "lines": 117,
+      "copies": 3,
+      "fn": "<socket2::sockaddr::SockAddr as core::convert::From>::from"
+     },
+     {
+      "crate": "socket2",
+      "lines": 187,
+      "copies": 1,
+      "fn": "socket2::sys::poll_connect"
+     },
+     {
+      "crate": "socket2",
+      "lines": 126,
+      "copies": 1,
+      "fn": "<socket2::socket::Socket>::connect_timeout"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 2.1
+  },
+  "geiger": {
+   "status": "ok",
+   "metrics": {
+    "own_unsafe": 694,
+    "deps_unsafe": 99,
+    "packages": 2,
+    "forbid_unsafe": 0
+   },
+   "top": {
+    "own": [
+     {
+      "crate": "socket2",
+      "unsafe_used": 694
+     }
+    ],
+    "deps": [
+     {
+      "package": "libc",
+      "unsafe_used": 99
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 2.6
+  }
+ },
+ "commit": "7e7fd2ee1d979bfea0dd12cb9c772b56a40a83ac",
+ "commit_date": "2026-12-05T15:07:42+01:00",
+ "workspace": ".",
+ "analyzed_crates": [
+  "socket2"
+ ],
+ "duration_s": 11.4,
+ "summary": {
+  "kloc": 8.5,
+  "clippy_per_kloc": 28.08,
+  "pedantic_per_kloc": 27.26,
+  "allows_per_kloc": 1.18,
+  "too_many_arguments": 0,
+  "type_complexity": 0,
+  "too_many_lines": 0,
+  "cognitive_complexity": 0,
+  "cognitive_p90": 1.0,
+  "cyclomatic_p90": 3.0,
+  "cognitive_max": 8.0,
+  "fns_cognitive_over_pct": 0.0,
+  "mi_mean": 5.05,
+  "files_low_mi": 5,
+  "max_nesting": 4,
+  "llvm_lines_per_kloc": 1411.16,
+  "copies_per_fn": 1.31,
+  "own_max_copies": 8,
+  "module_cycles": 1,
+  "modules_in_cycles": 2,
+  "reach_in_per_kloc": 0.71,
+  "workspace_crates": 1,
+  "total_deps": 3,
+  "unused_deps": 0,
+  "clone_per_kloc": 0.0,
+  "unwrap_per_kloc": 0.12,
+  "shared_mut_per_kloc": 0.0,
+  "huge_matches": 0,
+  "deep_if_let": 0,
+  "god_structs": 0,
+  "big_impls": 4,
+  "pub_item_ratio": 0.613,
+  "lifetime_soup": 6,
+  "undocumented_unsafe": 169,
+  "geiger_own_unsafe": 694,
+  "geiger_deps_unsafe": 99,
+  "hotspot_files": 1,
+  "hidden_coupling": 1,
+  "commits_1y": 26
+ },
+ "tools": {
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "clippy": "clippy 0.1.100 (20ddd01716 2026-11-25)",
+  "nightly": "rustc 1.102.0-nightly (0d885462f 2026-12-07)",
+  "rust-code-analysis": "rust-code-analysis-cli 0.0.25"
+ }
+}

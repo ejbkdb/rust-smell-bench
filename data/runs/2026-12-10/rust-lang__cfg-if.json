@@ -1,0 +1,313 @@
+{
+ "schema": 1,
+ "repo": "rust-lang/cfg-if",
+ "url": "https://github.com/rust-lang/cfg-if",
+ "rank": 19,
+ "crates": [
+  "cfg-if"
+ ],
+ "ran_at": "2026-12-10T04:53:44Z",
+ "runner": "local",
+ "checks": {
+  "smells": {
+   "status": "ok",
+   "metrics": {
+    "arc_mutex": 0,
+    "arc_rwlock": 0,
+    "big_impls": 0,
+    "clone_calls": 0,
+    "code_lines": 143,
+    "deep_if_let": 0,
+    "deep_nesting_fns": 0,
+    "expect_calls": 0,
+    "fields": 0,
+    "files": 1,
+    "god_structs": 0,
+    "huge_matches": 0,
+    "impls": 0,
+    "items": 0,
+    "lifetime_soup_types": 0,
+    "matches": 0,
+    "max_if_let_depth": 0,
+    "max_impl_lines": 0,
+    "max_match_arms": 0,
+    "max_nesting": 0,
+    "max_struct_fields": 0,
+    "max_type_lifetimes": 0,
+    "pub_fields": 0,
+    "pub_items": 0,
+    "rc_refcell": 0,
+    "structs": 0,
+    "unsafe_blocks": 0,
+    "unsafe_blocks_undocumented": 0,
+    "unsafe_fns": 0,
+    "unsafe_fns_undocumented": 0,
+    "unsafe_impls": 0,
+    "unwrap_calls": 0,
+    "shared_mut": 0,
+    "pub_item_ratio": 0.0,
+    "pub_field_ratio": 0.0,
+    "parse_errors": 0
+   },
+   "top": {
+    "unwrap_files": [],
+    "clone_files": []
+   },
+   "seconds": 0.0
+  },
+  "complexity": {
+   "status": "ok",
+   "metrics": {
+    "files": 1,
+    "sloc": 220,
+    "ploc": 143,
+    "lloc": 7,
+    "cloc": 61,
+    "functions": 2,
+    "cyclomatic_mean": 1.5,
+    "cyclomatic_p90": 1.9,
+    "cyclomatic_p99": 1.99,
+    "cyclomatic_max": 2.0,
+    "cognitive_mean": 0.0,
+    "cognitive_p90": 0.0,
+    "cognitive_p99": 0.0,
+    "cognitive_max": 0.0,
+    "fns_cognitive_over": 0,
+    "fns_cyclomatic_over": 0,
+    "fns_cognitive_over_pct": 0.0,
+    "fns_many_args": 0,
+    "mi_mean": 20.85,
+    "files_low_mi": 0,
+    "halstead_bugs": 0.1,
+    "halstead_effort_p90": 911.46
+   },
+   "top": {
+    "cognitive": [
+     {
+      "file": "src/lib.rs",
+      "line": 189,
+      "name": "test_usage_within_a_function",
+      "cognitive": 0.0,
+      "cyclomatic": 2.0,
+      "sloc": 13.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 177,
+      "name": "it_works",
+      "cognitive": 0.0,
+      "cyclomatic": 1.0,
+      "sloc": 9.0,
+      "nargs": 0.0
+     }
+    ],
+    "low_mi_files": [
+     {
+      "file": "src/lib.rs",
+      "sloc": 220.0,
+      "cyclomatic": 26.0,
+      "cognitive": 0.0,
+      "mi": 20.9
+     }
+    ]
+   },
+   "seconds": 0.0
+  },
+  "history": {
+   "status": "ok",
+   "metrics": {
+    "days": 365,
+    "commits": 2,
+    "files_changed": 1,
+    "churn_p90": 2.0,
+    "hotspot_files": 0,
+    "top10_score_share": 0.0,
+    "hidden_coupling_pairs": 0
+   },
+   "top": {
+    "hotspots": [
+     {
+      "file": "src/lib.rs",
+      "churn": 2,
+      "complexity": 0.0,
+      "score": 0.0
+     }
+    ],
+    "coupling": []
+   },
+   "seconds": 0.0
+  },
+  "depgraph": {
+   "status": "ok",
+   "metrics": {
+    "workspace_crates": 1,
+    "internal_edges": 0,
+    "max_fan_out": 0,
+    "max_fan_in": 0,
+    "crate_cycles": 0,
+    "total_deps": 0,
+    "dep_edges": 0
+   },
+   "top": {
+    "fan_out": [],
+    "fan_in": [],
+    "cycles": []
+   },
+   "seconds": 0.3
+  },
+  "unused_deps": {
+   "status": "ok",
+   "metrics": {
+    "unused": 0,
+    "machete_unused": 0,
+    "udeps_unused": 0,
+    "udeps_unused_normal": 0
+   },
+   "top": {
+    "machete": [],
+    "udeps": []
+   },
+   "seconds": 0.2
+  },
+  "clippy": {
+   "status": "ok",
+   "metrics": {
+    "warnings": 0,
+    "distinct_lints": 0,
+    "too_many_arguments": 0,
+    "type_complexity": 0,
+    "too_many_lines": 0,
+    "cognitive_complexity": 0,
+    "build_errors": 0,
+    "source_allows": 1,
+    "strip_allows": true
+   },
+   "top": {
+    "lints": [],
+    "source_allows": [
+     {
+      "lint": "assertions_on_constants",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 0.1
+  },
+  "modules": {
+   "status": "ok",
+   "metrics": {
+    "modules": 1,
+    "items": 0,
+    "module_edges": 0,
+    "cycles": 0,
+    "modules_in_cycles": 0,
+    "largest_cycle": 0,
+    "max_fan_out": 0,
+    "max_fan_in": 0,
+    "reach_in_edges": 0,
+    "crates_analyzed": 1
+   },
+   "top": {
+    "cycles": [],
+    "fan_out": [],
+    "reach_in": [],
+    "failures": []
+   },
+   "seconds": 0.2
+  },
+  "llvm_lines": {
+   "status": "ok",
+   "metrics": {
+    "llvm_lines": 0,
+    "copies": 0,
+    "functions": 0,
+    "copies_per_fn": 0,
+    "max_copies": 0,
+    "own_lines": 0,
+    "own_copies": 0,
+    "own_max_copies": 0
+   },
+   "top": {
+    "by_copies": [],
+    "own_by_copies": [],
+    "failures": []
+   },
+   "seconds": 0.2
+  },
+  "geiger": {
+   "status": "ok",
+   "metrics": {
+    "own_unsafe": 0,
+    "deps_unsafe": 0,
+    "packages": 1,
+    "forbid_unsafe": 1
+   },
+   "top": {
+    "own": [
+     {
+      "crate": "cfg-if",
+      "unsafe_used": 0
+     }
+    ],
+    "deps": [],
+    "failures": []
+   },
+   "seconds": 0.2
+  }
+ },
+ "commit": "14432a28e180ec717933714aed7828fc7ed2fd29",
+ "commit_date": "2026-09-16T17:37:37+00:00",
+ "workspace": ".",
+ "analyzed_crates": [
+  "cfg-if"
+ ],
+ "duration_s": 2.2,
+ "summary": {
+  "kloc": 0.2,
+  "clippy_per_kloc": 0.0,
+  "pedantic_per_kloc": null,
+  "allows_per_kloc": 4.55,
+  "too_many_arguments": 0,
+  "type_complexity": 0,
+  "too_many_lines": 0,
+  "cognitive_complexity": 0,
+  "cognitive_p90": 0.0,
+  "cyclomatic_p90": 1.9,
+  "cognitive_max": 0.0,
+  "fns_cognitive_over_pct": 0.0,
+  "mi_mean": 20.85,
+  "files_low_mi": 0,
+  "max_nesting": 0,
+  "llvm_lines_per_kloc": 0.0,
+  "copies_per_fn": 0,
+  "own_max_copies": 0,
+  "module_cycles": 0,
+  "modules_in_cycles": 0,
+  "reach_in_per_kloc": 0.0,
+  "workspace_crates": 1,
+  "total_deps": 0,
+  "unused_deps": 0,
+  "clone_per_kloc": 0.0,
+  "unwrap_per_kloc": 0.0,
+  "shared_mut_per_kloc": 0.0,
+  "huge_matches": 0,
+  "deep_if_let": 0,
+  "god_structs": 0,
+  "big_impls": 0,
+  "pub_item_ratio": 0.0,
+  "lifetime_soup": 0,
+  "undocumented_unsafe": 0,
+  "geiger_own_unsafe": 0,
+  "geiger_deps_unsafe": 0,
+  "hotspot_files": 0,
+  "hidden_coupling": 0,
+  "commits_1y": 2
+ },
+ "tools": {
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "clippy": "clippy 0.1.100 (20ddd01716 2026-11-25)",
+  "nightly": "rustc 1.102.0-nightly (0d885462f 2026-12-07)",
+  "rust-code-analysis": "rust-code-analysis-cli 0.0.25"
+ }
+}

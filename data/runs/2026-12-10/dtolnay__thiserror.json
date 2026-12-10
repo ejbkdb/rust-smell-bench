@@ -1,0 +1,946 @@
+{
+ "schema": 1,
+ "repo": "dtolnay/thiserror",
+ "url": "https://github.com/dtolnay/thiserror",
+ "rank": 8,
+ "crates": [
+  "thiserror",
+  "thiserror-impl"
+ ],
+ "ran_at": "2026-12-10T04:53:09Z",
+ "runner": "local",
+ "checks": {
+  "smells": {
+   "status": "ok",
+   "metrics": {
+    "arc_mutex": 0,
+    "arc_rwlock": 0,
+    "big_impls": 0,
+    "clone_calls": 8,
+    "code_lines": 2445,
+    "deep_if_let": 0,
+    "deep_nesting_fns": 3,
+    "expect_calls": 0,
+    "fields": 47,
+    "files": 18,
+    "god_structs": 0,
+    "huge_matches": 0,
+    "impls": 63,
+    "items": 142,
+    "lifetime_soup_types": 0,
+    "matches": 47,
+    "max_if_let_depth": 3,
+    "max_impl_lines": 150,
+    "max_match_arms": 15,
+    "max_nesting": 6,
+    "max_struct_fields": 8,
+    "max_type_lifetimes": 1,
+    "pub_fields": 40,
+    "pub_items": 39,
+    "rc_refcell": 0,
+    "structs": 19,
+    "unsafe_blocks": 0,
+    "unsafe_blocks_undocumented": 0,
+    "unsafe_fns": 0,
+    "unsafe_fns_undocumented": 0,
+    "unsafe_impls": 0,
+    "unwrap_calls": 14,
+    "shared_mut": 0,
+    "pub_item_ratio": 0.275,
+    "pub_field_ratio": 0.851,
+    "parse_errors": 0
+   },
+   "top": {
+    "deep_nesting": [
+     {
+      "file": "impl/src/scan_expr.rs",
+      "line": 192,
+      "name": "scan_expr",
+      "value": 6
+     },
+     {
+      "file": "impl/src/expand.rs",
+      "line": 222,
+      "name": "impl_enum",
+      "value": 5
+     },
+     {
+      "file": "impl/src/generics.rs",
+      "line": 26,
+      "name": "crawl",
+      "value": 5
+     }
+    ],
+    "unwrap_files": [
+     {
+      "file": "impl/src/expand.rs",
+      "count": 3
+     },
+     {
+      "file": "impl/src/fmt.rs",
+      "count": 3
+     },
+     {
+      "file": "impl/src/valid.rs",
+      "count": 3
+     },
+     {
+      "file": "impl/src/attr.rs",
+      "count": 2
+     },
+     {
+      "file": "impl/src/generics.rs",
+      "count": 2
+     },
+     {
+      "file": "impl/src/prop.rs",
+      "count": 1
+     }
+    ],
+    "clone_files": [
+     {
+      "file": "impl/src/ast.rs",
+      "count": 4
+     },
+     {
+      "file": "impl/src/fmt.rs",
+      "count": 2
+     },
+     {
+      "file": "impl/src/expand.rs",
+      "count": 1
+     },
+     {
+      "file": "impl/src/generics.rs",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 0.0
+  },
+  "complexity": {
+   "status": "ok",
+   "metrics": {
+    "files": 18,
+    "sloc": 2967,
+    "ploc": 2444,
+    "lloc": 625,
+    "cloc": 296,
+    "functions": 134,
+    "cyclomatic_mean": 5.3,
+    "cyclomatic_p90": 10.0,
+    "cyclomatic_p99": 49.69,
+    "cyclomatic_max": 58.0,
+    "cognitive_mean": 4.84,
+    "cognitive_p90": 15.1,
+    "cognitive_p99": 51.67,
+    "cognitive_max": 75.0,
+    "fns_cognitive_over": 14,
+    "fns_cyclomatic_over": 12,
+    "fns_cognitive_over_pct": 10.45,
+    "fns_many_args": 0,
+    "mi_mean": 28.9,
+    "files_low_mi": 7,
+    "halstead_bugs": 16.6,
+    "halstead_effort_p90": 17579.74
+   },
+   "top": {
+    "cognitive": [
+     {
+      "file": "impl/src/expand.rs",
+      "line": 222,
+      "name": "impl_enum",
+      "cognitive": 75.0,
+      "cyclomatic": 45.0,
+      "sloc": 282.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "impl/src/attr.rs",
+      "line": 196,
+      "name": "parse_token_expr",
+      "cognitive": 52.0,
+      "cyclomatic": 52.0,
+      "sloc": 118.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "impl/src/fmt.rs",
+      "line": 16,
+      "name": "expand_shorthand",
+      "cognitive": 51.0,
+      "cyclomatic": 42.0,
+      "sloc": 148.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "impl/src/scan_expr.rs",
+      "line": 192,
+      "name": "scan_expr",
+      "cognitive": 48.0,
+      "cyclomatic": 58.0,
+      "sloc": 73.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "impl/src/expand.rs",
+      "line": 31,
+      "name": "impl_struct",
+      "cognitive": 35.0,
+      "cyclomatic": 27.0,
+      "sloc": 190.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "impl/src/valid.rs",
+      "line": 151,
+      "name": "check_field_attrs",
+      "cognitive": 29.0,
+      "cyclomatic": 17.0,
+      "sloc": 72.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "impl/src/expand.rs",
+      "line": 281,
+      "name": "<anonymous>",
+      "cognitive": 23.0,
+      "cyclomatic": 15.0,
+      "sloc": 90.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "impl/src/generics.rs",
+      "line": 26,
+      "name": "crawl",
+      "cognitive": 22.0,
+      "cyclomatic": 9.0,
+      "sloc": 21.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "impl/src/expand.rs",
+      "line": 397,
+      "name": "<anonymous>",
+      "cognitive": 21.0,
+      "cyclomatic": 10.0,
+      "sloc": 32.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "impl/src/attr.rs",
+      "line": 124,
+      "name": "parse_error_attribute",
+      "cognitive": 18.0,
+      "cyclomatic": 18.0,
+      "sloc": 71.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "impl/src/attr.rs",
+      "line": 130,
+      "name": "<anonymous>",
+      "cognitive": 18.0,
+      "cyclomatic": 17.0,
+      "sloc": 64.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "impl/src/attr.rs",
+      "line": 69,
+      "name": "get",
+      "cognitive": 18.0,
+      "cyclomatic": 14.0,
+      "sloc": 54.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "impl/src/expand.rs",
+      "line": 228,
+      "name": "<anonymous>",
+      "cognitive": 18.0,
+      "cyclomatic": 6.0,
+      "sloc": 38.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "impl/src/fmt.rs",
+      "line": 192,
+      "name": "try_explicit_named_args",
+      "cognitive": 16.0,
+      "cyclomatic": 14.0,
+      "sloc": 38.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "impl/src/expand.rs",
+      "line": 74,
+      "name": "<anonymous>",
+      "cognitive": 13.0,
+      "cyclomatic": 9.0,
+      "sloc": 51.0,
+      "nargs": 0.0
+     }
+    ],
+    "low_mi_files": [
+     {
+      "file": "impl/src/attr.rs",
+      "sloc": 389.0,
+      "cyclomatic": 109.0,
+      "cognitive": 94.0,
+      "mi": 0.0
+     },
+     {
+      "file": "impl/src/expand.rs",
+      "sloc": 600.0,
+      "cyclomatic": 107.0,
+      "cognitive": 128.0,
+      "mi": 0.0
+     },
+     {
+      "file": "impl/src/fmt.rs",
+      "sloc": 323.0,
+      "cyclomatic": 88.0,
+      "cognitive": 90.0,
+      "mi": 4.9
+     },
+     {
+      "file": "impl/src/scan_expr.rs",
+      "sloc": 264.0,
+      "cyclomatic": 59.0,
+      "cognitive": 48.0,
+      "mi": 10.4
+     },
+     {
+      "file": "impl/src/valid.rs",
+      "sloc": 248.0,
+      "cyclomatic": 78.0,
+      "cognitive": 69.0,
+      "mi": 10.5
+     },
+     {
+      "file": "impl/src/ast.rs",
+      "sloc": 185.0,
+      "cyclomatic": 52.0,
+      "cognitive": 11.0,
+      "mi": 17.5
+     },
+     {
+      "file": "impl/src/unraw.rs",
+      "sloc": 142.0,
+      "cyclomatic": 62.0,
+      "cognitive": 10.0,
+      "mi": 19.8
+     },
+     {
+      "file": "impl/src/prop.rs",
+      "sloc": 146.0,
+      "cyclomatic": 55.0,
+      "cognitive": 26.0,
+      "mi": 20.4
+     },
+     {
+      "file": "src/lib.rs",
+      "sloc": 291.0,
+      "cyclomatic": 1.0,
+      "cognitive": 0.0,
+      "mi": 27.5
+     },
+     {
+      "file": "impl/src/generics.rs",
+      "sloc": 83.0,
+      "cyclomatic": 21.0,
+      "cognitive": 25.0,
+      "mi": 31.6
+     }
+    ]
+   },
+   "seconds": 0.1
+  },
+  "history": {
+   "status": "ok",
+   "metrics": {
+    "days": 365,
+    "commits": 10,
+    "files_changed": 5,
+    "churn_p90": 4.6,
+    "hotspot_files": 0,
+    "top10_score_share": 1.0,
+    "hidden_coupling_pairs": 0
+   },
+   "top": {
+    "hotspots": [
+     {
+      "file": "impl/src/expand.rs",
+      "churn": 4,
+      "complexity": 128.0,
+      "score": 512.0
+     },
+     {
+      "file": "impl/src/attr.rs",
+      "churn": 1,
+      "complexity": 94.0,
+      "score": 94.0
+     },
+     {
+      "file": "impl/src/valid.rs",
+      "churn": 1,
+      "complexity": 69.0,
+      "score": 69.0
+     },
+     {
+      "file": "impl/src/prop.rs",
+      "churn": 1,
+      "complexity": 26.0,
+      "score": 26.0
+     },
+     {
+      "file": "src/lib.rs",
+      "churn": 5,
+      "complexity": 0.0,
+      "score": 0.0
+     }
+    ],
+    "coupling": []
+   },
+   "seconds": 0.0
+  },
+  "depgraph": {
+   "status": "ok",
+   "metrics": {
+    "workspace_crates": 2,
+    "internal_edges": 1,
+    "max_fan_out": 1,
+    "max_fan_in": 1,
+    "crate_cycles": 0,
+    "total_deps": 33,
+    "dep_edges": 51
+   },
+   "top": {
+    "fan_out": [
+     {
+      "crate": "thiserror_no_std_test",
+      "fan_out": 1
+     }
+    ],
+    "fan_in": [
+     {
+      "crate": "thiserror",
+      "fan_in": 1
+     }
+    ],
+    "cycles": []
+   },
+   "seconds": 0.5
+  },
+  "unused_deps": {
+   "status": "ok",
+   "metrics": {
+    "unused": 0,
+    "machete_unused": 0,
+    "udeps_unused": 0,
+    "udeps_unused_normal": 0
+   },
+   "top": {
+    "machete": [],
+    "udeps": []
+   },
+   "seconds": 4.9
+  },
+  "clippy": {
+   "status": "ok",
+   "metrics": {
+    "warnings": 28,
+    "distinct_lints": 15,
+    "too_many_arguments": 0,
+    "type_complexity": 0,
+    "too_many_lines": 4,
+    "cognitive_complexity": 1,
+    "group_default": 2,
+    "group_pedantic": 22,
+    "group_restriction": 1,
+    "group_style": 3,
+    "build_errors": 0,
+    "source_allows": 41,
+    "strip_allows": true
+   },
+   "top": {
+    "lints": [
+     {
+      "lint": "manual_let_else",
+      "count": 5,
+      "group": "pedantic"
+     },
+     {
+      "lint": "too_many_lines",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "needless_pass_by_value",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "wrong_self_convention",
+      "count": 2,
+      "group": "style"
+     },
+     {
+      "lint": "manual_find",
+      "count": 2,
+      "group": "default"
+     },
+     {
+      "lint": "enum_glob_use",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_lossless",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_possible_truncation",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "struct_field_names",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cognitive_complexity",
+      "count": 1,
+      "group": "restriction"
+     },
+     {
+      "lint": "range_plus_one",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "single_match_else",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "unnecessary_wraps",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "manual_map",
+      "count": 1,
+      "group": "style"
+     },
+     {
+      "lint": "elidable_lifetime_names",
+      "count": 1,
+      "group": "pedantic"
+     }
+    ],
+    "too_many_lines": [
+     {
+      "file": "impl/src/attr.rs",
+      "line": 196,
+      "message": "this function has too many lines (112/80)"
+     },
+     {
+      "file": "impl/src/expand.rs",
+      "line": 31,
+      "message": "this function has too many lines (182/80)"
+     },
+     {
+      "file": "impl/src/expand.rs",
+      "line": 222,
+      "message": "this function has too many lines (274/80)"
+     },
+     {
+      "file": "impl/src/fmt.rs",
+      "line": 16,
+      "message": "this function has too many lines (138/80)"
+     }
+    ],
+    "cognitive_complexity": [
+     {
+      "file": "impl/src/fmt.rs",
+      "line": 16,
+      "message": "the function has a cognitive complexity of (20/15)"
+     }
+    ],
+    "source_allows": [
+     {
+      "lint": "uninlined_format_args",
+      "count": 3
+     },
+     {
+      "lint": "elidable_lifetime_names",
+      "count": 2
+     },
+     {
+      "lint": "needless_lifetimes",
+      "count": 2
+     },
+     {
+      "lint": "trivially_copy_pass_by_ref",
+      "count": 2
+     },
+     {
+      "lint": "module_name_repetitions",
+      "count": 2
+     },
+     {
+      "lint": "used_underscore_binding",
+      "count": 2
+     },
+     {
+      "lint": "redundant_field_names",
+      "count": 2
+     },
+     {
+      "lint": "needless_raw_string_hashes",
+      "count": 1
+     },
+     {
+      "lint": "empty_enums",
+      "count": 1
+     },
+     {
+      "lint": "extra_unused_type_parameters",
+      "count": 1
+     },
+     {
+      "lint": "deprecated_attributes_without_since",
+      "count": 1
+     },
+     {
+      "lint": "mixed_attributes_style",
+      "count": 1
+     },
+     {
+      "lint": "items_after_statements",
+      "count": 1
+     },
+     {
+      "lint": "needless_late_init",
+      "count": 1
+     },
+     {
+      "lint": "iter_cloned_collect",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 4.6
+  },
+  "modules": {
+   "status": "ok",
+   "metrics": {
+    "modules": 16,
+    "items": 112,
+    "module_edges": 21,
+    "cycles": 2,
+    "modules_in_cycles": 4,
+    "largest_cycle": 2,
+    "max_fan_out": 5,
+    "max_fan_in": 5,
+    "reach_in_edges": 4,
+    "crates_analyzed": 2
+   },
+   "top": {
+    "cycles": [
+     {
+      "crate": "thiserror-impl",
+      "modules": [
+       "thiserror_impl::ast",
+       "thiserror_impl::attr"
+      ],
+      "size": 2
+     },
+     {
+      "crate": "thiserror-impl",
+      "modules": [
+       "thiserror_impl::expand",
+       "thiserror_impl::fallback"
+      ],
+      "size": 2
+     }
+    ],
+    "fan_out": [
+     {
+      "crate": "thiserror",
+      "module": "thiserror::private",
+      "fan_out": 3
+     },
+     {
+      "crate": "thiserror-impl",
+      "module": "thiserror_impl::expand",
+      "fan_out": 5
+     },
+     {
+      "crate": "thiserror-impl",
+      "module": "thiserror_impl::fmt",
+      "fan_out": 4
+     },
+     {
+      "crate": "thiserror-impl",
+      "module": "thiserror_impl::ast",
+      "fan_out": 3
+     },
+     {
+      "crate": "thiserror-impl",
+      "module": "thiserror_impl::prop",
+      "fan_out": 2
+     },
+     {
+      "crate": "thiserror-impl",
+      "module": "thiserror_impl::valid",
+      "fan_out": 2
+     }
+    ],
+    "reach_in": [
+     {
+      "crate": "thiserror-impl",
+      "from": "thiserror_impl::ast",
+      "to": "thiserror_impl::attr",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "thiserror-impl",
+      "from": "thiserror_impl::expand",
+      "to": "thiserror_impl::fallback",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "thiserror-impl",
+      "from": "thiserror_impl::fallback",
+      "to": "thiserror_impl::expand::call_site_ident",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "thiserror-impl",
+      "from": "thiserror_impl::fmt",
+      "to": "thiserror_impl::scan_expr::scan_expr",
+      "vis": "pub(crate)"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 7.2
+  },
+  "llvm_lines": {
+   "status": "ok",
+   "metrics": {
+    "llvm_lines": 63427,
+    "copies": 1497,
+    "functions": 785,
+    "copies_per_fn": 1.91,
+    "max_copies": 150,
+    "own_lines": 15352,
+    "own_copies": 160,
+    "own_max_copies": 4
+   },
+   "top": {
+    "by_copies": [
+     {
+      "crate": "thiserror-impl",
+      "lines": 1639,
+      "copies": 150,
+      "fn": "core::ptr::drop_glue"
+     },
+     {
+      "crate": "thiserror-impl",
+      "lines": 308,
+      "copies": 15,
+      "fn": "<core::result::Result as core::ops::try_trait::Try>::branch"
+     },
+     {
+      "crate": "thiserror-impl",
+      "lines": 592,
+      "copies": 14,
+      "fn": "<alloc::boxed::Box as core::ops::drop::Drop>::drop"
+     },
+     {
+      "crate": "thiserror-impl",
+      "lines": 249,
+      "copies": 12,
+      "fn": "<core::option::Option>::map"
+     },
+     {
+      "crate": "thiserror-impl",
+      "lines": 264,
+      "copies": 11,
+      "fn": "alloc::collections::btree::node::move_to_slice"
+     }
+    ],
+    "own_by_copies": [
+     {
+      "crate": "thiserror-impl",
+      "lines": 462,
+      "copies": 4,
+      "fn": "<thiserror_impl::generics::InferredBounds>::insert"
+     },
+     {
+      "crate": "thiserror-impl",
+      "lines": 70,
+      "copies": 2,
+      "fn": "<thiserror_impl::unraw::MemberUnraw as core::cmp::PartialEq>::eq"
+     },
+     {
+      "crate": "thiserror-impl",
+      "lines": 46,
+      "copies": 2,
+      "fn": "<thiserror_impl::unraw::IdentUnraw as core::cmp::PartialEq>::eq"
+     },
+     {
+      "crate": "thiserror-impl",
+      "lines": 1051,
+      "copies": 1,
+      "fn": "thiserror_impl::attr::parse_token_expr"
+     },
+     {
+      "crate": "thiserror-impl",
+      "lines": 1045,
+      "copies": 1,
+      "fn": "<thiserror_impl::attr::Display>::expand_shorthand"
+     },
+     {
+      "crate": "thiserror-impl",
+      "lines": 930,
+      "copies": 1,
+      "fn": "thiserror_impl::expand::impl_enum"
+     },
+     {
+      "crate": "thiserror-impl",
+      "lines": 861,
+      "copies": 1,
+      "fn": "thiserror_impl::expand::impl_enum::{closure#1}"
+     },
+     {
+      "crate": "thiserror-impl",
+      "lines": 694,
+      "copies": 1,
+      "fn": "thiserror_impl::expand::impl_struct"
+     },
+     {
+      "crate": "thiserror-impl",
+      "lines": 551,
+      "copies": 1,
+      "fn": "thiserror_impl::expand::impl_struct::{closure#1}"
+     },
+     {
+      "crate": "thiserror-impl",
+      "lines": 468,
+      "copies": 1,
+      "fn": "thiserror_impl::scan_expr::scan_expr"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 6.1
+  },
+  "geiger": {
+   "status": "ok",
+   "metrics": {
+    "own_unsafe": 0,
+    "deps_unsafe": 114,
+    "packages": 6,
+    "forbid_unsafe": 2
+   },
+   "top": {
+    "own": [
+     {
+      "crate": "thiserror",
+      "unsafe_used": 0
+     },
+     {
+      "crate": "thiserror-impl",
+      "unsafe_used": 0
+     }
+    ],
+    "deps": [
+     {
+      "package": "syn",
+      "unsafe_used": 93
+     },
+     {
+      "package": "proc-macro2",
+      "unsafe_used": 17
+     },
+     {
+      "package": "unicode-ident",
+      "unsafe_used": 4
+     },
+     {
+      "package": "quote",
+      "unsafe_used": 0
+     },
+     {
+      "package": "thiserror-impl",
+      "unsafe_used": 0
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 8.7
+  }
+ },
+ "commit": "aa7e8161d55acd7792f4e3d1d9b1b3052134dfaf",
+ "commit_date": "2026-11-22T22:27:40-08:00",
+ "workspace": ".",
+ "analyzed_crates": [
+  "thiserror",
+  "thiserror-impl"
+ ],
+ "duration_s": 33.4,
+ "summary": {
+  "kloc": 3.0,
+  "clippy_per_kloc": 9.44,
+  "pedantic_per_kloc": 7.41,
+  "allows_per_kloc": 13.82,
+  "too_many_arguments": 0,
+  "type_complexity": 0,
+  "too_many_lines": 4,
+  "cognitive_complexity": 1,
+  "cognitive_p90": 15.1,
+  "cyclomatic_p90": 10.0,
+  "cognitive_max": 75.0,
+  "fns_cognitive_over_pct": 10.45,
+  "mi_mean": 28.9,
+  "files_low_mi": 7,
+  "max_nesting": 6,
+  "llvm_lines_per_kloc": 21377.49,
+  "copies_per_fn": 1.91,
+  "own_max_copies": 4,
+  "module_cycles": 2,
+  "modules_in_cycles": 4,
+  "reach_in_per_kloc": 1.35,
+  "workspace_crates": 2,
+  "total_deps": 33,
+  "unused_deps": 0,
+  "clone_per_kloc": 2.7,
+  "unwrap_per_kloc": 4.72,
+  "shared_mut_per_kloc": 0.0,
+  "huge_matches": 0,
+  "deep_if_let": 0,
+  "god_structs": 0,
+  "big_impls": 0,
+  "pub_item_ratio": 0.275,
+  "lifetime_soup": 0,
+  "undocumented_unsafe": 0,
+  "geiger_own_unsafe": 0,
+  "geiger_deps_unsafe": 114,
+  "hotspot_files": 0,
+  "hidden_coupling": 0,
+  "commits_1y": 10
+ },
+ "tools": {
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "clippy": "clippy 0.1.100 (20ddd01716 2026-11-25)",
+  "nightly": "rustc 1.102.0-nightly (0d885462f 2026-12-07)",
+  "rust-code-analysis": "rust-code-analysis-cli 0.0.25"
+ }
+}

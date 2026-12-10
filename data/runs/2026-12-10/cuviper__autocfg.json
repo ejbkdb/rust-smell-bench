@@ -1,0 +1,609 @@
+{
+ "schema": 1,
+ "repo": "cuviper/autocfg",
+ "url": "https://github.com/cuviper/autocfg",
+ "rank": 36,
+ "crates": [
+  "autocfg"
+ ],
+ "ran_at": "2026-12-10T04:54:18Z",
+ "runner": "local",
+ "checks": {
+  "smells": {
+   "status": "ok",
+   "metrics": {
+    "arc_mutex": 0,
+    "arc_rwlock": 0,
+    "big_impls": 0,
+    "clone_calls": 0,
+    "code_lines": 566,
+    "deep_if_let": 0,
+    "deep_nesting_fns": 0,
+    "expect_calls": 1,
+    "fields": 15,
+    "files": 6,
+    "god_structs": 0,
+    "huge_matches": 0,
+    "impls": 5,
+    "items": 59,
+    "lifetime_soup_types": 0,
+    "matches": 8,
+    "max_if_let_depth": 2,
+    "max_impl_lines": 384,
+    "max_match_arms": 5,
+    "max_nesting": 3,
+    "max_struct_fields": 8,
+    "max_type_lifetimes": 0,
+    "pub_fields": 0,
+    "pub_items": 44,
+    "rc_refcell": 0,
+    "structs": 4,
+    "unsafe_blocks": 0,
+    "unsafe_blocks_undocumented": 0,
+    "unsafe_fns": 0,
+    "unsafe_fns_undocumented": 0,
+    "unsafe_impls": 0,
+    "unwrap_calls": 2,
+    "shared_mut": 0,
+    "pub_item_ratio": 0.746,
+    "pub_field_ratio": 0.0,
+    "parse_errors": 0
+   },
+   "top": {
+    "unwrap_files": [
+     {
+      "file": "src/lib.rs",
+      "count": 2
+     },
+     {
+      "file": "src/rustc.rs",
+      "count": 1
+     }
+    ],
+    "clone_files": []
+   },
+   "seconds": 0.0
+  },
+  "complexity": {
+   "status": "ok",
+   "metrics": {
+    "files": 6,
+    "sloc": 968,
+    "ploc": 566,
+    "lloc": 122,
+    "cloc": 304,
+    "functions": 64,
+    "cyclomatic_mean": 2.08,
+    "cyclomatic_p90": 5.0,
+    "cyclomatic_p99": 7.0,
+    "cyclomatic_max": 7.0,
+    "cognitive_mean": 0.78,
+    "cognitive_p90": 2.0,
+    "cognitive_p99": 7.37,
+    "cognitive_max": 8.0,
+    "fns_cognitive_over": 0,
+    "fns_cyclomatic_over": 0,
+    "fns_cognitive_over_pct": 0.0,
+    "fns_many_args": 0,
+    "mi_mean": 31.54,
+    "files_low_mi": 1,
+    "halstead_bugs": 2.8,
+    "halstead_effort_p90": 5967.08
+   },
+   "top": {
+    "cognitive": [
+     {
+      "file": "src/lib.rs",
+      "line": 579,
+      "name": "rustflags",
+      "cognitive": 8.0,
+      "cyclomatic": 7.0,
+      "sloc": 40.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/rustc.rs",
+      "line": 67,
+      "name": "get_rustc_wrapper",
+      "cognitive": 7.0,
+      "cyclomatic": 6.0,
+      "sloc": 23.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 187,
+      "name": "with_dir",
+      "cognitive": 6.0,
+      "cyclomatic": 5.0,
+      "sloc": 36.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/rustc.rs",
+      "line": 42,
+      "name": "version",
+      "cognitive": 4.0,
+      "cyclomatic": 5.0,
+      "sloc": 23.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/version.rs",
+      "line": 24,
+      "name": "from_command",
+      "cognitive": 3.0,
+      "cyclomatic": 7.0,
+      "sloc": 41.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 306,
+      "name": "probe_fmt",
+      "cognitive": 3.0,
+      "cyclomatic": 7.0,
+      "sloc": 43.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 548,
+      "name": "mangle",
+      "cognitive": 2.0,
+      "cyclomatic": 4.0,
+      "sloc": 8.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 550,
+      "name": "<anonymous>",
+      "cognitive": 2.0,
+      "cyclomatic": 3.0,
+      "sloc": 4.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 350,
+      "name": "probe",
+      "cognitive": 2.0,
+      "cyclomatic": 2.0,
+      "sloc": 8.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 30,
+      "name": "fmt",
+      "cognitive": 1.0,
+      "cyclomatic": 6.0,
+      "sloc": 12.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/error.rs",
+      "line": 19,
+      "name": "cause",
+      "cognitive": 1.0,
+      "cyclomatic": 5.0,
+      "sloc": 8.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 172,
+      "name": "new",
+      "cognitive": 1.0,
+      "cyclomatic": 3.0,
+      "sloc": 6.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 253,
+      "name": "edition",
+      "cognitive": 1.0,
+      "cyclomatic": 3.0,
+      "sloc": 6.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/rustc.rs",
+      "line": 28,
+      "name": "command",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 12.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 289,
+      "name": "emit_rustc_version",
+      "cognitive": 1.0,
+      "cyclomatic": 2.0,
+      "sloc": 7.0,
+      "nargs": 3.0
+     }
+    ],
+    "low_mi_files": [
+     {
+      "file": "src/lib.rs",
+      "sloc": 636.0,
+      "cyclomatic": 74.0,
+      "cognitive": 31.0,
+      "mi": 0.5
+     },
+     {
+      "file": "src/rustc.rs",
+      "sloc": 89.0,
+      "cyclomatic": 17.0,
+      "cognitive": 12.0,
+      "mi": 32.6
+     },
+     {
+      "file": "src/error.rs",
+      "sloc": 81.0,
+      "cyclomatic": 22.0,
+      "cognitive": 2.0,
+      "mi": 33.2
+     },
+     {
+      "file": "src/version.rs",
+      "sloc": 65.0,
+      "cyclomatic": 10.0,
+      "cognitive": 3.0,
+      "mi": 36.5
+     },
+     {
+      "file": "src/tests.rs",
+      "sloc": 54.0,
+      "cyclomatic": 6.0,
+      "cognitive": 0.0,
+      "mi": 40.4
+     },
+     {
+      "file": "ci/verify-check-cfg/src/main.rs",
+      "sloc": 43.0,
+      "cyclomatic": 3.0,
+      "cognitive": 0.0,
+      "mi": 46.0
+     }
+    ]
+   },
+   "seconds": 0.0
+  },
+  "history": {
+   "status": "ok",
+   "metrics": {
+    "days": 365,
+    "commits": 0,
+    "files_changed": 0,
+    "churn_p90": 0.0,
+    "hotspot_files": 0,
+    "top10_score_share": 0.0,
+    "hidden_coupling_pairs": 0
+   },
+   "top": {
+    "hotspots": [],
+    "coupling": []
+   },
+   "seconds": 0.0
+  },
+  "depgraph": {
+   "status": "ok",
+   "metrics": {
+    "workspace_crates": 1,
+    "internal_edges": 0,
+    "max_fan_out": 0,
+    "max_fan_in": 0,
+    "crate_cycles": 0,
+    "total_deps": 0,
+    "dep_edges": 0
+   },
+   "top": {
+    "fan_out": [],
+    "fan_in": [],
+    "cycles": []
+   },
+   "seconds": 0.1
+  },
+  "unused_deps": {
+   "status": "ok",
+   "metrics": {
+    "unused": 0,
+    "machete_unused": 0,
+    "udeps_unused": 0,
+    "udeps_unused_normal": 0
+   },
+   "top": {
+    "machete": [],
+    "udeps": []
+   },
+   "seconds": 0.3
+  },
+  "clippy": {
+   "status": "ok",
+   "metrics": {
+    "warnings": 22,
+    "distinct_lints": 7,
+    "too_many_arguments": 0,
+    "type_complexity": 0,
+    "too_many_lines": 0,
+    "cognitive_complexity": 0,
+    "group_pedantic": 22,
+    "build_errors": 0,
+    "source_allows": 0,
+    "strip_allows": true
+   },
+   "top": {
+    "lints": [
+     {
+      "lint": "must_use_candidate",
+      "count": 10,
+      "group": "pedantic"
+     },
+     {
+      "lint": "struct_field_names",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "missing_errors_doc",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "elidable_lifetime_names",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "ref_option",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "unnecessary_literal_bound",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "map_unwrap_or",
+      "count": 1,
+      "group": "pedantic"
+     }
+    ],
+    "source_allows": []
+   },
+   "seconds": 0.2
+  },
+  "modules": {
+   "status": "ok",
+   "metrics": {
+    "modules": 4,
+    "items": 55,
+    "module_edges": 3,
+    "cycles": 0,
+    "modules_in_cycles": 0,
+    "largest_cycle": 0,
+    "max_fan_out": 2,
+    "max_fan_in": 2,
+    "reach_in_edges": 1,
+    "crates_analyzed": 1
+   },
+   "top": {
+    "cycles": [],
+    "fan_out": [
+     {
+      "crate": "autocfg",
+      "module": "autocfg::rustc",
+      "fan_out": 2
+     },
+     {
+      "crate": "autocfg",
+      "module": "autocfg::version",
+      "fan_out": 1
+     }
+    ],
+    "reach_in": [
+     {
+      "crate": "autocfg",
+      "from": "autocfg::version",
+      "to": "autocfg::error",
+      "vis": "pub(crate)"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 0.2
+  },
+  "llvm_lines": {
+   "status": "ok",
+   "metrics": {
+    "llvm_lines": 21159,
+    "copies": 685,
+    "functions": 515,
+    "copies_per_fn": 1.33,
+    "max_copies": 75,
+    "own_lines": 2572,
+    "own_copies": 69,
+    "own_max_copies": 1
+   },
+   "top": {
+    "by_copies": [
+     {
+      "crate": "autocfg",
+      "lines": 936,
+      "copies": 75,
+      "fn": "core::ptr::drop_glue"
+     },
+     {
+      "crate": "autocfg",
+      "lines": 91,
+      "copies": 13,
+      "fn": "<core::fmt::Arguments>::new"
+     },
+     {
+      "crate": "autocfg",
+      "lines": 142,
+      "copies": 6,
+      "fn": "<core::result::Result>::map_err"
+     },
+     {
+      "crate": "autocfg",
+      "lines": 69,
+      "copies": 5,
+      "fn": "<std::process::Command>::arg"
+     },
+     {
+      "crate": "autocfg",
+      "lines": 40,
+      "copies": 5,
+      "fn": "<core::fmt::rt::Argument>::new_display"
+     }
+    ],
+    "own_by_copies": [
+     {
+      "crate": "autocfg",
+      "lines": 314,
+      "copies": 1,
+      "fn": "<autocfg::version::Version>::from_command"
+     },
+     {
+      "crate": "autocfg",
+      "lines": 255,
+      "copies": 1,
+      "fn": "<autocfg::AutoCfg>::probe_fmt"
+     },
+     {
+      "crate": "autocfg",
+      "lines": 236,
+      "copies": 1,
+      "fn": "<autocfg::AutoCfg>::with_dir"
+     },
+     {
+      "crate": "autocfg",
+      "lines": 154,
+      "copies": 1,
+      "fn": "<autocfg::rustc::Rustc>::version"
+     },
+     {
+      "crate": "autocfg",
+      "lines": 140,
+      "copies": 1,
+      "fn": "autocfg::rustflags"
+     },
+     {
+      "crate": "autocfg",
+      "lines": 96,
+      "copies": 1,
+      "fn": "autocfg::rustc::get_rustc_wrapper"
+     },
+     {
+      "crate": "autocfg",
+      "lines": 63,
+      "copies": 1,
+      "fn": "<autocfg::error::Error as core::fmt::Display>::fmt"
+     },
+     {
+      "crate": "autocfg",
+      "lines": 62,
+      "copies": 1,
+      "fn": "<autocfg::AutoCfg>::emit_sysroot_crate"
+     },
+     {
+      "crate": "autocfg",
+      "lines": 59,
+      "copies": 1,
+      "fn": "<autocfg::AutoCfg>::emit_rustc_version"
+     },
+     {
+      "crate": "autocfg",
+      "lines": 56,
+      "copies": 1,
+      "fn": "<autocfg::rustc::Rustc>::command"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 0.7
+  },
+  "geiger": {
+   "status": "ok",
+   "metrics": {
+    "own_unsafe": 0,
+    "deps_unsafe": 0,
+    "packages": 1,
+    "forbid_unsafe": 1
+   },
+   "top": {
+    "own": [
+     {
+      "crate": "autocfg",
+      "unsafe_used": 0
+     }
+    ],
+    "deps": [],
+    "failures": []
+   },
+   "seconds": 0.3
+  }
+ },
+ "commit": "ae992296d6dd3666bf35b88230b0dd846d76e391",
+ "commit_date": "2026-11-18T10:50:34-08:00",
+ "workspace": ".",
+ "analyzed_crates": [
+  "autocfg"
+ ],
+ "duration_s": 3.0,
+ "summary": {
+  "kloc": 1.0,
+  "clippy_per_kloc": 22.73,
+  "pedantic_per_kloc": 22.73,
+  "allows_per_kloc": 0.0,
+  "too_many_arguments": 0,
+  "type_complexity": 0,
+  "too_many_lines": 0,
+  "cognitive_complexity": 0,
+  "cognitive_p90": 2.0,
+  "cyclomatic_p90": 5.0,
+  "cognitive_max": 8.0,
+  "fns_cognitive_over_pct": 0.0,
+  "mi_mean": 31.54,
+  "files_low_mi": 1,
+  "max_nesting": 3,
+  "llvm_lines_per_kloc": 21858.47,
+  "copies_per_fn": 1.33,
+  "own_max_copies": 1,
+  "module_cycles": 0,
+  "modules_in_cycles": 0,
+  "reach_in_per_kloc": 1.03,
+  "workspace_crates": 1,
+  "total_deps": 0,
+  "unused_deps": 0,
+  "clone_per_kloc": 0.0,
+  "unwrap_per_kloc": 3.1,
+  "shared_mut_per_kloc": 0.0,
+  "huge_matches": 0,
+  "deep_if_let": 0,
+  "god_structs": 0,
+  "big_impls": 0,
+  "pub_item_ratio": 0.746,
+  "lifetime_soup": 0,
+  "undocumented_unsafe": 0,
+  "geiger_own_unsafe": 0,
+  "geiger_deps_unsafe": 0,
+  "hotspot_files": 0,
+  "hidden_coupling": 0,
+  "commits_1y": 0
+ },
+ "tools": {
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "clippy": "clippy 0.1.100 (20ddd01716 2026-11-25)",
+  "nightly": "rustc 1.102.0-nightly (0d885462f 2026-12-07)",
+  "rust-code-analysis": "rust-code-analysis-cli 0.0.25"
+ }
+}

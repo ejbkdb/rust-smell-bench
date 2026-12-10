@@ -1,0 +1,953 @@
+{
+ "schema": 1,
+ "repo": "smallvec/smallvec",
+ "url": "https://github.com/smallvec/smallvec",
+ "rank": 33,
+ "crates": [
+  "smallvec"
+ ],
+ "ran_at": "2026-12-10T04:54:13Z",
+ "runner": "local",
+ "checks": {
+  "smells": {
+   "status": "ok",
+   "metrics": {
+    "arc_mutex": 0,
+    "arc_rwlock": 0,
+    "big_impls": 1,
+    "clone_calls": 6,
+    "code_lines": 3540,
+    "deep_if_let": 0,
+    "deep_nesting_fns": 0,
+    "expect_calls": 0,
+    "fields": 35,
+    "files": 26,
+    "god_structs": 0,
+    "huge_matches": 0,
+    "impls": 150,
+    "items": 139,
+    "lifetime_soup_types": 0,
+    "matches": 6,
+    "max_if_let_depth": 1,
+    "max_impl_lines": 946,
+    "max_match_arms": 3,
+    "max_nesting": 3,
+    "max_struct_fields": 6,
+    "max_type_lifetimes": 2,
+    "pub_fields": 13,
+    "pub_items": 106,
+    "rc_refcell": 0,
+    "structs": 13,
+    "unsafe_blocks": 131,
+    "unsafe_blocks_undocumented": 63,
+    "unsafe_fns": 16,
+    "unsafe_fns_undocumented": 3,
+    "unsafe_impls": 15,
+    "unwrap_calls": 1,
+    "shared_mut": 0,
+    "pub_item_ratio": 0.763,
+    "pub_field_ratio": 0.371,
+    "parse_errors": 0
+   },
+   "top": {
+    "big_impls": [
+     {
+      "file": "src/lib.rs",
+      "line": 336,
+      "name": "SmallVec < Item , INLINE , Heap >",
+      "value": 946
+     }
+    ],
+    "undocumented_unsafe": [
+     {
+      "file": "src/conversions.rs",
+      "line": 107,
+      "name": "try_from",
+      "value": 1
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 122,
+      "name": "from",
+      "value": 1
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 145,
+      "name": "try_from",
+      "value": 1
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 165,
+      "name": "from",
+      "value": 1
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 191,
+      "name": "try_from",
+      "value": 1
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 325,
+      "name": "from",
+      "value": 1
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 341,
+      "name": "from",
+      "value": 1
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 367,
+      "name": "from",
+      "value": 1
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 385,
+      "name": "from",
+      "value": 1
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 427,
+      "name": "from",
+      "value": 1
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 428,
+      "name": "from",
+      "value": 1
+     },
+     {
+      "file": "src/guards/deallocate.rs",
+      "line": 19,
+      "name": "drop",
+      "value": 1
+     },
+     {
+      "file": "src/guards/drain.rs",
+      "line": 17,
+      "name": "drop",
+      "value": 1
+     },
+     {
+      "file": "src/guards/drop.rs",
+      "line": 11,
+      "name": "drop",
+      "value": 1
+     },
+     {
+      "file": "src/iterators/drain.rs",
+      "line": 63,
+      "name": "next",
+      "value": 1
+     }
+    ],
+    "unwrap_files": [
+     {
+      "file": "src/rawsmallvec.rs",
+      "count": 1
+     }
+    ],
+    "clone_files": [
+     {
+      "file": "src/lib.rs",
+      "count": 5
+     },
+     {
+      "file": "src/iterators/intoiter.rs",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 0.0
+  },
+  "complexity": {
+   "status": "ok",
+   "metrics": {
+    "files": 26,
+    "sloc": 4554,
+    "ploc": 3540,
+    "lloc": 824,
+    "cloc": 625,
+    "functions": 274,
+    "cyclomatic_mean": 1.72,
+    "cyclomatic_p90": 3.0,
+    "cyclomatic_p99": 6.27,
+    "cyclomatic_max": 11.0,
+    "cognitive_mean": 0.65,
+    "cognitive_p90": 2.0,
+    "cognitive_p99": 7.0,
+    "cognitive_max": 9.0,
+    "fns_cognitive_over": 0,
+    "fns_cyclomatic_over": 1,
+    "fns_cognitive_over_pct": 0.0,
+    "fns_many_args": 0,
+    "mi_mean": 35.79,
+    "files_low_mi": 6,
+    "halstead_bugs": 14.1,
+    "halstead_effort_p90": 6759.74
+   },
+   "top": {
+    "cognitive": [
+     {
+      "file": "src/newrange.rs",
+      "line": 14,
+      "name": "new",
+      "cognitive": 9.0,
+      "cyclomatic": 11.0,
+      "sloc": 43.0,
+      "nargs": 5.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 621,
+      "name": "try_grow",
+      "cognitive": 8.0,
+      "cyclomatic": 6.0,
+      "sloc": 51.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 1000,
+      "name": "retain_mut",
+      "cognitive": 7.0,
+      "cyclomatic": 7.0,
+      "sloc": 64.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 1081,
+      "name": "dedup_by",
+      "cognitive": 7.0,
+      "cyclomatic": 5.0,
+      "sloc": 28.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/rawsmallvec.rs",
+      "line": 143,
+      "name": "try_grow_raw",
+      "cognitive": 6.0,
+      "cyclomatic": 10.0,
+      "sloc": 61.0,
+      "nargs": 4.0
+     },
+     {
+      "file": "src/iterators/splice.rs",
+      "line": 62,
+      "name": "drop",
+      "cognitive": 6.0,
+      "cyclomatic": 6.0,
+      "sloc": 28.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 762,
+      "name": "shrink_to",
+      "cognitive": 5.0,
+      "cyclomatic": 5.0,
+      "sloc": 41.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 291,
+      "name": "from",
+      "cognitive": 4.0,
+      "cyclomatic": 4.0,
+      "sloc": 58.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/iterators/extractif.rs",
+      "line": 83,
+      "name": "next",
+      "cognitive": 4.0,
+      "cyclomatic": 4.0,
+      "sloc": 23.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 724,
+      "name": "shrink_to_fit",
+      "cognitive": 3.0,
+      "cyclomatic": 4.0,
+      "sloc": 36.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/rawsmallvec.rs",
+      "line": 115,
+      "name": "capacity",
+      "cognitive": 3.0,
+      "cyclomatic": 3.0,
+      "sloc": 9.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/locatedlength.rs",
+      "line": 97,
+      "name": "add",
+      "cognitive": 3.0,
+      "cyclomatic": 3.0,
+      "sloc": 7.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/conversions.rs",
+      "line": 230,
+      "name": "from",
+      "cognitive": 3.0,
+      "cyclomatic": 3.0,
+      "sloc": 12.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 1407,
+      "name": "from_elem_fallback",
+      "cognitive": 3.0,
+      "cyclomatic": 3.0,
+      "sloc": 31.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/lib.rs",
+      "line": 1486,
+      "name": "extend_fallback",
+      "cognitive": 3.0,
+      "cyclomatic": 3.0,
+      "sloc": 19.0,
+      "nargs": 2.0
+     }
+    ],
+    "low_mi_files": [
+     {
+      "file": "src/comparisons.rs",
+      "sloc": 517.0,
+      "cyclomatic": 212.0,
+      "cognitive": 14.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/lib.rs",
+      "sloc": 1818.0,
+      "cyclomatic": 219.0,
+      "cognitive": 75.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/conversions.rs",
+      "sloc": 445.0,
+      "cyclomatic": 89.0,
+      "cognitive": 21.0,
+      "mi": 1.8
+     },
+     {
+      "file": "src/iterators/intoiter.rs",
+      "sloc": 227.0,
+      "cyclomatic": 43.0,
+      "cognitive": 6.0,
+      "mi": 16.8
+     },
+     {
+      "file": "src/iterators/drain.rs",
+      "sloc": 229.0,
+      "cyclomatic": 34.0,
+      "cognitive": 4.0,
+      "mi": 18.0
+     },
+     {
+      "file": "src/rawsmallvec.rs",
+      "sloc": 209.0,
+      "cyclomatic": 33.0,
+      "cognitive": 15.0,
+      "mi": 19.8
+     },
+     {
+      "file": "src/iterators/extractif.rs",
+      "sloc": 134.0,
+      "cyclomatic": 19.0,
+      "cognitive": 6.0,
+      "mi": 26.9
+     },
+     {
+      "file": "src/locatedlength.rs",
+      "sloc": 110.0,
+      "cyclomatic": 23.0,
+      "cognitive": 4.0,
+      "mi": 28.5
+     },
+     {
+      "file": "src/iterators/splice.rs",
+      "sloc": 107.0,
+      "cyclomatic": 24.0,
+      "cognitive": 6.0,
+      "mi": 28.5
+     },
+     {
+      "file": "src/iterators/rayon.rs",
+      "sloc": 102.0,
+      "cyclomatic": 25.0,
+      "cognitive": 0.0,
+      "mi": 29.4
+     }
+    ]
+   },
+   "seconds": 0.2
+  },
+  "history": {
+   "status": "ok",
+   "metrics": {
+    "days": 365,
+    "commits": 160,
+    "files_changed": 49,
+    "churn_p90": 23.0,
+    "hotspot_files": 3,
+    "top10_score_share": 0.994,
+    "hidden_coupling_pairs": 49
+   },
+   "top": {
+    "hotspots": [
+     {
+      "file": "src/lib.rs",
+      "churn": 130,
+      "complexity": 75.0,
+      "score": 9750.0
+     },
+     {
+      "file": "src/conversions.rs",
+      "churn": 28,
+      "complexity": 21.0,
+      "score": 588.0
+     },
+     {
+      "file": "src/rawsmallvec.rs",
+      "churn": 27,
+      "complexity": 15.0,
+      "score": 405.0
+     },
+     {
+      "file": "src/comparisons.rs",
+      "churn": 17,
+      "complexity": 14.0,
+      "score": 238.0
+     },
+     {
+      "file": "src/iterators/intoiter.rs",
+      "churn": 19,
+      "complexity": 6.0,
+      "score": 114.0
+     },
+     {
+      "file": "src/iterators/extractif.rs",
+      "churn": 15,
+      "complexity": 6.0,
+      "score": 90.0
+     },
+     {
+      "file": "src/iterators/splice.rs",
+      "churn": 14,
+      "complexity": 6.0,
+      "score": 84.0
+     },
+     {
+      "file": "src/iterators/drain.rs",
+      "churn": 16,
+      "complexity": 4.0,
+      "score": 64.0
+     },
+     {
+      "file": "src/borsh.rs",
+      "churn": 14,
+      "complexity": 3.0,
+      "score": 42.0
+     },
+     {
+      "file": "src/locatedlength.rs",
+      "churn": 10,
+      "complexity": 4.0,
+      "score": 40.0
+     },
+     {
+      "file": "src/serde.rs",
+      "churn": 9,
+      "complexity": 3.0,
+      "score": 27.0
+     },
+     {
+      "file": "src/newrange.rs",
+      "churn": 2,
+      "complexity": 9.0,
+      "score": 18.0
+     },
+     {
+      "file": "src/mallocsizeof.rs",
+      "churn": 8,
+      "complexity": 2.0,
+      "score": 16.0
+     },
+     {
+      "file": "src/error.rs",
+      "churn": 4,
+      "complexity": 1.0,
+      "score": 4.0
+     },
+     {
+      "file": "src/guards/drain.rs",
+      "churn": 1,
+      "complexity": 3.0,
+      "score": 3.0
+     }
+    ],
+    "coupling": [
+     {
+      "a": "src/conversions.rs",
+      "b": "src/iterators/intoiter.rs",
+      "together": 12,
+      "confidence": 0.63
+     },
+     {
+      "a": "src/iterators/intoiter.rs",
+      "b": "src/rawsmallvec.rs",
+      "together": 11,
+      "confidence": 0.58
+     },
+     {
+      "a": "src/iterators/drain.rs",
+      "b": "src/rawsmallvec.rs",
+      "together": 10,
+      "confidence": 0.62
+     },
+     {
+      "a": "src/comparisons.rs",
+      "b": "src/conversions.rs",
+      "together": 10,
+      "confidence": 0.59
+     },
+     {
+      "a": "src/conversions.rs",
+      "b": "src/specialization.rs",
+      "together": 10,
+      "confidence": 0.56
+     },
+     {
+      "a": "src/iterators/intoiter.rs",
+      "b": "src/specialization.rs",
+      "together": 10,
+      "confidence": 0.56
+     },
+     {
+      "a": "src/iterators/drain.rs",
+      "b": "src/specialization.rs",
+      "together": 9,
+      "confidence": 0.56
+     },
+     {
+      "a": "src/rawsmallvec.rs",
+      "b": "src/specialization.rs",
+      "together": 9,
+      "confidence": 0.5
+     },
+     {
+      "a": "src/locatedlength.rs",
+      "b": "src/rawsmallvec.rs",
+      "together": 8,
+      "confidence": 0.8
+     },
+     {
+      "a": "src/conversions.rs",
+      "b": "src/references.rs",
+      "together": 8,
+      "confidence": 0.57
+     },
+     {
+      "a": "src/iterators/intoiter.rs",
+      "b": "src/references.rs",
+      "together": 8,
+      "confidence": 0.57
+     },
+     {
+      "a": "src/iterators/splice.rs",
+      "b": "src/rawsmallvec.rs",
+      "together": 8,
+      "confidence": 0.57
+     },
+     {
+      "a": "src/rawsmallvec.rs",
+      "b": "src/references.rs",
+      "together": 8,
+      "confidence": 0.57
+     },
+     {
+      "a": "src/references.rs",
+      "b": "src/specialization.rs",
+      "together": 8,
+      "confidence": 0.57
+     },
+     {
+      "a": "src/iterators/extractif.rs",
+      "b": "src/rawsmallvec.rs",
+      "together": 8,
+      "confidence": 0.53
+     }
+    ]
+   },
+   "seconds": 0.0
+  },
+  "depgraph": {
+   "status": "ok",
+   "metrics": {
+    "workspace_crates": 1,
+    "internal_edges": 0,
+    "max_fan_out": 0,
+    "max_fan_in": 0,
+    "crate_cycles": 0,
+    "total_deps": 23,
+    "dep_edges": 47
+   },
+   "top": {
+    "fan_out": [],
+    "fan_in": [],
+    "cycles": []
+   },
+   "seconds": 0.2
+  },
+  "unused_deps": {
+   "status": "ok",
+   "metrics": {
+    "unused": 0,
+    "machete_unused": 0,
+    "udeps_unused": 0,
+    "udeps_unused_normal": 0
+   },
+   "top": {
+    "machete": [],
+    "udeps": []
+   },
+   "seconds": 0.6
+  },
+  "clippy": {
+   "status": "ok",
+   "metrics": {
+    "warnings": 101,
+    "distinct_lints": 12,
+    "too_many_arguments": 0,
+    "type_complexity": 0,
+    "too_many_lines": 0,
+    "cognitive_complexity": 0,
+    "group_pedantic": 101,
+    "build_errors": 0,
+    "source_allows": 1,
+    "strip_allows": true
+   },
+   "top": {
+    "lints": [
+     {
+      "lint": "inline_always",
+      "count": 64,
+      "group": "pedantic"
+     },
+     {
+      "lint": "semicolon_if_nothing_returned",
+      "count": 7,
+      "group": "pedantic"
+     },
+     {
+      "lint": "missing_errors_doc",
+      "count": 6,
+      "group": "pedantic"
+     },
+     {
+      "lint": "must_use_candidate",
+      "count": 5,
+      "group": "pedantic"
+     },
+     {
+      "lint": "ptr_as_ptr",
+      "count": 5,
+      "group": "pedantic"
+     },
+     {
+      "lint": "if_not_else",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "missing_panics_doc",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "doc_markdown",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_sign_loss",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "redundant_else",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "manual_assert",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "return_self_not_must_use",
+      "count": 1,
+      "group": "pedantic"
+     }
+    ],
+    "source_allows": [
+     {
+      "lint": "len_without_is_empty",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 0.5
+  },
+  "modules": {
+   "status": "ok",
+   "metrics": {
+    "modules": 20,
+    "items": 161,
+    "module_edges": 11,
+    "cycles": 1,
+    "modules_in_cycles": 2,
+    "largest_cycle": 2,
+    "max_fan_out": 3,
+    "max_fan_in": 3,
+    "reach_in_edges": 1,
+    "crates_analyzed": 1
+   },
+   "top": {
+    "cycles": [
+     {
+      "crate": "smallvec",
+      "modules": [
+       "smallvec::guards::drain",
+       "smallvec::iterators::drain"
+      ],
+      "size": 2
+     }
+    ],
+    "fan_out": [
+     {
+      "crate": "smallvec",
+      "module": "smallvec::iterators::intoiter",
+      "fan_out": 3
+     },
+     {
+      "crate": "smallvec",
+      "module": "smallvec::conversions",
+      "fan_out": 2
+     },
+     {
+      "crate": "smallvec",
+      "module": "smallvec::iterators::drain",
+      "fan_out": 2
+     },
+     {
+      "crate": "smallvec",
+      "module": "smallvec::rawsmallvec",
+      "fan_out": 2
+     },
+     {
+      "crate": "smallvec",
+      "module": "smallvec::guards::drain",
+      "fan_out": 1
+     }
+    ],
+    "reach_in": [
+     {
+      "crate": "smallvec",
+      "from": "smallvec",
+      "to": "smallvec::outlives::Outlives",
+      "vis": "pub unsafe"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 8.6
+  },
+  "llvm_lines": {
+   "status": "ok",
+   "metrics": {
+    "llvm_lines": 448,
+    "copies": 24,
+    "functions": 19,
+    "copies_per_fn": 1.26,
+    "max_copies": 6,
+    "own_lines": 108,
+    "own_copies": 5,
+    "own_max_copies": 1
+   },
+   "top": {
+    "by_copies": [
+     {
+      "crate": "smallvec",
+      "lines": 42,
+      "copies": 6,
+      "fn": "<core::fmt::Arguments>::new"
+     },
+     {
+      "crate": "smallvec",
+      "lines": 58,
+      "copies": 1,
+      "fn": "<core::fmt::Arguments>::as_statically_known_str"
+     },
+     {
+      "crate": "smallvec",
+      "lines": 52,
+      "copies": 1,
+      "fn": "<core::fmt::Formatter>::write_fmt"
+     },
+     {
+      "crate": "smallvec",
+      "lines": 46,
+      "copies": 1,
+      "fn": "<core::ops::range::Range as smallvec::newrange::NewRange>::new::assert_failed"
+     },
+     {
+      "crate": "smallvec",
+      "lines": 42,
+      "copies": 1,
+      "fn": "core::slice::raw::from_raw_parts::precondition_check"
+     }
+    ],
+    "own_by_copies": [
+     {
+      "crate": "smallvec",
+      "lines": 26,
+      "copies": 1,
+      "fn": "<smallvec::error::SmallVecError as core::fmt::Debug>::fmt"
+     },
+     {
+      "crate": "smallvec",
+      "lines": 22,
+      "copies": 1,
+      "fn": "<smallvec::SmallVec>::insert_mut::assert_failed"
+     },
+     {
+      "crate": "smallvec",
+      "lines": 22,
+      "copies": 1,
+      "fn": "<smallvec::SmallVec>::remove::assert_failed"
+     },
+     {
+      "crate": "smallvec",
+      "lines": 22,
+      "copies": 1,
+      "fn": "<smallvec::SmallVec>::swap_remove::assert_failed"
+     },
+     {
+      "crate": "smallvec",
+      "lines": 16,
+      "copies": 1,
+      "fn": "<smallvec::error::SmallVecError as core::fmt::Display>::fmt"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 0.4
+  },
+  "geiger": {
+   "status": "ok",
+   "metrics": {
+    "own_unsafe": 808,
+    "deps_unsafe": 0,
+    "packages": 2,
+    "forbid_unsafe": 0
+   },
+   "top": {
+    "own": [
+     {
+      "crate": "smallvec",
+      "unsafe_used": 808
+     }
+    ],
+    "deps": [
+     {
+      "package": "serde_core",
+      "unsafe_used": 0
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 0.9
+  }
+ },
+ "commit": "ed7571fc4f3c71aa6a3285886533f9767c2b8c3a",
+ "commit_date": "2026-12-08T20:37:31+05:30",
+ "workspace": ".",
+ "analyzed_crates": [
+  "smallvec"
+ ],
+ "duration_s": 12.7,
+ "summary": {
+  "kloc": 4.6,
+  "clippy_per_kloc": 22.18,
+  "pedantic_per_kloc": 22.18,
+  "allows_per_kloc": 0.22,
+  "too_many_arguments": 0,
+  "type_complexity": 0,
+  "too_many_lines": 0,
+  "cognitive_complexity": 0,
+  "cognitive_p90": 2.0,
+  "cyclomatic_p90": 3.0,
+  "cognitive_max": 9.0,
+  "fns_cognitive_over_pct": 0.0,
+  "mi_mean": 35.79,
+  "files_low_mi": 6,
+  "max_nesting": 3,
+  "llvm_lines_per_kloc": 98.38,
+  "copies_per_fn": 1.26,
+  "own_max_copies": 1,
+  "module_cycles": 1,
+  "modules_in_cycles": 2,
+  "reach_in_per_kloc": 0.22,
+  "workspace_crates": 1,
+  "total_deps": 23,
+  "unused_deps": 0,
+  "clone_per_kloc": 1.32,
+  "unwrap_per_kloc": 0.22,
+  "shared_mut_per_kloc": 0.0,
+  "huge_matches": 0,
+  "deep_if_let": 0,
+  "god_structs": 0,
+  "big_impls": 1,
+  "pub_item_ratio": 0.763,
+  "lifetime_soup": 0,
+  "undocumented_unsafe": 63,
+  "geiger_own_unsafe": 808,
+  "geiger_deps_unsafe": 0,
+  "hotspot_files": 3,
+  "hidden_coupling": 49,
+  "commits_1y": 160
+ },
+ "tools": {
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "clippy": "clippy 0.1.100 (20ddd01716 2026-11-25)",
+  "nightly": "rustc 1.102.0-nightly (0d885462f 2026-12-07)",
+  "rust-code-analysis": "rust-code-analysis-cli 0.0.25"
+ }
+}

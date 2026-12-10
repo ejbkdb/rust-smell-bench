@@ -1,0 +1,1431 @@
+{
+ "schema": 1,
+ "repo": "serde-rs/serde",
+ "url": "https://github.com/serde-rs/serde",
+ "rank": 23,
+ "crates": [
+  "serde",
+  "serde_derive",
+  "serde_core"
+ ],
+ "ran_at": "2026-12-10T04:53:55Z",
+ "runner": "local",
+ "checks": {
+  "smells": {
+   "status": "ok",
+   "metrics": {
+    "arc_mutex": 0,
+    "arc_rwlock": 0,
+    "big_impls": 0,
+    "clone_calls": 67,
+    "code_lines": 19047,
+    "deep_if_let": 1,
+    "deep_nesting_fns": 8,
+    "expect_calls": 4,
+    "fields": 302,
+    "files": 54,
+    "god_structs": 1,
+    "huge_matches": 5,
+    "impls": 379,
+    "items": 659,
+    "lifetime_soup_types": 0,
+    "matches": 323,
+    "max_if_let_depth": 4,
+    "max_impl_lines": 386,
+    "max_match_arms": 28,
+    "max_nesting": 7,
+    "max_struct_fields": 18,
+    "max_type_lifetimes": 2,
+    "pub_fields": 43,
+    "pub_items": 287,
+    "rc_refcell": 0,
+    "structs": 148,
+    "unsafe_blocks": 3,
+    "unsafe_blocks_undocumented": 2,
+    "unsafe_fns": 0,
+    "unsafe_fns_undocumented": 0,
+    "unsafe_impls": 0,
+    "unwrap_calls": 16,
+    "shared_mut": 0,
+    "pub_item_ratio": 0.436,
+    "pub_field_ratio": 0.142,
+    "parse_errors": 0
+   },
+   "top": {
+    "deep_if_let": [
+     {
+      "file": "serde_derive/src/internals/check.rs",
+      "line": 38,
+      "name": "check_default_on_tuple",
+      "value": 4
+     }
+    ],
+    "deep_nesting": [
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 237,
+      "name": "from_ast",
+      "value": 7
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 1015,
+      "name": "from_ast",
+      "value": 7
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 748,
+      "name": "from_ast",
+      "value": 6
+     },
+     {
+      "file": "serde_derive/src/deprecated.rs",
+      "line": 35,
+      "name": "contains_deprecated",
+      "value": 5
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 622,
+      "name": "decide_tag",
+      "value": 5
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 1732,
+      "name": "collect_lifetimes",
+      "value": 5
+     },
+     {
+      "file": "serde_derive/src/internals/check.rs",
+      "line": 27,
+      "name": "check_default_on_tuple",
+      "value": 5
+     },
+     {
+      "file": "serde_derive/src/internals/check.rs",
+      "line": 300,
+      "name": "check_internal_tag_field_name_conflict",
+      "value": 5
+     }
+    ],
+    "god_structs": [
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 154,
+      "name": "Container",
+      "value": 18
+     }
+    ],
+    "huge_matches": [
+     {
+      "file": "serde/src/private/ser.rs",
+      "line": 475,
+      "name": "serialize",
+      "value": 28
+     },
+     {
+      "file": "serde/src/private/de.rs",
+      "line": 233,
+      "name": "content_clone",
+      "value": 22
+     },
+     {
+      "file": "serde/src/private/de.rs",
+      "line": 1130,
+      "name": "deserialize_any",
+      "value": 22
+     },
+     {
+      "file": "serde/src/private/de.rs",
+      "line": 2084,
+      "name": "deserialize_any",
+      "value": 22
+     },
+     {
+      "file": "serde/src/private/de.rs",
+      "line": 265,
+      "name": "content_unexpected",
+      "value": 21
+     }
+    ],
+    "undocumented_unsafe": [
+     {
+      "file": "serde_core/src/format.rs",
+      "line": 16,
+      "name": "as_str",
+      "value": 1
+     },
+     {
+      "file": "test_suite/no_std/src/main.rs",
+      "line": 13,
+      "name": "panic",
+      "value": 1
+     }
+    ],
+    "unwrap_files": [
+     {
+      "file": "serde/src/private/de.rs",
+      "count": 4
+     },
+     {
+      "file": "serde_derive/src/internals/ctxt.rs",
+      "count": 3
+     },
+     {
+      "file": "serde_derive/src/internals/receiver.rs",
+      "count": 3
+     },
+     {
+      "file": "serde_core/src/de/mod.rs",
+      "count": 2
+     },
+     {
+      "file": "serde_core/src/de/value.rs",
+      "count": 2
+     },
+     {
+      "file": "serde_derive/src/de.rs",
+      "count": 2
+     },
+     {
+      "file": "serde_derive/src/ser.rs",
+      "count": 2
+     },
+     {
+      "file": "serde/src/private/ser.rs",
+      "count": 1
+     },
+     {
+      "file": "serde_derive/src/internals/check.rs",
+      "count": 1
+     }
+    ],
+    "clone_files": [
+     {
+      "file": "serde_derive/src/bound.rs",
+      "count": 21
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "count": 15
+     },
+     {
+      "file": "serde_derive/src/de.rs",
+      "count": 8
+     },
+     {
+      "file": "serde_core/src/de/value.rs",
+      "count": 4
+     },
+     {
+      "file": "serde_derive/src/ser.rs",
+      "count": 4
+     },
+     {
+      "file": "serde_derive/src/this.rs",
+      "count": 4
+     },
+     {
+      "file": "serde_derive/src/de/identifier.rs",
+      "count": 3
+     },
+     {
+      "file": "serde_derive/src/internals/ast.rs",
+      "count": 3
+     },
+     {
+      "file": "serde/src/private/de.rs",
+      "count": 2
+     },
+     {
+      "file": "serde_derive/src/de/enum_.rs",
+      "count": 2
+     }
+    ]
+   },
+   "seconds": 0.1
+  },
+  "complexity": {
+   "status": "ok",
+   "metrics": {
+    "files": 54,
+    "sloc": 26269,
+    "ploc": 19042,
+    "lloc": 2382,
+    "cloc": 4630,
+    "functions": 1257,
+    "cyclomatic_mean": 2.91,
+    "cyclomatic_p90": 6.0,
+    "cyclomatic_p99": 27.88,
+    "cyclomatic_max": 94.0,
+    "cognitive_mean": 1.91,
+    "cognitive_p90": 3.0,
+    "cognitive_p99": 22.44,
+    "cognitive_max": 223.0,
+    "fns_cognitive_over": 22,
+    "fns_cyclomatic_over": 57,
+    "fns_cognitive_over_pct": 1.75,
+    "fns_many_args": 9,
+    "mi_mean": 25.97,
+    "files_low_mi": 19,
+    "halstead_bugs": 90.5,
+    "halstead_effort_p90": 9389.08
+   },
+   "top": {
+    "cognitive": [
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 237,
+      "name": "from_ast",
+      "cognitive": 223.0,
+      "cyclomatic": 94.0,
+      "sloc": 309.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 275,
+      "name": "<anonymous>",
+      "cognitive": 201.0,
+      "cyclomatic": 81.0,
+      "sloc": 226.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 1015,
+      "name": "from_ast",
+      "cognitive": 132.0,
+      "cyclomatic": 59.0,
+      "sloc": 248.0,
+      "nargs": 6.0
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 1074,
+      "name": "<anonymous>",
+      "cognitive": 98.0,
+      "cyclomatic": 39.0,
+      "sloc": 110.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 748,
+      "name": "from_ast",
+      "cognitive": 92.0,
+      "cyclomatic": 44.0,
+      "sloc": 168.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 775,
+      "name": "<anonymous>",
+      "cognitive": 82.0,
+      "cyclomatic": 38.0,
+      "sloc": 115.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "serde_derive/src/bound.rs",
+      "line": 97,
+      "name": "with_bound",
+      "cognitive": 74.0,
+      "cyclomatic": 64.0,
+      "sloc": 231.0,
+      "nargs": 22.0
+     },
+     {
+      "file": "serde_derive/src/internals/check.rs",
+      "line": 226,
+      "name": "check_variant_skip_attrs",
+      "cognitive": 30.0,
+      "cyclomatic": 13.0,
+      "sloc": 70.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "serde_core/src/de/impls.rs",
+      "line": 2272,
+      "name": "deserialize",
+      "cognitive": 29.0,
+      "cyclomatic": 37.0,
+      "sloc": 139.0,
+      "nargs": 16.0
+     },
+     {
+      "file": "serde_core/src/de/impls.rs",
+      "line": 2130,
+      "name": "deserialize",
+      "cognitive": 29.0,
+      "cyclomatic": 36.0,
+      "sloc": 135.0,
+      "nargs": 16.0
+     },
+     {
+      "file": "serde_derive/src/internals/check.rs",
+      "line": 300,
+      "name": "check_internal_tag_field_name_conflict",
+      "cognitive": 28.0,
+      "cyclomatic": 18.0,
+      "sloc": 49.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "serde_derive/src/de/struct_.rs",
+      "line": 199,
+      "name": "deserialize_map",
+      "cognitive": 24.0,
+      "cyclomatic": 36.0,
+      "sloc": 221.0,
+      "nargs": 5.0
+     },
+     {
+      "file": "serde_derive/src/internals/check.rs",
+      "line": 27,
+      "name": "check_default_on_tuple",
+      "cognitive": 23.0,
+      "cyclomatic": 8.0,
+      "sloc": 26.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "serde_derive/src/de/identifier.rs",
+      "line": 185,
+      "name": "deserialize_identifier",
+      "cognitive": 22.0,
+      "cyclomatic": 16.0,
+      "sloc": 293.0,
+      "nargs": 7.0
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 1732,
+      "name": "collect_lifetimes",
+      "cognitive": 19.0,
+      "cyclomatic": 21.0,
+      "sloc": 66.0,
+      "nargs": 2.0
+     }
+    ],
+    "low_mi_files": [
+     {
+      "file": "serde_core/src/de/mod.rs",
+      "sloc": 2392.0,
+      "cyclomatic": 129.0,
+      "cognitive": 12.0,
+      "mi": 0.0
+     },
+     {
+      "file": "serde_core/src/de/impls.rs",
+      "sloc": 3169.0,
+      "cyclomatic": 484.0,
+      "cognitive": 152.0,
+      "mi": 0.0
+     },
+     {
+      "file": "serde_core/src/de/value.rs",
+      "sloc": 1895.0,
+      "cyclomatic": 319.0,
+      "cognitive": 25.0,
+      "mi": 0.0
+     },
+     {
+      "file": "serde_core/src/ser/mod.rs",
+      "sloc": 2010.0,
+      "cyclomatic": 38.0,
+      "cognitive": 1.0,
+      "mi": 0.0
+     },
+     {
+      "file": "serde_core/src/ser/impls.rs",
+      "sloc": 1040.0,
+      "cyclomatic": 177.0,
+      "cognitive": 34.0,
+      "mi": 0.0
+     },
+     {
+      "file": "serde_derive/src/ser.rs",
+      "sloc": 1368.0,
+      "cyclomatic": 213.0,
+      "cognitive": 116.0,
+      "mi": 0.0
+     },
+     {
+      "file": "serde_derive/src/de.rs",
+      "sloc": 975.0,
+      "cyclomatic": 165.0,
+      "cognitive": 86.0,
+      "mi": 0.0
+     },
+     {
+      "file": "serde_derive/src/de/struct_.rs",
+      "sloc": 697.0,
+      "cyclomatic": 100.0,
+      "cognitive": 55.0,
+      "mi": 0.0
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "sloc": 1818.0,
+      "cyclomatic": 435.0,
+      "cognitive": 569.0,
+      "mi": 0.0
+     },
+     {
+      "file": "serde_derive/src/internals/check.rs",
+      "sloc": 477.0,
+      "cyclomatic": 109.0,
+      "cognitive": 138.0,
+      "mi": 0.0
+     }
+    ]
+   },
+   "seconds": 0.4
+  },
+  "history": {
+   "status": "ok",
+   "metrics": {
+    "days": 365,
+    "commits": 24,
+    "files_changed": 22,
+    "churn_p90": 3.9,
+    "hotspot_files": 2,
+    "top10_score_share": 0.98,
+    "hidden_coupling_pairs": 0
+   },
+   "top": {
+    "hotspots": [
+     {
+      "file": "serde_core/src/de/impls.rs",
+      "churn": 4,
+      "complexity": 152.0,
+      "score": 608.0
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "churn": 1,
+      "complexity": 569.0,
+      "score": 569.0
+     },
+     {
+      "file": "serde_derive/src/ser.rs",
+      "churn": 4,
+      "complexity": 116.0,
+      "score": 464.0
+     },
+     {
+      "file": "serde/src/private/de.rs",
+      "churn": 2,
+      "complexity": 147.0,
+      "score": 294.0
+     },
+     {
+      "file": "serde_derive/src/bound.rs",
+      "churn": 3,
+      "complexity": 88.0,
+      "score": 264.0
+     },
+     {
+      "file": "serde_derive/src/de.rs",
+      "churn": 2,
+      "complexity": 86.0,
+      "score": 172.0
+     },
+     {
+      "file": "serde_core/src/ser/impls.rs",
+      "churn": 3,
+      "complexity": 34.0,
+      "score": 102.0
+     },
+     {
+      "file": "serde_derive/src/internals/receiver.rs",
+      "churn": 1,
+      "complexity": 70.0,
+      "score": 70.0
+     },
+     {
+      "file": "serde_core/src/de/mod.rs",
+      "churn": 2,
+      "complexity": 12.0,
+      "score": 24.0
+     },
+     {
+      "file": "serde_derive/src/pretend.rs",
+      "churn": 2,
+      "complexity": 10.0,
+      "score": 20.0
+     },
+     {
+      "file": "serde_derive/src/internals/ast.rs",
+      "churn": 1,
+      "complexity": 20.0,
+      "score": 20.0
+     },
+     {
+      "file": "serde_derive/src/de/enum_adjacently.rs",
+      "churn": 1,
+      "complexity": 15.0,
+      "score": 15.0
+     },
+     {
+      "file": "serde/src/private/ser.rs",
+      "churn": 1,
+      "complexity": 14.0,
+      "score": 14.0
+     },
+     {
+      "file": "serde_derive/src/internals/ctxt.rs",
+      "churn": 1,
+      "complexity": 4.0,
+      "score": 4.0
+     },
+     {
+      "file": "serde_derive/src/lib.rs",
+      "churn": 2,
+      "complexity": 0.0,
+      "score": 0.0
+     }
+    ],
+    "coupling": []
+   },
+   "seconds": 0.0
+  },
+  "depgraph": {
+   "status": "ok",
+   "metrics": {
+    "workspace_crates": 4,
+    "internal_edges": 3,
+    "max_fan_out": 1,
+    "max_fan_in": 2,
+    "crate_cycles": 1,
+    "total_deps": 31,
+    "dep_edges": 57
+   },
+   "top": {
+    "fan_out": [
+     {
+      "crate": "serde",
+      "fan_out": 1
+     },
+     {
+      "crate": "serde_core",
+      "fan_out": 1
+     },
+     {
+      "crate": "serde_test_suite",
+      "fan_out": 1
+     }
+    ],
+    "fan_in": [
+     {
+      "crate": "serde",
+      "fan_in": 2
+     },
+     {
+      "crate": "serde_core",
+      "fan_in": 1
+     }
+    ],
+    "cycles": [
+     [
+      "serde",
+      "serde_core"
+     ]
+    ]
+   },
+   "seconds": 0.4
+  },
+  "unused_deps": {
+   "status": "ok",
+   "metrics": {
+    "unused": 0,
+    "machete_unused": 0,
+    "udeps_unused": 0,
+    "udeps_unused_normal": 0
+   },
+   "top": {
+    "machete": [],
+    "udeps": []
+   },
+   "seconds": 3.2
+  },
+  "clippy": {
+   "status": "ok",
+   "metrics": {
+    "warnings": 528,
+    "distinct_lints": 32,
+    "too_many_arguments": 0,
+    "type_complexity": 2,
+    "too_many_lines": 15,
+    "cognitive_complexity": 8,
+    "group_default": 16,
+    "group_pedantic": 481,
+    "group_restriction": 8,
+    "group_style": 7,
+    "group_suspicious": 16,
+    "build_errors": 0,
+    "source_allows": 201,
+    "strip_allows": true
+   },
+   "top": {
+    "lints": [
+     {
+      "lint": "missing_errors_doc",
+      "count": 131,
+      "group": "pedantic"
+     },
+     {
+      "lint": "elidable_lifetime_names",
+      "count": 82,
+      "group": "pedantic"
+     },
+     {
+      "lint": "doc_markdown",
+      "count": 72,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_lossless",
+      "count": 36,
+      "group": "pedantic"
+     },
+     {
+      "lint": "wildcard_imports",
+      "count": 21,
+      "group": "pedantic"
+     },
+     {
+      "lint": "must_use_candidate",
+      "count": 18,
+      "group": "pedantic"
+     },
+     {
+      "lint": "uninlined_format_args",
+      "count": 18,
+      "group": "pedantic"
+     },
+     {
+      "lint": "incompatible_msrv",
+      "count": 16,
+      "group": "suspicious"
+     },
+     {
+      "lint": "match_same_arms",
+      "count": 16,
+      "group": "pedantic"
+     },
+     {
+      "lint": "too_many_lines",
+      "count": 15,
+      "group": "pedantic"
+     },
+     {
+      "lint": "needless_pass_by_value",
+      "count": 12,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_sign_loss",
+      "count": 10,
+      "group": "pedantic"
+     },
+     {
+      "lint": "single_match_else",
+      "count": 10,
+      "group": "pedantic"
+     },
+     {
+      "lint": "zero_prefixed_literal",
+      "count": 9,
+      "group": "default"
+     },
+     {
+      "lint": "cast_possible_truncation",
+      "count": 9,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_possible_wrap",
+      "count": 9,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cognitive_complexity",
+      "count": 8,
+      "group": "restriction"
+     },
+     {
+      "lint": "unnested_or_patterns",
+      "count": 5,
+      "group": "pedantic"
+     },
+     {
+      "lint": "explicit_auto_deref",
+      "count": 5,
+      "group": "default"
+     },
+     {
+      "lint": "similar_names",
+      "count": 4,
+      "group": "pedantic"
+     }
+    ],
+    "type_complexity": [
+     {
+      "file": "serde_core/src/de/value.rs",
+      "line": 1284,
+      "message": "very complex type used. Consider factoring parts into `type` definitions"
+     },
+     {
+      "file": "serde_core/src/de/mod.rs",
+      "line": 1877,
+      "message": "very complex type used. Consider factoring parts into `type` definitions"
+     }
+    ],
+    "too_many_lines": [
+     {
+      "file": "serde_core/src/de/impls.rs",
+      "line": 2130,
+      "message": "this function has too many lines (113/80)"
+     },
+     {
+      "file": "serde_core/src/de/impls.rs",
+      "line": 2272,
+      "message": "this function has too many lines (120/80)"
+     },
+     {
+      "file": "serde_core/src/de/impls.rs",
+      "line": 2877,
+      "message": "this function has too many lines (81/80)"
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 237,
+      "message": "this function has too many lines (278/80)"
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 748,
+      "message": "this function has too many lines (146/80)"
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 1015,
+      "message": "this function has too many lines (199/80)"
+     },
+     {
+      "file": "serde_derive/src/bound.rs",
+      "line": 97,
+      "message": "this function has too many lines (188/80)"
+     },
+     {
+      "file": "serde_derive/src/de/enum_adjacently.rs",
+      "line": 19,
+      "message": "this function has too many lines (244/80)"
+     },
+     {
+      "file": "serde_derive/src/de/identifier.rs",
+      "line": 14,
+      "message": "this function has too many lines (90/80)"
+     },
+     {
+      "file": "serde_derive/src/de/identifier.rs",
+      "line": 185,
+      "message": "this function has too many lines (255/80)"
+     },
+     {
+      "file": "serde_derive/src/de/struct_.rs",
+      "line": 17,
+      "message": "this function has too many lines (146/80)"
+     },
+     {
+      "file": "serde_derive/src/de/struct_.rs",
+      "line": 199,
+      "message": "this function has too many lines (179/80)"
+     },
+     {
+      "file": "serde_derive/src/de/tuple.rs",
+      "line": 13,
+      "message": "this function has too many lines (96/80)"
+     },
+     {
+      "file": "serde_derive/src/de.rs",
+      "line": 450,
+      "message": "this function has too many lines (81/80)"
+     },
+     {
+      "file": "serde_derive/src/ser.rs",
+      "line": 640,
+      "message": "this function has too many lines (105/80)"
+     }
+    ],
+    "cognitive_complexity": [
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 275,
+      "message": "the function has a cognitive complexity of (48/15)"
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 775,
+      "message": "the function has a cognitive complexity of (26/15)"
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 1015,
+      "message": "the function has a cognitive complexity of (17/15)"
+     },
+     {
+      "file": "serde_derive/src/internals/attr.rs",
+      "line": 1074,
+      "message": "the function has a cognitive complexity of (28/15)"
+     },
+     {
+      "file": "serde_derive/src/de/identifier.rs",
+      "line": 185,
+      "message": "the function has a cognitive complexity of (20/15)"
+     },
+     {
+      "file": "serde_derive/src/de/struct_.rs",
+      "line": 17,
+      "message": "the function has a cognitive complexity of (16/15)"
+     },
+     {
+      "file": "serde_derive/src/de/struct_.rs",
+      "line": 199,
+      "message": "the function has a cognitive complexity of (19/15)"
+     },
+     {
+      "file": "serde_derive/src/de.rs",
+      "line": 718,
+      "message": "the function has a cognitive complexity of (16/15)"
+     }
+    ],
+    "source_allows": [
+     {
+      "lint": "derive_partial_eq_without_eq",
+      "count": 18
+     },
+     {
+      "lint": "too_many_lines",
+      "count": 10
+     },
+     {
+      "lint": "redundant_field_names",
+      "count": 6
+     },
+     {
+      "lint": "trivially_copy_pass_by_ref",
+      "count": 6
+     },
+     {
+      "lint": "type_repetition_in_bounds",
+      "count": 5
+     },
+     {
+      "lint": "similar_names",
+      "count": 5
+     },
+     {
+      "lint": "elidable_lifetime_names",
+      "count": 5
+     },
+     {
+      "lint": "needless_lifetimes",
+      "count": 5
+     },
+     {
+      "lint": "must_use_candidate",
+      "count": 5
+     },
+     {
+      "lint": "enum_variant_names",
+      "count": 5
+     },
+     {
+      "lint": "unnested_or_patterns",
+      "count": 4
+     },
+     {
+      "lint": "empty_enums",
+      "count": 4
+     },
+     {
+      "lint": "cast_lossless",
+      "count": 4
+     },
+     {
+      "lint": "module_name_repetitions",
+      "count": 4
+     },
+     {
+      "lint": "single_match_else",
+      "count": 4
+     }
+    ]
+   },
+   "seconds": 4.8
+  },
+  "modules": {
+   "status": "ok",
+   "metrics": {
+    "modules": 62,
+    "items": 2407,
+    "module_edges": 96,
+    "cycles": 3,
+    "modules_in_cycles": 8,
+    "largest_cycle": 4,
+    "max_fan_out": 13,
+    "max_fan_in": 15,
+    "reach_in_edges": 34,
+    "crates_analyzed": 3
+   },
+   "top": {
+    "cycles": [
+     {
+      "crate": "serde_derive",
+      "modules": [
+       "serde_derive::internals::attr",
+       "serde_derive::internals::name"
+      ],
+      "size": 2
+     },
+     {
+      "crate": "serde_derive",
+      "modules": [
+       "serde_derive::internals::ast",
+       "serde_derive::internals::check"
+      ],
+      "size": 2
+     },
+     {
+      "crate": "serde_derive",
+      "modules": [
+       "serde_derive::de::enum_",
+       "serde_derive::de::enum_adjacently",
+       "serde_derive::de::enum_externally",
+       "serde_derive::de::enum_internally"
+      ],
+      "size": 4
+     }
+    ],
+    "fan_out": [
+     {
+      "crate": "serde_derive",
+      "module": "serde_derive::ser",
+      "fan_out": 13
+     },
+     {
+      "crate": "serde_derive",
+      "module": "serde_derive::de",
+      "fan_out": 12
+     },
+     {
+      "crate": "serde_derive",
+      "module": "serde_derive::de::enum_",
+      "fan_out": 8
+     },
+     {
+      "crate": "serde_derive",
+      "module": "serde_derive::de::enum_externally",
+      "fan_out": 6
+     },
+     {
+      "crate": "serde_derive",
+      "module": "serde_derive::de::enum_internally",
+      "fan_out": 6
+     },
+     {
+      "crate": "serde_core",
+      "module": "serde_core::de::impls",
+      "fan_out": 3
+     },
+     {
+      "crate": "serde_core",
+      "module": "serde_core::de::value",
+      "fan_out": 2
+     },
+     {
+      "crate": "serde_core",
+      "module": "serde_core::__private",
+      "fan_out": 1
+     },
+     {
+      "crate": "serde_core",
+      "module": "serde_core::de::impls::range",
+      "fan_out": 1
+     },
+     {
+      "crate": "serde_core",
+      "module": "serde_core::de::impls::range_from",
+      "fan_out": 1
+     }
+    ],
+    "reach_in": [
+     {
+      "crate": "serde_derive",
+      "from": "serde_derive::de",
+      "to": "serde_derive::bound",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "serde_derive",
+      "from": "serde_derive::de",
+      "to": "serde_derive::dummy",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "serde_derive",
+      "from": "serde_derive::de",
+      "to": "serde_derive::pretend",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "serde_derive",
+      "from": "serde_derive::de",
+      "to": "serde_derive::this",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "serde_derive",
+      "from": "serde_derive::de::enum_",
+      "to": "serde_derive::de::enum_adjacently",
+      "vis": "pub(self)"
+     },
+     {
+      "crate": "serde_core",
+      "from": "serde_core::de::impls",
+      "to": "serde_core::private",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "serde_core",
+      "from": "serde_core::de::impls::range",
+      "to": "serde_core::private",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "serde_core",
+      "from": "serde_core::de::impls::range_from",
+      "to": "serde_core::private",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "serde_core",
+      "from": "serde_core::de::impls::range_to",
+      "to": "serde_core::private",
+      "vis": "pub(crate)"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 8.6
+  },
+  "llvm_lines": {
+   "status": "ok",
+   "metrics": {
+    "llvm_lines": 128700,
+    "copies": 3378,
+    "functions": 1501,
+    "copies_per_fn": 2.25,
+    "max_copies": 285,
+    "own_lines": 54656,
+    "own_copies": 529,
+    "own_max_copies": 20
+   },
+   "top": {
+    "by_copies": [
+     {
+      "crate": "serde_derive",
+      "lines": 3498,
+      "copies": 285,
+      "fn": "core::ptr::drop_glue"
+     },
+     {
+      "crate": "serde_derive",
+      "lines": 944,
+      "copies": 42,
+      "fn": "<core::option::Option>::map"
+     },
+     {
+      "crate": "serde_derive",
+      "lines": 1171,
+      "copies": 39,
+      "fn": "<core::iter::adapters::map::Map as core::iter::traits::iterator::Iterator>::next"
+     },
+     {
+      "crate": "serde_derive",
+      "lines": 210,
+      "copies": 30,
+      "fn": "<core::fmt::Arguments>::new"
+     },
+     {
+      "crate": "serde_derive",
+      "lines": 135,
+      "copies": 29,
+      "fn": "<core::iter::adapters::map::Map as quote::__private::ext::RepIteratorExt>::quote_into_iter"
+     },
+     {
+      "crate": "serde",
+      "lines": 273,
+      "copies": 19,
+      "fn": "core::ptr::drop_glue"
+     },
+     {
+      "crate": "serde_core",
+      "lines": 72,
+      "copies": 12,
+      "fn": "<<core::num::nonzero::NonZero as serde_core::de::Deserialize>::deserialize::NonZeroVisitor as serde_core::de::Visitor>::expecting"
+     },
+     {
+      "crate": "serde_core",
+      "lines": 72,
+      "copies": 12,
+      "fn": "<<core::num::saturating::Saturating as serde_core::de::Deserialize>::deserialize::SaturatingVisitor as serde_core::de::Visitor>::expecting"
+     },
+     {
+      "crate": "serde_core",
+      "lines": 72,
+      "copies": 9,
+      "fn": "<core::fmt::rt::Argument>::new_display"
+     },
+     {
+      "crate": "serde_core",
+      "lines": 63,
+      "copies": 9,
+      "fn": "<core::fmt::Arguments>::new"
+     },
+     {
+      "crate": "serde",
+      "lines": 28,
+      "copies": 4,
+      "fn": "<core::fmt::Arguments>::new"
+     },
+     {
+      "crate": "serde_core",
+      "lines": 84,
+      "copies": 4,
+      "fn": "<i8 as core::core_simd::masks::private_methods::PrivateMethods>::valid"
+     },
+     {
+      "crate": "serde",
+      "lines": 27,
+      "copies": 3,
+      "fn": "<alloc::vec::Vec as core::ops::deref::Deref>::deref"
+     },
+     {
+      "crate": "serde",
+      "lines": 216,
+      "copies": 2,
+      "fn": "<core::slice::iter::Iter as core::iter::traits::iterator::Iterator>::fold"
+     },
+     {
+      "crate": "serde",
+      "lines": 136,
+      "copies": 2,
+      "fn": "<alloc::vec::Vec as alloc::vec::spec_from_iter_nested::SpecFromIterNested>::from_iter"
+     }
+    ],
+    "own_by_copies": [
+     {
+      "crate": "serde_derive",
+      "lines": 1262,
+      "copies": 20,
+      "fn": "<serde_derive::internals::ctxt::Ctxt>::error_spanned_by"
+     },
+     {
+      "crate": "serde_derive",
+      "lines": 1402,
+      "copies": 13,
+      "fn": "<serde_derive::internals::attr::Attr>::set"
+     },
+     {
+      "crate": "serde_derive",
+      "lines": 216,
+      "copies": 11,
+      "fn": "<serde_derive::internals::attr::Attr>::none"
+     },
+     {
+      "crate": "serde_derive",
+      "lines": 40,
+      "copies": 10,
+      "fn": "<serde_derive::internals::attr::Attr>::get"
+     },
+     {
+      "crate": "serde_derive",
+      "lines": 196,
+      "copies": 3,
+      "fn": "<serde_derive::internals::attr::VecAttr>::insert"
+     },
+     {
+      "crate": "serde_derive",
+      "lines": 165,
+      "copies": 3,
+      "fn": "<serde_derive::internals::attr::Attr>::set_if_none"
+     },
+     {
+      "crate": "serde_derive",
+      "lines": 114,
+      "copies": 3,
+      "fn": "<serde_derive::internals::attr::VecAttr>::none"
+     },
+     {
+      "crate": "serde_derive",
+      "lines": 87,
+      "copies": 3,
+      "fn": "<serde_derive::internals::attr::Attr>::set_opt"
+     },
+     {
+      "crate": "serde_derive",
+      "lines": 449,
+      "copies": 2,
+      "fn": "serde_derive::internals::attr::get_ser_and_de"
+     },
+     {
+      "crate": "serde_derive",
+      "lines": 356,
+      "copies": 2,
+      "fn": "serde_derive::internals::attr::get_ser_and_de::{closure#0}"
+     },
+     {
+      "crate": "serde",
+      "lines": 236,
+      "copies": 1,
+      "fn": "serde::private::de::content::content_clone"
+     },
+     {
+      "crate": "serde",
+      "lines": 176,
+      "copies": 1,
+      "fn": "serde::private::de::content::content_unexpected"
+     },
+     {
+      "crate": "serde",
+      "lines": 69,
+      "copies": 1,
+      "fn": "serde::private::de::content::content_as_str"
+     },
+     {
+      "crate": "serde",
+      "lines": 53,
+      "copies": 1,
+      "fn": "<serde::private::ser::Unsupported as core::fmt::Display>::fmt"
+     },
+     {
+      "crate": "serde",
+      "lines": 35,
+      "copies": 1,
+      "fn": "serde::private::de::content::content_clone::{closure#0}"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 14.8
+  },
+  "geiger": {
+   "status": "ok",
+   "metrics": {
+    "own_unsafe": 5,
+    "deps_unsafe": 114,
+    "packages": 7,
+    "forbid_unsafe": 2
+   },
+   "top": {
+    "own": [
+     {
+      "crate": "serde",
+      "unsafe_used": 0
+     },
+     {
+      "crate": "serde_derive",
+      "unsafe_used": 0
+     },
+     {
+      "crate": "serde_core",
+      "unsafe_used": 5
+     }
+    ],
+    "deps": [
+     {
+      "package": "syn",
+      "unsafe_used": 93
+     },
+     {
+      "package": "proc-macro2",
+      "unsafe_used": 17
+     },
+     {
+      "package": "unicode-ident",
+      "unsafe_used": 4
+     },
+     {
+      "package": "quote",
+      "unsafe_used": 0
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 12.2
+  }
+ },
+ "commit": "0233d417233589e5429d6235cacdb93d738d543a",
+ "commit_date": "2026-12-08T14:28:41-08:00",
+ "workspace": ".",
+ "analyzed_crates": [
+  "serde",
+  "serde_derive",
+  "serde_core"
+ ],
+ "duration_s": 46.7,
+ "summary": {
+  "kloc": 26.3,
+  "clippy_per_kloc": 20.1,
+  "pedantic_per_kloc": 18.31,
+  "allows_per_kloc": 7.65,
+  "too_many_arguments": 0,
+  "type_complexity": 2,
+  "too_many_lines": 15,
+  "cognitive_complexity": 8,
+  "cognitive_p90": 3.0,
+  "cyclomatic_p90": 6.0,
+  "cognitive_max": 223.0,
+  "fns_cognitive_over_pct": 1.75,
+  "mi_mean": 25.97,
+  "files_low_mi": 19,
+  "max_nesting": 7,
+  "llvm_lines_per_kloc": 4899.31,
+  "copies_per_fn": 2.25,
+  "own_max_copies": 20,
+  "module_cycles": 3,
+  "modules_in_cycles": 8,
+  "reach_in_per_kloc": 1.29,
+  "workspace_crates": 4,
+  "total_deps": 31,
+  "unused_deps": 0,
+  "clone_per_kloc": 2.55,
+  "unwrap_per_kloc": 0.76,
+  "shared_mut_per_kloc": 0.0,
+  "huge_matches": 5,
+  "deep_if_let": 1,
+  "god_structs": 1,
+  "big_impls": 0,
+  "pub_item_ratio": 0.436,
+  "lifetime_soup": 0,
+  "undocumented_unsafe": 2,
+  "geiger_own_unsafe": 5,
+  "geiger_deps_unsafe": 114,
+  "hotspot_files": 2,
+  "hidden_coupling": 0,
+  "commits_1y": 24
+ },
+ "tools": {
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "clippy": "clippy 0.1.100 (20ddd01716 2026-11-25)",
+  "nightly": "rustc 1.102.0-nightly (0d885462f 2026-12-07)",
+  "rust-code-analysis": "rust-code-analysis-cli 0.0.25"
+ }
+}

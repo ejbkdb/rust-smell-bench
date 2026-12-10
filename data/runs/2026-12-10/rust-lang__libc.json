@@ -1,0 +1,1209 @@
+{
+ "schema": 1,
+ "repo": "rust-lang/libc",
+ "url": "https://github.com/rust-lang/libc",
+ "rank": 11,
+ "crates": [
+  "libc"
+ ],
+ "ran_at": "2026-12-10T04:53:12Z",
+ "runner": "local",
+ "checks": {
+  "smells": {
+   "status": "ok",
+   "metrics": {
+    "arc_mutex": 0,
+    "arc_rwlock": 0,
+    "big_impls": 1,
+    "clone_calls": 29,
+    "code_lines": 120376,
+    "deep_if_let": 0,
+    "deep_nesting_fns": 0,
+    "expect_calls": 7,
+    "fields": 291,
+    "files": 489,
+    "god_structs": 1,
+    "huge_matches": 9,
+    "impls": 61,
+    "items": 57014,
+    "lifetime_soup_types": 0,
+    "matches": 192,
+    "max_if_let_depth": 1,
+    "max_impl_lines": 1099,
+    "max_match_arms": 62,
+    "max_nesting": 3,
+    "max_struct_fields": 22,
+    "max_type_lifetimes": 1,
+    "pub_fields": 95,
+    "pub_items": 56388,
+    "rc_refcell": 0,
+    "structs": 68,
+    "unsafe_blocks": 67,
+    "unsafe_blocks_undocumented": 66,
+    "unsafe_fns": 234,
+    "unsafe_fns_undocumented": 234,
+    "unsafe_impls": 2,
+    "unwrap_calls": 78,
+    "shared_mut": 0,
+    "pub_item_ratio": 0.989,
+    "pub_field_ratio": 0.326,
+    "parse_errors": 1
+   },
+   "top": {
+    "big_impls": [
+     {
+      "file": "ctest/src/generator.rs",
+      "line": 136,
+      "name": "TestGenerator",
+      "value": 1099
+     }
+    ],
+    "god_structs": [
+     {
+      "file": "ctest/src/generator.rs",
+      "line": 57,
+      "name": "TestGenerator",
+      "value": 22
+     }
+    ],
+    "huge_matches": [
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 4649,
+      "name": "test_linux",
+      "value": 62
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 2694,
+      "name": "test_freebsd",
+      "value": 54
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 5038,
+      "name": "test_linux",
+      "value": 39
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 4890,
+      "name": "test_linux",
+      "value": 38
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 3060,
+      "name": "test_freebsd",
+      "value": 35
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 6041,
+      "name": "test_qurt",
+      "value": 30
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 4348,
+      "name": "test_linux",
+      "value": 29
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 2225,
+      "name": "test_android",
+      "value": 26
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 71,
+      "name": "do_ctest",
+      "value": 21
+     }
+    ],
+    "undocumented_unsafe": [
+     {
+      "file": "src/fuchsia/mod.rs",
+      "line": 3345,
+      "name": "__CMSG_LEN",
+      "value": 1
+     },
+     {
+      "file": "src/fuchsia/mod.rs",
+      "line": 3350,
+      "name": "__CMSG_NEXT",
+      "value": 1
+     },
+     {
+      "file": "src/fuchsia/mod.rs",
+      "line": 3354,
+      "name": "__MHDR_END",
+      "value": 1
+     },
+     {
+      "file": "src/new/glibc/sysdeps/unix/linux/bits/types/siginfo_t.rs",
+      "line": 141,
+      "name": "si_pid",
+      "value": 1
+     },
+     {
+      "file": "src/new/glibc/sysdeps/unix/linux/bits/types/siginfo_t.rs",
+      "line": 146,
+      "name": "si_uid",
+      "value": 1
+     },
+     {
+      "file": "src/new/glibc/sysdeps/unix/linux/bits/types/siginfo_t.rs",
+      "line": 151,
+      "name": "si_timerid",
+      "value": 1
+     },
+     {
+      "file": "src/new/glibc/sysdeps/unix/linux/bits/types/siginfo_t.rs",
+      "line": 156,
+      "name": "si_overrun",
+      "value": 1
+     },
+     {
+      "file": "src/new/glibc/sysdeps/unix/linux/bits/types/siginfo_t.rs",
+      "line": 161,
+      "name": "si_status",
+      "value": 1
+     },
+     {
+      "file": "src/new/glibc/sysdeps/unix/linux/bits/types/siginfo_t.rs",
+      "line": 166,
+      "name": "si_utime",
+      "value": 1
+     },
+     {
+      "file": "src/new/glibc/sysdeps/unix/linux/bits/types/siginfo_t.rs",
+      "line": 171,
+      "name": "si_stime",
+      "value": 1
+     },
+     {
+      "file": "src/new/glibc/sysdeps/unix/linux/bits/types/siginfo_t.rs",
+      "line": 176,
+      "name": "si_value",
+      "value": 1
+     },
+     {
+      "file": "src/new/glibc/sysdeps/unix/linux/bits/types/siginfo_t.rs",
+      "line": 181,
+      "name": "si_int",
+      "value": 1
+     },
+     {
+      "file": "src/new/glibc/sysdeps/unix/linux/bits/types/siginfo_t.rs",
+      "line": 186,
+      "name": "si_ptr",
+      "value": 1
+     },
+     {
+      "file": "src/new/glibc/sysdeps/unix/linux/bits/types/siginfo_t.rs",
+      "line": 191,
+      "name": "si_addr",
+      "value": 1
+     },
+     {
+      "file": "src/new/glibc/sysdeps/unix/linux/bits/types/siginfo_t.rs",
+      "line": 197,
+      "name": "si_trapno",
+      "value": 1
+     }
+    ],
+    "unwrap_files": [
+     {
+      "file": "libc-test/build/main.rs",
+      "count": 45
+     },
+     {
+      "file": "libc-test/build/semver.rs",
+      "count": 14
+     },
+     {
+      "file": "libc-test/build/target.rs",
+      "count": 10
+     },
+     {
+      "file": "ctest/src/translator.rs",
+      "count": 5
+     },
+     {
+      "file": "ci/runtest-android.rs",
+      "count": 4
+     },
+     {
+      "file": "ctest/src/runner.rs",
+      "count": 3
+     },
+     {
+      "file": "ctest/src/cdecl.rs",
+      "count": 1
+     },
+     {
+      "file": "ctest/src/template.rs",
+      "count": 1
+     },
+     {
+      "file": "ctest/src/tests.rs",
+      "count": 1
+     },
+     {
+      "file": "src/types.rs",
+      "count": 1
+     }
+    ],
+    "clone_files": [
+     {
+      "file": "ctest/src/template.rs",
+      "count": 17
+     },
+     {
+      "file": "ctest/src/ffi_items.rs",
+      "count": 9
+     },
+     {
+      "file": "ctest/src/generator.rs",
+      "count": 1
+     },
+     {
+      "file": "ctest/src/lib.rs",
+      "count": 1
+     },
+     {
+      "file": "ctest/src/translator.rs",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 1.3
+  },
+  "complexity": {
+   "status": "ok",
+   "metrics": {
+    "files": 490,
+    "sloc": 141205,
+    "ploc": 120320,
+    "lloc": 1879,
+    "cloc": 8764,
+    "functions": 916,
+    "cyclomatic_mean": 5.04,
+    "cyclomatic_p90": 8.0,
+    "cyclomatic_p99": 76.1,
+    "cyclomatic_max": 487.0,
+    "cognitive_mean": 1.5,
+    "cognitive_p90": 3.0,
+    "cognitive_p99": 22.85,
+    "cognitive_max": 145.0,
+    "fns_cognitive_over": 20,
+    "fns_cyclomatic_over": 63,
+    "fns_cognitive_over_pct": 2.18,
+    "fns_many_args": 0,
+    "mi_mean": 42.1,
+    "files_low_mi": 125,
+    "halstead_bugs": 50.7,
+    "halstead_effort_p90": 4421.2
+   },
+   "top": {
+    "cognitive": [
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 3889,
+      "name": "test_linux",
+      "cognitive": 145.0,
+      "cyclomatic": 487.0,
+      "sloc": 1330.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 4458,
+      "name": "<anonymous>",
+      "cognitive": 38.0,
+      "cyclomatic": 147.0,
+      "sloc": 408.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 1246,
+      "name": "test_netbsd",
+      "cognitive": 36.0,
+      "cyclomatic": 102.0,
+      "sloc": 311.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 5985,
+      "name": "test_qurt",
+      "cognitive": 34.0,
+      "cyclomatic": 109.0,
+      "sloc": 232.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 4314,
+      "name": "<anonymous>",
+      "cognitive": 29.0,
+      "cyclomatic": 64.0,
+      "sloc": 143.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 1558,
+      "name": "test_dragonflybsd",
+      "cognitive": 27.0,
+      "cyclomatic": 79.0,
+      "sloc": 312.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 6039,
+      "name": "<anonymous>",
+      "cognitive": 27.0,
+      "cyclomatic": 71.0,
+      "sloc": 102.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 2493,
+      "name": "test_freebsd",
+      "cognitive": 26.0,
+      "cyclomatic": 169.0,
+      "sloc": 660.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 17,
+      "name": "do_cc",
+      "cognitive": 26.0,
+      "cyclomatic": 40.0,
+      "sloc": 52.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 3154,
+      "name": "test_emscripten",
+      "cognitive": 23.0,
+      "cyclomatic": 67.0,
+      "sloc": 267.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 951,
+      "name": "test_solarish",
+      "cognitive": 22.0,
+      "cyclomatic": 82.0,
+      "sloc": 294.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 5222,
+      "name": "test_linux_like_apis",
+      "cognitive": 21.0,
+      "cyclomatic": 62.0,
+      "sloc": 140.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 1983,
+      "name": "test_android",
+      "cognitive": 20.0,
+      "cyclomatic": 104.0,
+      "sloc": 509.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 763,
+      "name": "test_windows",
+      "cognitive": 20.0,
+      "cyclomatic": 65.0,
+      "sloc": 134.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "libc-test/build/main.rs",
+      "line": 3422,
+      "name": "test_neutrino",
+      "cognitive": 19.0,
+      "cyclomatic": 54.0,
+      "sloc": 273.0,
+      "nargs": 1.0
+     }
+    ],
+    "low_mi_files": [
+     {
+      "file": "src/macros.rs",
+      "sloc": 1599.0,
+      "cyclomatic": 78.0,
+      "cognitive": 2.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/teeos/mod.rs",
+      "sloc": 1348.0,
+      "cyclomatic": 5.0,
+      "cognitive": 1.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/fuchsia/mod.rs",
+      "sloc": 4244.0,
+      "cyclomatic": 23.0,
+      "cognitive": 0.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/unix/mod.rs",
+      "sloc": 2607.0,
+      "cyclomatic": 63.0,
+      "cognitive": 0.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/unix/linux_like/mod.rs",
+      "sloc": 2371.0,
+      "cyclomatic": 50.0,
+      "cognitive": 0.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/unix/linux_like/linux_l4re_shared.rs",
+      "sloc": 1985.0,
+      "cyclomatic": 19.0,
+      "cognitive": 2.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/unix/linux_like/emscripten/mod.rs",
+      "sloc": 1581.0,
+      "cyclomatic": 4.0,
+      "cognitive": 0.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/unix/linux_like/linux/mod.rs",
+      "sloc": 3839.0,
+      "cyclomatic": 12.0,
+      "cognitive": 0.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/unix/linux_like/linux/gnu/mod.rs",
+      "sloc": 1250.0,
+      "cyclomatic": 10.0,
+      "cognitive": 0.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/unix/linux_like/android/mod.rs",
+      "sloc": 3990.0,
+      "cyclomatic": 18.0,
+      "cognitive": 0.0,
+      "mi": 0.0
+     }
+    ]
+   },
+   "seconds": 0.6
+  },
+  "history": {
+   "status": "ok",
+   "metrics": {
+    "days": 365,
+    "commits": 564,
+    "files_changed": 372,
+    "churn_p90": 11.0,
+    "hotspot_files": 6,
+    "top10_score_share": 0.994,
+    "hidden_coupling_pairs": 6
+   },
+   "top": {
+    "hotspots": [
+     {
+      "file": "libc-test/build/main.rs",
+      "churn": 60,
+      "complexity": 557.0,
+      "score": 33420.0
+     },
+     {
+      "file": "ctest/src/generator.rs",
+      "churn": 8,
+      "complexity": 75.0,
+      "score": 600.0
+     },
+     {
+      "file": "src/unix/nto/mod.rs",
+      "churn": 26,
+      "complexity": 22.0,
+      "score": 572.0
+     },
+     {
+      "file": "ctest/src/translator.rs",
+      "churn": 3,
+      "complexity": 35.0,
+      "score": 105.0
+     },
+     {
+      "file": "src/vxworks/mod.rs",
+      "churn": 18,
+      "complexity": 4.0,
+      "score": 72.0
+     },
+     {
+      "file": "src/macros.rs",
+      "churn": 30,
+      "complexity": 2.0,
+      "score": 60.0
+     },
+     {
+      "file": "src/unix/linux_like/linux_l4re_shared.rs",
+      "churn": 28,
+      "complexity": 2.0,
+      "score": 56.0
+     },
+     {
+      "file": "libc-test/build/target.rs",
+      "churn": 3,
+      "complexity": 16.0,
+      "score": 48.0
+     },
+     {
+      "file": "ctest/src/template.rs",
+      "churn": 1,
+      "complexity": 41.0,
+      "score": 41.0
+     },
+     {
+      "file": "src/unix/linux_like/linux/musl/mod.rs",
+      "churn": 20,
+      "complexity": 2.0,
+      "score": 40.0
+     },
+     {
+      "file": "ctest/templates/test.rs",
+      "churn": 1,
+      "complexity": 36.0,
+      "score": 36.0
+     },
+     {
+      "file": "ctest/src/runner.rs",
+      "churn": 5,
+      "complexity": 6.0,
+      "score": 30.0
+     },
+     {
+      "file": "libc-test/build/semver.rs",
+      "churn": 3,
+      "complexity": 9.0,
+      "score": 27.0
+     },
+     {
+      "file": "ctest/src/ffi_items.rs",
+      "churn": 2,
+      "complexity": 13.0,
+      "score": 26.0
+     },
+     {
+      "file": "ctest/src/cdecl.rs",
+      "churn": 1,
+      "complexity": 19.0,
+      "score": 19.0
+     }
+    ],
+    "coupling": [
+     {
+      "a": "src/unix/hurd/mod.rs",
+      "b": "src/vxworks/mod.rs",
+      "together": 12,
+      "confidence": 0.67
+     },
+     {
+      "a": "src/fuchsia/mod.rs",
+      "b": "src/vxworks/mod.rs",
+      "together": 11,
+      "confidence": 0.61
+     },
+     {
+      "a": "src/new/linux_uapi/linux/mod.rs",
+      "b": "src/unix/linux_like/linux/mod.rs",
+      "together": 10,
+      "confidence": 0.71
+     },
+     {
+      "a": "src/fuchsia/mod.rs",
+      "b": "src/solid/mod.rs",
+      "together": 5,
+      "confidence": 0.62
+     },
+     {
+      "a": "src/solid/mod.rs",
+      "b": "src/unix/mod.rs",
+      "together": 5,
+      "confidence": 0.62
+     },
+     {
+      "a": "src/solid/mod.rs",
+      "b": "src/vxworks/mod.rs",
+      "together": 5,
+      "confidence": 0.62
+     }
+    ]
+   },
+   "seconds": 0.1
+  },
+  "depgraph": {
+   "status": "ok",
+   "metrics": {
+    "workspace_crates": 4,
+    "internal_edges": 2,
+    "max_fan_out": 1,
+    "max_fan_in": 1,
+    "crate_cycles": 0,
+    "total_deps": 48,
+    "dep_edges": 91
+   },
+   "top": {
+    "fan_out": [
+     {
+      "crate": "ctest-test",
+      "fan_out": 1
+     },
+     {
+      "crate": "libc-test",
+      "fan_out": 1
+     }
+    ],
+    "fan_in": [
+     {
+      "crate": "ctest",
+      "fan_in": 1
+     },
+     {
+      "crate": "libc",
+      "fan_in": 1
+     }
+    ],
+    "cycles": []
+   },
+   "seconds": 0.3
+  },
+  "unused_deps": {
+   "status": "ok",
+   "metrics": {
+    "unused": 0,
+    "machete_unused": 0,
+    "udeps_unused": 0,
+    "udeps_unused_normal": 0
+   },
+   "top": {
+    "machete": [],
+    "udeps": []
+   },
+   "seconds": 2.0
+  },
+  "clippy": {
+   "status": "ok",
+   "metrics": {
+    "warnings": 844,
+    "distinct_lints": 25,
+    "too_many_arguments": 0,
+    "type_complexity": 0,
+    "too_many_lines": 2,
+    "cognitive_complexity": 2,
+    "group_default": 8,
+    "group_pedantic": 812,
+    "group_restriction": 2,
+    "group_style": 22,
+    "build_errors": 0,
+    "source_allows": 12,
+    "strip_allows": true
+   },
+   "top": {
+    "lints": [
+     {
+      "lint": "unreadable_literal",
+      "count": 573,
+      "group": "pedantic"
+     },
+     {
+      "lint": "used_underscore_items",
+      "count": 121,
+      "group": "pedantic"
+     },
+     {
+      "lint": "must_use_candidate",
+      "count": 25,
+      "group": "pedantic"
+     },
+     {
+      "lint": "missing_safety_doc",
+      "count": 21,
+      "group": "style"
+     },
+     {
+      "lint": "used_underscore_binding",
+      "count": 21,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_possible_truncation",
+      "count": 14,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_possible_wrap",
+      "count": 14,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_sign_loss",
+      "count": 9,
+      "group": "pedantic"
+     },
+     {
+      "lint": "pub_underscore_fields",
+      "count": 8,
+      "group": "pedantic"
+     },
+     {
+      "lint": "doc_markdown",
+      "count": 6,
+      "group": "pedantic"
+     },
+     {
+      "lint": "semicolon_if_nothing_returned",
+      "count": 6,
+      "group": "pedantic"
+     },
+     {
+      "lint": "decimal_bitwise_operands",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "unnecessary_cast",
+      "count": 4,
+      "group": "default"
+     },
+     {
+      "lint": "identity_op",
+      "count": 3,
+      "group": "default"
+     },
+     {
+      "lint": "cognitive_complexity",
+      "count": 2,
+      "group": "restriction"
+     },
+     {
+      "lint": "too_many_lines",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "struct_field_names",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "ptr_offset_by_literal",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "match_same_arms",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "unneeded_wildcard_pattern",
+      "count": 1,
+      "group": "default"
+     }
+    ],
+    "too_many_lines": [
+     {
+      "file": "build.rs",
+      "line": 153,
+      "message": "this function has too many lines (177/80)"
+     },
+     {
+      "file": "build.rs",
+      "line": 468,
+      "message": "this function has too many lines (82/80)"
+     }
+    ],
+    "cognitive_complexity": [
+     {
+      "file": "build.rs",
+      "line": 153,
+      "message": "the function has a cognitive complexity of (43/15)"
+     },
+     {
+      "file": "build.rs",
+      "line": 468,
+      "message": "the function has a cognitive complexity of (26/15)"
+     }
+    ],
+    "source_allows": [
+     {
+      "lint": "identity_op",
+      "count": 1
+     },
+     {
+      "lint": "missing_safety_doc",
+      "count": 1
+     },
+     {
+      "lint": "non_minimal_cfg",
+      "count": 1
+     },
+     {
+      "lint": "unnecessary_cast",
+      "count": 1
+     },
+     {
+      "lint": "manual_non_exhaustive",
+      "count": 1
+     },
+     {
+      "lint": "unneeded_wildcard_pattern",
+      "count": 1
+     },
+     {
+      "lint": "eq_op",
+      "count": 1
+     },
+     {
+      "lint": "module_inception",
+      "count": 1
+     },
+     {
+      "lint": "match_like_matches_macro",
+      "count": 1
+     },
+     {
+      "lint": "wildcard_in_or_patterns",
+      "count": 1
+     },
+     {
+      "lint": "style",
+      "count": 1
+     },
+     {
+      "lint": "correctness",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 3.0
+  },
+  "modules": {
+   "status": "ok",
+   "metrics": {
+    "modules": 82,
+    "items": 1390,
+    "module_edges": 156,
+    "cycles": 3,
+    "modules_in_cycles": 10,
+    "largest_cycle": 4,
+    "max_fan_out": 7,
+    "max_fan_in": 48,
+    "reach_in_edges": 2563,
+    "crates_analyzed": 1
+   },
+   "top": {
+    "cycles": [
+     {
+      "crate": "libc",
+      "modules": [
+       "libc::types",
+       "libc::unix"
+      ],
+      "size": 2
+     },
+     {
+      "crate": "libc",
+      "modules": [
+       "libc::new::glibc::socket::sys::socket",
+       "libc::unix::linux_like::linux::gnu",
+       "libc::unix::linux_like::linux::gnu::b64::x86_64",
+       "libc::unix::linux_like::linux_l4re_shared"
+      ],
+      "size": 4
+     },
+     {
+      "crate": "libc",
+      "modules": [
+       "libc::new::linux_uapi::linux::can::bcm",
+       "libc::new::linux_uapi::linux::can::error",
+       "libc::new::linux_uapi::linux::can::j1939",
+       "libc::new::linux_uapi::linux::can::raw"
+      ],
+      "size": 4
+     }
+    ],
+    "fan_out": [
+     {
+      "crate": "libc",
+      "module": "libc::new::common::posix::pthread",
+      "fan_out": 7
+     },
+     {
+      "crate": "libc",
+      "module": "libc::new::linux_uapi::linux::can::bcm",
+      "fan_out": 6
+     },
+     {
+      "crate": "libc",
+      "module": "libc::new::linux_uapi::linux::can::error",
+      "fan_out": 6
+     },
+     {
+      "crate": "libc",
+      "module": "libc::new::linux_uapi::linux::can::j1939",
+      "fan_out": 6
+     },
+     {
+      "crate": "libc",
+      "module": "libc::new::linux_uapi::linux::can::raw",
+      "fan_out": 6
+     }
+    ],
+    "reach_in": [
+     {
+      "crate": "libc",
+      "from": "libc",
+      "to": "libc::new::common::linux_like::pthread::pthread_getaffinity_np",
+      "vis": "pub unsafe"
+     },
+     {
+      "crate": "libc",
+      "from": "libc",
+      "to": "libc::new::common::linux_like::pthread::pthread_getattr_np",
+      "vis": "pub unsafe"
+     },
+     {
+      "crate": "libc",
+      "from": "libc",
+      "to": "libc::new::common::linux_like::pthread::pthread_getname_np",
+      "vis": "pub unsafe"
+     },
+     {
+      "crate": "libc",
+      "from": "libc",
+      "to": "libc::new::common::linux_like::pthread::pthread_gettid_np",
+      "vis": "pub unsafe"
+     },
+     {
+      "crate": "libc",
+      "from": "libc",
+      "to": "libc::new::common::linux_like::pthread::pthread_setaffinity_np",
+      "vis": "pub unsafe"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 25.3
+  },
+  "llvm_lines": {
+   "status": "ok",
+   "metrics": {
+    "llvm_lines": 967,
+    "copies": 75,
+    "functions": 68,
+    "copies_per_fn": 1.1,
+    "max_copies": 3,
+    "own_lines": 641,
+    "own_copies": 52,
+    "own_max_copies": 3
+   },
+   "top": {
+    "by_copies": [
+     {
+      "crate": "libc",
+      "lines": 72,
+      "copies": 3,
+      "fn": "<core::mem::maybe_uninit::MaybeUninit>::zeroed"
+     },
+     {
+      "crate": "libc",
+      "lines": 8,
+      "copies": 3,
+      "fn": "<libc::types::Padding as core::default::Default>::default"
+     },
+     {
+      "crate": "libc",
+      "lines": 3,
+      "copies": 3,
+      "fn": "core::ptr::null_mut"
+     },
+     {
+      "crate": "libc",
+      "lines": 54,
+      "copies": 2,
+      "fn": "core::mem::zeroed"
+     },
+     {
+      "crate": "libc",
+      "lines": 80,
+      "copies": 1,
+      "fn": "<[u8; 16usize] as core::default::Default>::default"
+     }
+    ],
+    "own_by_copies": [
+     {
+      "crate": "libc",
+      "lines": 8,
+      "copies": 3,
+      "fn": "<libc::types::Padding as core::default::Default>::default"
+     },
+     {
+      "crate": "libc",
+      "lines": 56,
+      "copies": 1,
+      "fn": "<libc::unix::rusage as core::default::Default>::default"
+     },
+     {
+      "crate": "libc",
+      "lines": 43,
+      "copies": 1,
+      "fn": "<libc::new::linux_uapi::linux::mmc::ioctl::mmc_ioc_cmd as core::default::Default>::default"
+     },
+     {
+      "crate": "libc",
+      "lines": 40,
+      "copies": 1,
+      "fn": "<libc::new::glibc::sysdeps::unix::linux::bits::statvfs::statvfs as core::default::Default>::default"
+     },
+     {
+      "crate": "libc",
+      "lines": 40,
+      "copies": 1,
+      "fn": "<libc::new::glibc::sysdeps::unix::linux::bits::statvfs::statvfs64 as core::default::Default>::default"
+     },
+     {
+      "crate": "libc",
+      "lines": 34,
+      "copies": 1,
+      "fn": "libc::unix::linux_like::_IOC"
+     },
+     {
+      "crate": "libc",
+      "lines": 22,
+      "copies": 1,
+      "fn": "<libc::new::linux_uapi::linux::can::can_frame as core::default::Default>::default"
+     },
+     {
+      "crate": "libc",
+      "lines": 22,
+      "copies": 1,
+      "fn": "libc::unix::linux_like::CMSG_ALIGN"
+     },
+     {
+      "crate": "libc",
+      "lines": 19,
+      "copies": 1,
+      "fn": "<libc::new::linux_uapi::linux::can::canfd_frame as core::default::Default>::default"
+     },
+     {
+      "crate": "libc",
+      "lines": 19,
+      "copies": 1,
+      "fn": "<libc::new::linux_uapi::linux::can::canxl_frame as core::default::Default>::default"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 1.8
+  },
+  "geiger": {
+   "status": "ok",
+   "metrics": {
+    "own_unsafe": 96,
+    "deps_unsafe": 0,
+    "packages": 1,
+    "forbid_unsafe": 0
+   },
+   "top": {
+    "own": [
+     {
+      "crate": "libc",
+      "unsafe_used": 96
+     }
+    ],
+    "deps": [],
+    "failures": []
+   },
+   "seconds": 3.3
+  }
+ },
+ "commit": "32b76e9287f025284c9d124c395ec0ef1dcc6182",
+ "commit_date": "2026-12-09T10:10:25+00:00",
+ "workspace": ".",
+ "analyzed_crates": [
+  "libc"
+ ],
+ "duration_s": 40.5,
+ "summary": {
+  "kloc": 141.2,
+  "clippy_per_kloc": 5.98,
+  "pedantic_per_kloc": 5.75,
+  "allows_per_kloc": 0.08,
+  "too_many_arguments": 0,
+  "type_complexity": 0,
+  "too_many_lines": 2,
+  "cognitive_complexity": 2,
+  "cognitive_p90": 3.0,
+  "cyclomatic_p90": 8.0,
+  "cognitive_max": 145.0,
+  "fns_cognitive_over_pct": 2.18,
+  "mi_mean": 42.1,
+  "files_low_mi": 125,
+  "max_nesting": 3,
+  "llvm_lines_per_kloc": 6.85,
+  "copies_per_fn": 1.1,
+  "own_max_copies": 3,
+  "module_cycles": 3,
+  "modules_in_cycles": 10,
+  "reach_in_per_kloc": 18.15,
+  "workspace_crates": 4,
+  "total_deps": 48,
+  "unused_deps": 0,
+  "clone_per_kloc": 0.21,
+  "unwrap_per_kloc": 0.6,
+  "shared_mut_per_kloc": 0.0,
+  "huge_matches": 9,
+  "deep_if_let": 0,
+  "god_structs": 1,
+  "big_impls": 1,
+  "pub_item_ratio": 0.989,
+  "lifetime_soup": 0,
+  "undocumented_unsafe": 66,
+  "geiger_own_unsafe": 96,
+  "geiger_deps_unsafe": 0,
+  "hotspot_files": 6,
+  "hidden_coupling": 6,
+  "commits_1y": 564
+ },
+ "tools": {
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "clippy": "clippy 0.1.100 (20ddd01716 2026-11-25)",
+  "nightly": "rustc 1.102.0-nightly (0d885462f 2026-12-07)",
+  "rust-code-analysis": "rust-code-analysis-cli 0.0.25"
+ }
+}

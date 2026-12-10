@@ -1,0 +1,936 @@
+{
+ "schema": 1,
+ "repo": "RustCrypto/utils",
+ "url": "https://github.com/RustCrypto/utils",
+ "rank": 15,
+ "crates": [
+  "cpufeatures",
+  "block-buffer"
+ ],
+ "ran_at": "2026-12-10T04:53:31Z",
+ "runner": "local",
+ "checks": {
+  "smells": {
+   "status": "ok",
+   "metrics": {
+    "arc_mutex": 0,
+    "arc_rwlock": 0,
+    "big_impls": 0,
+    "clone_calls": 23,
+    "code_lines": 11573,
+    "deep_if_let": 0,
+    "deep_nesting_fns": 2,
+    "expect_calls": 29,
+    "fields": 135,
+    "files": 84,
+    "god_structs": 0,
+    "huge_matches": 1,
+    "impls": 258,
+    "items": 631,
+    "lifetime_soup_types": 0,
+    "matches": 26,
+    "max_if_let_depth": 2,
+    "max_impl_lines": 488,
+    "max_match_arms": 23,
+    "max_nesting": 6,
+    "max_struct_fields": 7,
+    "max_type_lifetimes": 2,
+    "pub_fields": 82,
+    "pub_items": 451,
+    "rc_refcell": 0,
+    "structs": 70,
+    "unsafe_blocks": 91,
+    "unsafe_blocks_undocumented": 49,
+    "unsafe_fns": 17,
+    "unsafe_fns_undocumented": 9,
+    "unsafe_impls": 0,
+    "unwrap_calls": 25,
+    "shared_mut": 0,
+    "pub_item_ratio": 0.715,
+    "pub_field_ratio": 0.607,
+    "parse_errors": 0
+   },
+   "top": {
+    "deep_nesting": [
+     {
+      "file": "zeroize_derive/src/lib.rs",
+      "line": 233,
+      "name": "parse_meta",
+      "value": 6
+     },
+     {
+      "file": "zeroize_derive/src/lib.rs",
+      "line": 394,
+      "name": "attr_skip",
+      "value": 6
+     }
+    ],
+    "huge_matches": [
+     {
+      "file": "wycheproof2blb/src/main.rs",
+      "line": 52,
+      "name": "main",
+      "value": 23
+     }
+    ],
+    "undocumented_unsafe": [
+     {
+      "file": "block-buffer/src/lib.rs",
+      "line": 195,
+      "name": "digest_blocks",
+      "value": 1
+     },
+     {
+      "file": "block-buffer/src/lib.rs",
+      "line": 307,
+      "name": "set_data_unchecked",
+      "value": 1
+     },
+     {
+      "file": "block-buffer/src/lib.rs",
+      "line": 355,
+      "name": "deserialize",
+      "value": 1
+     },
+     {
+      "file": "cmov/checkct/driver/src/rng.rs",
+      "line": 11,
+      "name": "__checkct_private_rand",
+      "value": 1
+     },
+     {
+      "file": "cmov/checkct/driver/src/rng.rs",
+      "line": 17,
+      "name": "__checkct_public_rand",
+      "value": 1
+     },
+     {
+      "file": "cmov/src/backends/soft.rs",
+      "line": 150,
+      "name": "masknz32",
+      "value": 1
+     },
+     {
+      "file": "cmov/src/backends/soft.rs",
+      "line": 166,
+      "name": "masknz32",
+      "value": 1
+     },
+     {
+      "file": "cmov/src/backends/soft.rs",
+      "line": 188,
+      "name": "masknz64",
+      "value": 1
+     },
+     {
+      "file": "cmov/src/slice.rs",
+      "line": 321,
+      "name": "cast_slice",
+      "value": 1
+     },
+     {
+      "file": "cmov/src/slice.rs",
+      "line": 341,
+      "name": "cast_slice_mut",
+      "value": 1
+     },
+     {
+      "file": "cpufeatures/src/loongarch64.rs",
+      "line": 49,
+      "name": "getauxval_hwcap",
+      "value": 1
+     },
+     {
+      "file": "ctutils/checkct/driver/src/rng.rs",
+      "line": 11,
+      "name": "__checkct_private_rand",
+      "value": 1
+     },
+     {
+      "file": "ctutils/checkct/driver/src/rng.rs",
+      "line": 17,
+      "name": "__checkct_public_rand",
+      "value": 1
+     },
+     {
+      "file": "dit/src/lib.rs",
+      "line": 49,
+      "name": "enable",
+      "value": 1
+     },
+     {
+      "file": "dit/src/lib.rs",
+      "line": 64,
+      "name": "is_enabled",
+      "value": 1
+     }
+    ],
+    "unwrap_files": [
+     {
+      "file": "dbl/src/lib.rs",
+      "count": 12
+     },
+     {
+      "file": "wycheproof2blb/src/main.rs",
+      "count": 10
+     },
+     {
+      "file": "zlint/src/lib.rs",
+      "count": 9
+     },
+     {
+      "file": "sponge-cursor/src/lib.rs",
+      "count": 5
+     },
+     {
+      "file": "block-buffer/src/lib.rs",
+      "count": 3
+     },
+     {
+      "file": "sponge-cursor/src/u64_le_utils.rs",
+      "count": 3
+     },
+     {
+      "file": "blobby/src/encode.rs",
+      "count": 1
+     },
+     {
+      "file": "block-buffer/src/sealed.rs",
+      "count": 1
+     },
+     {
+      "file": "block-padding/src/lib.rs",
+      "count": 1
+     },
+     {
+      "file": "ctutils/checkct/driver/src/driver/composition.rs",
+      "count": 1
+     }
+    ],
+    "clone_files": [
+     {
+      "file": "zeroize_derive/src/lib.rs",
+      "count": 5
+     },
+     {
+      "file": "block-buffer/src/read.rs",
+      "count": 3
+     },
+     {
+      "file": "ctutils/src/ct_option.rs",
+      "count": 2
+     },
+     {
+      "file": "ctutils/src/traits/ct_select.rs",
+      "count": 2
+     },
+     {
+      "file": "digest-io-async/src/reader.rs",
+      "count": 2
+     },
+     {
+      "file": "digest-io-async/src/writer.rs",
+      "count": 2
+     },
+     {
+      "file": "digest-io/src/reader.rs",
+      "count": 2
+     },
+     {
+      "file": "digest-io/src/writer.rs",
+      "count": 2
+     },
+     {
+      "file": "inout/src/inout.rs",
+      "count": 1
+     },
+     {
+      "file": "zeroize/src/lib.rs",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 0.1
+  },
+  "complexity": {
+   "status": "ok",
+   "metrics": {
+    "files": 84,
+    "sloc": 15872,
+    "ploc": 11559,
+    "lloc": 2107,
+    "cloc": 2613,
+    "functions": 787,
+    "cyclomatic_mean": 1.6,
+    "cyclomatic_p90": 3.0,
+    "cyclomatic_p99": 13.0,
+    "cyclomatic_max": 26.0,
+    "cognitive_mean": 0.57,
+    "cognitive_p90": 2.0,
+    "cognitive_p99": 11.0,
+    "cognitive_max": 27.0,
+    "fns_cognitive_over": 4,
+    "fns_cyclomatic_over": 10,
+    "fns_cognitive_over_pct": 0.51,
+    "fns_many_args": 0,
+    "mi_mean": 29.06,
+    "files_low_mi": 24,
+    "halstead_bugs": 39.4,
+    "halstead_effort_p90": 6013.35
+   },
+   "top": {
+    "cognitive": [
+     {
+      "file": "zeroize_derive/src/lib.rs",
+      "line": 233,
+      "name": "parse_meta",
+      "cognitive": 27.0,
+      "cyclomatic": 18.0,
+      "sloc": 85.0,
+      "nargs": 4.0
+     },
+     {
+      "file": "zeroize_derive/src/lib.rs",
+      "line": 167,
+      "name": "parse",
+      "cognitive": 26.0,
+      "cyclomatic": 13.0,
+      "sloc": 44.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "zeroize_derive/src/lib.rs",
+      "line": 394,
+      "name": "attr_skip",
+      "cognitive": 21.0,
+      "cyclomatic": 9.0,
+      "sloc": 21.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "blobby/src/decode.rs",
+      "line": 82,
+      "name": "parse_into_array",
+      "cognitive": 17.0,
+      "cyclomatic": 11.0,
+      "sloc": 53.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "zlint/src/lib.rs",
+      "line": 49,
+      "name": "deserialize",
+      "cognitive": 15.0,
+      "cyclomatic": 19.0,
+      "sloc": 53.0,
+      "nargs": 5.0
+     },
+     {
+      "file": "zlint/src/lib.rs",
+      "line": 62,
+      "name": "visit_map",
+      "cognitive": 15.0,
+      "cyclomatic": 15.0,
+      "sloc": 36.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "zeroize_derive/src/lib.rs",
+      "line": 148,
+      "name": "visit_path",
+      "cognitive": 12.0,
+      "cyclomatic": 7.0,
+      "sloc": 15.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "zeroize_derive/src/lib.rs",
+      "line": 328,
+      "name": "generate_fields",
+      "cognitive": 11.0,
+      "cyclomatic": 13.0,
+      "sloc": 65.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "blobby/src/decode.rs",
+      "line": 142,
+      "name": "parse_into_vec",
+      "cognitive": 11.0,
+      "cyclomatic": 7.0,
+      "sloc": 46.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "wycheproof2blb/src/mac.rs",
+      "line": 38,
+      "name": "generator",
+      "cognitive": 10.0,
+      "cyclomatic": 6.0,
+      "sloc": 30.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "wycheproof2blb/src/aead.rs",
+      "line": 60,
+      "name": "generator",
+      "cognitive": 10.0,
+      "cyclomatic": 6.0,
+      "sloc": 33.0,
+      "nargs": 4.0
+     },
+     {
+      "file": "wycheproof2blb/src/hkdf.rs",
+      "line": 40,
+      "name": "generator",
+      "cognitive": 9.0,
+      "cyclomatic": 5.0,
+      "sloc": 31.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "blobby/src/bin/encode.rs",
+      "line": 10,
+      "name": "main",
+      "cognitive": 7.0,
+      "cyclomatic": 20.0,
+      "sloc": 65.0,
+      "nargs": 4.0
+     },
+     {
+      "file": "blobby/src/encode.rs",
+      "line": 45,
+      "name": "encode_blobs",
+      "cognitive": 7.0,
+      "cyclomatic": 13.0,
+      "sloc": 62.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "inout/src/reserved.rs",
+      "line": 168,
+      "name": "into_padded_blocks",
+      "cognitive": 7.0,
+      "cyclomatic": 8.0,
+      "sloc": 44.0,
+      "nargs": 1.0
+     }
+    ],
+    "low_mi_files": [
+     {
+      "file": "zeroize_derive/src/lib.rs",
+      "sloc": 870.0,
+      "cyclomatic": 125.0,
+      "cognitive": 105.0,
+      "mi": 0.0
+     },
+     {
+      "file": "ctutils/src/ct_option.rs",
+      "sloc": 916.0,
+      "cyclomatic": 111.0,
+      "cognitive": 7.0,
+      "mi": 0.0
+     },
+     {
+      "file": "ctutils/src/choice.rs",
+      "sloc": 1017.0,
+      "cyclomatic": 152.0,
+      "cognitive": 3.0,
+      "mi": 0.0
+     },
+     {
+      "file": "zeroize/src/lib.rs",
+      "sloc": 827.0,
+      "cyclomatic": 135.0,
+      "cognitive": 3.0,
+      "mi": 0.0
+     },
+     {
+      "file": "cmov/src/slice.rs",
+      "sloc": 547.0,
+      "cyclomatic": 42.0,
+      "cognitive": 8.0,
+      "mi": 5.4
+     },
+     {
+      "file": "block-buffer/src/lib.rs",
+      "sloc": 453.0,
+      "cyclomatic": 62.0,
+      "cognitive": 8.0,
+      "mi": 5.5
+     },
+     {
+      "file": "block-padding/src/lib.rs",
+      "sloc": 415.0,
+      "cyclomatic": 67.0,
+      "cognitive": 20.0,
+      "mi": 6.3
+     },
+     {
+      "file": "cpufeatures/src/aarch64.rs",
+      "sloc": 599.0,
+      "cyclomatic": 20.0,
+      "cognitive": 4.0,
+      "mi": 6.5
+     },
+     {
+      "file": "ctutils/src/primitives.rs",
+      "sloc": 446.0,
+      "cyclomatic": 22.0,
+      "cognitive": 7.0,
+      "mi": 10.6
+     },
+     {
+      "file": "ctutils/src/traits/ct_eq.rs",
+      "sloc": 327.0,
+      "cyclomatic": 54.0,
+      "cognitive": 1.0,
+      "mi": 11.1
+     }
+    ]
+   },
+   "seconds": 0.2
+  },
+  "history": {
+   "status": "ok",
+   "metrics": {
+    "days": 365,
+    "commits": 172,
+    "files_changed": 86,
+    "churn_p90": 14.5,
+    "hotspot_files": 0,
+    "top10_score_share": 0.732,
+    "hidden_coupling_pairs": 5
+   },
+   "top": {
+    "hotspots": [
+     {
+      "file": "zeroize_derive/src/lib.rs",
+      "churn": 3,
+      "complexity": 105.0,
+      "score": 315.0
+     },
+     {
+      "file": "cmov/src/slice.rs",
+      "churn": 14,
+      "complexity": 8.0,
+      "score": 112.0
+     },
+     {
+      "file": "ctutils/src/ct_option.rs",
+      "churn": 15,
+      "complexity": 7.0,
+      "score": 105.0
+     },
+     {
+      "file": "ctutils/src/choice.rs",
+      "churn": 32,
+      "complexity": 3.0,
+      "score": 96.0
+     },
+     {
+      "file": "blobby/src/decode.rs",
+      "churn": 2,
+      "complexity": 31.0,
+      "score": 62.0
+     },
+     {
+      "file": "inout/src/reserved.rs",
+      "churn": 6,
+      "complexity": 10.0,
+      "score": 60.0
+     },
+     {
+      "file": "cpubits/src/lib.rs",
+      "churn": 19,
+      "complexity": 3.0,
+      "score": 57.0
+     },
+     {
+      "file": "ctutils/src/primitives.rs",
+      "churn": 8,
+      "complexity": 7.0,
+      "score": 56.0
+     },
+     {
+      "file": "zeroize/src/lib.rs",
+      "churn": 15,
+      "complexity": 3.0,
+      "score": 45.0
+     },
+     {
+      "file": "zeroize/src/bulk.rs",
+      "churn": 4,
+      "complexity": 8.0,
+      "score": 32.0
+     },
+     {
+      "file": "block-buffer/src/lib.rs",
+      "churn": 4,
+      "complexity": 8.0,
+      "score": 32.0
+     },
+     {
+      "file": "ctutils/src/traits/ct_lookup.rs",
+      "churn": 8,
+      "complexity": 3.0,
+      "score": 24.0
+     },
+     {
+      "file": "block-buffer/src/read.rs",
+      "churn": 3,
+      "complexity": 8.0,
+      "score": 24.0
+     },
+     {
+      "file": "zlint/src/lib.rs",
+      "churn": 1,
+      "complexity": 21.0,
+      "score": 21.0
+     },
+     {
+      "file": "block-padding/src/lib.rs",
+      "churn": 1,
+      "complexity": 20.0,
+      "score": 20.0
+     }
+    ],
+    "coupling": [
+     {
+      "a": "ctutils/src/choice.rs",
+      "b": "ctutils/src/ct_option.rs",
+      "together": 10,
+      "confidence": 0.67
+     },
+     {
+      "a": "ctutils/src/choice.rs",
+      "b": "ctutils/src/traits/ct_gt.rs",
+      "together": 6,
+      "confidence": 0.6
+     },
+     {
+      "a": "ctutils/src/choice.rs",
+      "b": "ctutils/src/traits/ct_lt.rs",
+      "together": 6,
+      "confidence": 0.6
+     },
+     {
+      "a": "ctutils/checkct/driver/src/driver.rs",
+      "b": "ctutils/src/choice.rs",
+      "together": 5,
+      "confidence": 0.83
+     },
+     {
+      "a": "cmov/src/array.rs",
+      "b": "cmov/src/slice.rs",
+      "together": 5,
+      "confidence": 0.83
+     }
+    ]
+   },
+   "seconds": 0.0
+  },
+  "depgraph": {
+   "status": "ok",
+   "metrics": {
+    "workspace_crates": 15,
+    "internal_edges": 2,
+    "max_fan_out": 1,
+    "max_fan_in": 1,
+    "crate_cycles": 0,
+    "total_deps": 98,
+    "dep_edges": 172
+   },
+   "top": {
+    "fan_out": [
+     {
+      "crate": "ctutils",
+      "fan_out": 1
+     },
+     {
+      "crate": "wycheproof2blb",
+      "fan_out": 1
+     }
+    ],
+    "fan_in": [
+     {
+      "crate": "cmov",
+      "fan_in": 1
+     },
+     {
+      "crate": "blobby",
+      "fan_in": 1
+     }
+    ],
+    "cycles": []
+   },
+   "seconds": 0.3
+  },
+  "unused_deps": {
+   "status": "ok",
+   "metrics": {
+    "unused": 0,
+    "machete_unused": 0,
+    "udeps_unused": 0,
+    "udeps_unused_normal": 0
+   },
+   "top": {
+    "machete": [],
+    "udeps": []
+   },
+   "seconds": 2.1
+  },
+  "clippy": {
+   "status": "ok",
+   "metrics": {
+    "warnings": 31,
+    "distinct_lints": 6,
+    "too_many_arguments": 0,
+    "type_complexity": 0,
+    "too_many_lines": 0,
+    "cognitive_complexity": 0,
+    "group_pedantic": 28,
+    "group_restriction": 3,
+    "build_errors": 0,
+    "source_allows": 68,
+    "strip_allows": true
+   },
+   "top": {
+    "lints": [
+     {
+      "lint": "inline_always",
+      "count": 21,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_possible_truncation",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "undocumented_unsafe_blocks",
+      "count": 3,
+      "group": "restriction"
+     },
+     {
+      "lint": "needless_raw_string_hashes",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "default_trait_access",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "missing_panics_doc",
+      "count": 1,
+      "group": "pedantic"
+     }
+    ],
+    "source_allows": [
+     {
+      "lint": "cast_possible_truncation",
+      "count": 20
+     },
+     {
+      "lint": "arithmetic_side_effects",
+      "count": 9
+     },
+     {
+      "lint": "cast_sign_loss",
+      "count": 9
+     },
+     {
+      "lint": "undocumented_unsafe_blocks",
+      "count": 7
+     },
+     {
+      "lint": "missing_panics_doc",
+      "count": 5
+     },
+     {
+      "lint": "integer_division_remainder_used",
+      "count": 4
+     },
+     {
+      "lint": "cast_possible_wrap",
+      "count": 4
+     },
+     {
+      "lint": "unwrap_used",
+      "count": 3
+     },
+     {
+      "lint": "std_instead_of_alloc",
+      "count": 2
+     },
+     {
+      "lint": "needless_range_loop",
+      "count": 1
+     },
+     {
+      "lint": "missing_errors_doc",
+      "count": 1
+     },
+     {
+      "lint": "trivially_copy_pass_by_ref",
+      "count": 1
+     },
+     {
+      "lint": "cast_lossless",
+      "count": 1
+     },
+     {
+      "lint": "missing_safety_doc",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 2.1
+  },
+  "modules": {
+   "status": "ok",
+   "metrics": {
+    "modules": 5,
+    "items": 66,
+    "module_edges": 0,
+    "cycles": 0,
+    "modules_in_cycles": 0,
+    "largest_cycle": 0,
+    "max_fan_out": 0,
+    "max_fan_in": 0,
+    "reach_in_edges": 0,
+    "crates_analyzed": 2
+   },
+   "top": {
+    "cycles": [],
+    "fan_out": [],
+    "reach_in": [],
+    "failures": []
+   },
+   "seconds": 10.7
+  },
+  "llvm_lines": {
+   "status": "ok",
+   "metrics": {
+    "llvm_lines": 6,
+    "copies": 1,
+    "functions": 1,
+    "copies_per_fn": 1,
+    "max_copies": 1,
+    "own_lines": 6,
+    "own_copies": 1,
+    "own_max_copies": 1
+   },
+   "top": {
+    "by_copies": [
+     {
+      "crate": "block-buffer",
+      "lines": 6,
+      "copies": 1,
+      "fn": "<block_buffer::Error as core::fmt::Display>::fmt"
+     }
+    ],
+    "own_by_copies": [
+     {
+      "crate": "block-buffer",
+      "lines": 6,
+      "copies": 1,
+      "fn": "<block_buffer::Error as core::fmt::Display>::fmt"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 2.0
+  },
+  "geiger": {
+   "status": "ok",
+   "metrics": {
+    "own_unsafe": 86,
+    "deps_unsafe": 136,
+    "packages": 3,
+    "forbid_unsafe": 1
+   },
+   "top": {
+    "own": [
+     {
+      "crate": "cpufeatures",
+      "unsafe_used": 0
+     },
+     {
+      "crate": "block-buffer",
+      "unsafe_used": 86
+     }
+    ],
+    "deps": [
+     {
+      "package": "hybrid-array",
+      "unsafe_used": 136
+     },
+     {
+      "package": "typenum",
+      "unsafe_used": 0
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 5.1
+  }
+ },
+ "commit": "2fc6c859c8ae574a73a5f7adec530b0d92e9c3dd",
+ "commit_date": "2026-12-09T15:19:11-07:00",
+ "workspace": ".",
+ "analyzed_crates": [
+  "cpufeatures",
+  "block-buffer"
+ ],
+ "duration_s": 24.2,
+ "summary": {
+  "kloc": 15.9,
+  "clippy_per_kloc": 1.95,
+  "pedantic_per_kloc": 1.76,
+  "allows_per_kloc": 4.28,
+  "too_many_arguments": 0,
+  "type_complexity": 0,
+  "too_many_lines": 0,
+  "cognitive_complexity": 0,
+  "cognitive_p90": 2.0,
+  "cyclomatic_p90": 3.0,
+  "cognitive_max": 27.0,
+  "fns_cognitive_over_pct": 0.51,
+  "mi_mean": 29.06,
+  "files_low_mi": 24,
+  "max_nesting": 6,
+  "llvm_lines_per_kloc": 0.38,
+  "copies_per_fn": 1,
+  "own_max_copies": 1,
+  "module_cycles": 0,
+  "modules_in_cycles": 0,
+  "reach_in_per_kloc": 0.0,
+  "workspace_crates": 15,
+  "total_deps": 98,
+  "unused_deps": 0,
+  "clone_per_kloc": 1.45,
+  "unwrap_per_kloc": 3.4,
+  "shared_mut_per_kloc": 0.0,
+  "huge_matches": 1,
+  "deep_if_let": 0,
+  "god_structs": 0,
+  "big_impls": 0,
+  "pub_item_ratio": 0.715,
+  "lifetime_soup": 0,
+  "undocumented_unsafe": 49,
+  "geiger_own_unsafe": 86,
+  "geiger_deps_unsafe": 136,
+  "hotspot_files": 0,
+  "hidden_coupling": 5,
+  "commits_1y": 172
+ },
+ "tools": {
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "clippy": "clippy 0.1.100 (20ddd01716 2026-11-25)",
+  "nightly": "rustc 1.102.0-nightly (0d885462f 2026-12-07)",
+  "rust-code-analysis": "rust-code-analysis-cli 0.0.25"
+ }
+}

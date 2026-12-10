@@ -1,0 +1,937 @@
+{
+ "schema": 1,
+ "repo": "marshallpierce/rust-base64",
+ "url": "https://github.com/marshallpierce/rust-base64",
+ "rank": 7,
+ "crates": [
+  "base64"
+ ],
+ "ran_at": "2026-12-10T04:52:57Z",
+ "runner": "local",
+ "checks": {
+  "smells": {
+   "status": "ok",
+   "metrics": {
+    "arc_mutex": 0,
+    "arc_rwlock": 0,
+    "big_impls": 0,
+    "clone_calls": 5,
+    "code_lines": 6024,
+    "deep_if_let": 0,
+    "deep_nesting_fns": 2,
+    "expect_calls": 16,
+    "fields": 65,
+    "files": 22,
+    "god_structs": 0,
+    "huge_matches": 0,
+    "impls": 65,
+    "items": 259,
+    "lifetime_soup_types": 0,
+    "matches": 33,
+    "max_if_let_depth": 1,
+    "max_impl_lines": 153,
+    "max_match_arms": 4,
+    "max_nesting": 6,
+    "max_struct_fields": 10,
+    "max_type_lifetimes": 2,
+    "pub_fields": 3,
+    "pub_items": 94,
+    "rc_refcell": 0,
+    "structs": 30,
+    "unsafe_blocks": 10,
+    "unsafe_blocks_undocumented": 0,
+    "unsafe_fns": 10,
+    "unsafe_fns_undocumented": 0,
+    "unsafe_impls": 0,
+    "unwrap_calls": 56,
+    "shared_mut": 0,
+    "pub_item_ratio": 0.363,
+    "pub_field_ratio": 0.046,
+    "parse_errors": 0
+   },
+   "top": {
+    "deep_nesting": [
+     {
+      "file": "src/engine/tests.rs",
+      "line": 713,
+      "name": "decode_detect_invalid_last_symbol_every_possible_three_symbols",
+      "value": 6
+     },
+     {
+      "file": "src/engine/tests.rs",
+      "line": 601,
+      "name": "decode_detect_invalid_last_symbol_every_possible_two_symbols",
+      "value": 5
+     }
+    ],
+    "unwrap_files": [
+     {
+      "file": "src/engine/tests.rs",
+      "count": 46
+     },
+     {
+      "file": "src/write/encoder.rs",
+      "count": 6
+     },
+     {
+      "file": "src/engine/mod.rs",
+      "count": 5
+     },
+     {
+      "file": "src/tests.rs",
+      "count": 5
+     },
+     {
+      "file": "src/write/encoder_string_writer.rs",
+      "count": 2
+     },
+     {
+      "file": "src/write/encoder_tests.rs",
+      "count": 2
+     },
+     {
+      "file": "src/alphabet.rs",
+      "count": 1
+     },
+     {
+      "file": "src/display.rs",
+      "count": 1
+     },
+     {
+      "file": "src/encode.rs",
+      "count": 1
+     },
+     {
+      "file": "src/engine/general_purpose/mod.rs",
+      "count": 1
+     }
+    ],
+    "clone_files": [
+     {
+      "file": "src/engine/tests.rs",
+      "count": 5
+     }
+    ]
+   },
+   "seconds": 0.1
+  },
+  "complexity": {
+   "status": "ok",
+   "metrics": {
+    "files": 22,
+    "sloc": 8903,
+    "ploc": 6023,
+    "lloc": 2066,
+    "cloc": 1746,
+    "functions": 409,
+    "cyclomatic_mean": 2.22,
+    "cyclomatic_p90": 5.0,
+    "cyclomatic_p99": 9.92,
+    "cyclomatic_max": 19.0,
+    "cognitive_mean": 1.26,
+    "cognitive_p90": 4.0,
+    "cognitive_p99": 12.0,
+    "cognitive_max": 25.0,
+    "fns_cognitive_over": 3,
+    "fns_cyclomatic_over": 3,
+    "fns_cognitive_over_pct": 0.73,
+    "fns_many_args": 2,
+    "mi_mean": 19.67,
+    "files_low_mi": 13,
+    "halstead_bugs": 38.8,
+    "halstead_effort_p90": 20371.22
+   },
+   "top": {
+    "cognitive": [
+     {
+      "file": "src/engine/general_purpose/decode_suffix.rs",
+      "line": 13,
+      "name": "decode_suffix",
+      "cognitive": 25.0,
+      "cyclomatic": 19.0,
+      "sloc": 158.0,
+      "nargs": 8.0
+     },
+     {
+      "file": "src/engine/tests.rs",
+      "line": 713,
+      "name": "decode_detect_invalid_last_symbol_every_possible_three_symbols",
+      "cognitive": 18.0,
+      "cyclomatic": 10.0,
+      "sloc": 74.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/read/decoder.rs",
+      "line": 243,
+      "name": "read",
+      "cognitive": 17.0,
+      "cyclomatic": 13.0,
+      "sloc": 103.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/read/decoder.rs",
+      "line": 140,
+      "name": "decode_to_buf",
+      "cognitive": 12.0,
+      "cyclomatic": 16.0,
+      "sloc": 78.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "src/alphabet.rs",
+      "line": 94,
+      "name": "new_with_padding",
+      "cognitive": 12.0,
+      "cyclomatic": 8.0,
+      "sloc": 40.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/write/encoder_tests.rs",
+      "line": 374,
+      "name": "writes_that_only_write_part_of_input_and_sometimes_interrupt_produce_correct_encoded_data",
+      "cognitive": 12.0,
+      "cyclomatic": 8.0,
+      "sloc": 60.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/engine/tests.rs",
+      "line": 1377,
+      "name": "inner_decode_reports_padding_position",
+      "cognitive": 11.0,
+      "cyclomatic": 9.0,
+      "sloc": 48.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/engine/tests.rs",
+      "line": 601,
+      "name": "decode_detect_invalid_last_symbol_every_possible_two_symbols",
+      "cognitive": 11.0,
+      "cyclomatic": 8.0,
+      "sloc": 63.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/write/encoder_tests.rs",
+      "line": 310,
+      "name": "retrying_writes_that_error_with_interrupted_works",
+      "cognitive": 10.0,
+      "cyclomatic": 9.0,
+      "sloc": 62.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/encode.rs",
+      "line": 101,
+      "name": "encoded_len",
+      "cognitive": 10.0,
+      "cyclomatic": 6.0,
+      "sloc": 29.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/read/decoder_tests.rs",
+      "line": 18,
+      "name": "simple",
+      "cognitive": 10.0,
+      "cyclomatic": 5.0,
+      "sloc": 40.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/read/decoder.rs",
+      "line": 153,
+      "name": "<anonymous>",
+      "cognitive": 9.0,
+      "cyclomatic": 10.0,
+      "sloc": 41.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/engine/tests.rs",
+      "line": 1476,
+      "name": "decode_slice_checked_fails_gracefully_at_all_output_lengths",
+      "cognitive": 9.0,
+      "cyclomatic": 6.0,
+      "sloc": 55.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/engine/general_purpose/decode.rs",
+      "line": 228,
+      "name": "decode_chunk_8",
+      "cognitive": 8.0,
+      "cyclomatic": 9.0,
+      "sloc": 79.0,
+      "nargs": 4.0
+     },
+     {
+      "file": "src/write/encoder.rs",
+      "line": 266,
+      "name": "write",
+      "cognitive": 7.0,
+      "cyclomatic": 9.0,
+      "sloc": 121.0,
+      "nargs": 2.0
+     }
+    ],
+    "low_mi_files": [
+     {
+      "file": "src/engine/simd.rs",
+      "sloc": 816.0,
+      "cyclomatic": 89.0,
+      "cognitive": 32.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/engine/tests.rs",
+      "sloc": 2185.0,
+      "cyclomatic": 255.0,
+      "cognitive": 164.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/write/encoder_tests.rs",
+      "sloc": 557.0,
+      "cyclomatic": 62.0,
+      "cognitive": 42.0,
+      "mi": 1.9
+     },
+     {
+      "file": "src/read/decoder_tests.rs",
+      "sloc": 487.0,
+      "cyclomatic": 48.0,
+      "cognitive": 28.0,
+      "mi": 5.3
+     },
+     {
+      "file": "src/encode.rs",
+      "sloc": 487.0,
+      "cyclomatic": 47.0,
+      "cognitive": 38.0,
+      "mi": 5.9
+     },
+     {
+      "file": "src/decode.rs",
+      "sloc": 442.0,
+      "cyclomatic": 53.0,
+      "cognitive": 17.0,
+      "mi": 6.9
+     },
+     {
+      "file": "src/engine/general_purpose/mod.rs",
+      "sloc": 508.0,
+      "cyclomatic": 40.0,
+      "cognitive": 8.0,
+      "mi": 6.9
+     },
+     {
+      "file": "src/engine/mod.rs",
+      "sloc": 516.0,
+      "cyclomatic": 41.0,
+      "cognitive": 11.0,
+      "mi": 8.1
+     },
+     {
+      "file": "src/alphabet.rs",
+      "sloc": 404.0,
+      "cyclomatic": 57.0,
+      "cognitive": 18.0,
+      "mi": 8.7
+     },
+     {
+      "file": "src/engine/general_purpose/decode.rs",
+      "sloc": 411.0,
+      "cyclomatic": 43.0,
+      "cognitive": 22.0,
+      "mi": 8.8
+     }
+    ]
+   },
+   "seconds": 0.2
+  },
+  "history": {
+   "status": "ok",
+   "metrics": {
+    "days": 365,
+    "commits": 10,
+    "files_changed": 18,
+    "churn_p90": 4.3,
+    "hotspot_files": 1,
+    "top10_score_share": 0.931,
+    "hidden_coupling_pairs": 0
+   },
+   "top": {
+    "hotspots": [
+     {
+      "file": "src/engine/tests.rs",
+      "churn": 5,
+      "complexity": 164.0,
+      "score": 820.0
+     },
+     {
+      "file": "src/engine/simd.rs",
+      "churn": 5,
+      "complexity": 32.0,
+      "score": 160.0
+     },
+     {
+      "file": "src/encode.rs",
+      "churn": 2,
+      "complexity": 38.0,
+      "score": 76.0
+     },
+     {
+      "file": "src/engine/general_purpose/decode.rs",
+      "churn": 3,
+      "complexity": 22.0,
+      "score": 66.0
+     },
+     {
+      "file": "src/read/decoder_tests.rs",
+      "churn": 2,
+      "complexity": 28.0,
+      "score": 56.0
+     },
+     {
+      "file": "src/write/encoder_tests.rs",
+      "churn": 1,
+      "complexity": 42.0,
+      "score": 42.0
+     },
+     {
+      "file": "src/alphabet.rs",
+      "churn": 2,
+      "complexity": 18.0,
+      "score": 36.0
+     },
+     {
+      "file": "src/decode.rs",
+      "churn": 2,
+      "complexity": 17.0,
+      "score": 34.0
+     },
+     {
+      "file": "src/engine/general_purpose/mod.rs",
+      "churn": 4,
+      "complexity": 8.0,
+      "score": 32.0
+     },
+     {
+      "file": "src/read/decoder.rs",
+      "churn": 1,
+      "complexity": 29.0,
+      "score": 29.0
+     },
+     {
+      "file": "src/tests.rs",
+      "churn": 2,
+      "complexity": 14.0,
+      "score": 28.0
+     },
+     {
+      "file": "src/engine/general_purpose/decode_suffix.rs",
+      "churn": 1,
+      "complexity": 25.0,
+      "score": 25.0
+     },
+     {
+      "file": "src/engine/mod.rs",
+      "churn": 2,
+      "complexity": 11.0,
+      "score": 22.0
+     },
+     {
+      "file": "src/chunked_encoder.rs",
+      "churn": 2,
+      "complexity": 7.0,
+      "score": 14.0
+     },
+     {
+      "file": "src/engine/naive.rs",
+      "churn": 1,
+      "complexity": 7.0,
+      "score": 7.0
+     }
+    ],
+    "coupling": []
+   },
+   "seconds": 0.0
+  },
+  "depgraph": {
+   "status": "ok",
+   "metrics": {
+    "workspace_crates": 1,
+    "internal_edges": 0,
+    "max_fan_out": 0,
+    "max_fan_in": 0,
+    "crate_cycles": 0,
+    "total_deps": 108,
+    "dep_edges": 186
+   },
+   "top": {
+    "fan_out": [],
+    "fan_in": [],
+    "cycles": []
+   },
+   "seconds": 1.4
+  },
+  "unused_deps": {
+   "status": "ok",
+   "metrics": {
+    "unused": 0,
+    "machete_unused": 0,
+    "udeps_unused": 0,
+    "udeps_unused_normal": 0
+   },
+   "top": {
+    "machete": [],
+    "udeps": []
+   },
+   "seconds": 1.5
+  },
+  "clippy": {
+   "status": "ok",
+   "metrics": {
+    "warnings": 72,
+    "distinct_lints": 21,
+    "too_many_arguments": 2,
+    "type_complexity": 0,
+    "too_many_lines": 1,
+    "cognitive_complexity": 2,
+    "group_default": 2,
+    "group_pedantic": 67,
+    "group_restriction": 2,
+    "group_style": 1,
+    "build_errors": 0,
+    "source_allows": 3,
+    "strip_allows": true
+   },
+   "top": {
+    "lints": [
+     {
+      "lint": "missing_errors_doc",
+      "count": 12,
+      "group": "pedantic"
+     },
+     {
+      "lint": "elidable_lifetime_names",
+      "count": 9,
+      "group": "pedantic"
+     },
+     {
+      "lint": "doc_markdown",
+      "count": 8,
+      "group": "pedantic"
+     },
+     {
+      "lint": "uninlined_format_args",
+      "count": 7,
+      "group": "pedantic"
+     },
+     {
+      "lint": "unnecessary_semicolon",
+      "count": 6,
+      "group": "pedantic"
+     },
+     {
+      "lint": "must_use_candidate",
+      "count": 5,
+      "group": "pedantic"
+     },
+     {
+      "lint": "missing_panics_doc",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "items_after_statements",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "assert_is_empty",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cognitive_complexity",
+      "count": 2,
+      "group": "restriction"
+     },
+     {
+      "lint": "too_many_arguments",
+      "count": 2,
+      "group": "default"
+     },
+     {
+      "lint": "inline_always",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "trivially_copy_pass_by_ref",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "unnecessary_wraps",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "manual_assert_eq",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "too_many_lines",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_possible_truncation",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "wildcard_imports",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_possible_wrap",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "manual_let_else",
+      "count": 1,
+      "group": "pedantic"
+     }
+    ],
+    "too_many_arguments": [
+     {
+      "file": "src/engine/general_purpose/decode.rs",
+      "line": 37,
+      "message": "this function has too many arguments (8/7)"
+     },
+     {
+      "file": "src/engine/general_purpose/decode_suffix.rs",
+      "line": 13,
+      "message": "this function has too many arguments (8/7)"
+     }
+    ],
+    "too_many_lines": [
+     {
+      "file": "src/engine/general_purpose/decode_suffix.rs",
+      "line": 13,
+      "message": "this function has too many lines (84/80)"
+     }
+    ],
+    "cognitive_complexity": [
+     {
+      "file": "src/read/decoder.rs",
+      "line": 243,
+      "message": "the function has a cognitive complexity of (31/15)"
+     },
+     {
+      "file": "src/write/encoder.rs",
+      "line": 266,
+      "message": "the function has a cognitive complexity of (23/15)"
+     }
+    ],
+    "source_allows": [
+     {
+      "lint": "too_many_arguments",
+      "count": 2
+     },
+     {
+      "lint": "needless_range_loop",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 0.7
+  },
+  "modules": {
+   "status": "ok",
+   "metrics": {
+    "modules": 16,
+    "items": 147,
+    "module_edges": 27,
+    "cycles": 1,
+    "modules_in_cycles": 4,
+    "largest_cycle": 4,
+    "max_fan_out": 4,
+    "max_fan_in": 8,
+    "reach_in_edges": 9,
+    "crates_analyzed": 1
+   },
+   "top": {
+    "cycles": [
+     {
+      "crate": "base64",
+      "modules": [
+       "base64::chunked_encoder",
+       "base64::decode",
+       "base64::encode",
+       "base64::engine"
+      ],
+      "size": 4
+     }
+    ],
+    "fan_out": [
+     {
+      "crate": "base64",
+      "module": "base64::engine",
+      "fan_out": 4
+     },
+     {
+      "crate": "base64",
+      "module": "base64::engine::simd",
+      "fan_out": 4
+     },
+     {
+      "crate": "base64",
+      "module": "base64::chunked_encoder",
+      "fan_out": 2
+     },
+     {
+      "crate": "base64",
+      "module": "base64::display",
+      "fan_out": 2
+     },
+     {
+      "crate": "base64",
+      "module": "base64::encode",
+      "fan_out": 2
+     }
+    ],
+    "reach_in": [
+     {
+      "crate": "base64",
+      "from": "base64",
+      "to": "base64::decode",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "base64",
+      "from": "base64",
+      "to": "base64::encode",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "base64",
+      "from": "base64",
+      "to": "base64::encode::encoded_len",
+      "vis": "pub const"
+     },
+     {
+      "crate": "base64",
+      "from": "base64::chunked_encoder",
+      "to": "base64::encode::add_padding",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "base64",
+      "from": "base64::engine",
+      "to": "base64::chunked_encoder",
+      "vis": "pub(crate)"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 14.7
+  },
+  "llvm_lines": {
+   "status": "ok",
+   "metrics": {
+    "llvm_lines": 8666,
+    "copies": 286,
+    "functions": 247,
+    "copies_per_fn": 1.16,
+    "max_copies": 9,
+    "own_lines": 5510,
+    "own_copies": 98,
+    "own_max_copies": 3
+   },
+   "top": {
+    "by_copies": [
+     {
+      "crate": "base64",
+      "lines": 63,
+      "copies": 9,
+      "fn": "<core::fmt::Arguments>::new"
+     },
+     {
+      "crate": "base64",
+      "lines": 74,
+      "copies": 4,
+      "fn": "<core::result::Result as core::ops::try_trait::Try>::branch"
+     },
+     {
+      "crate": "base64",
+      "lines": 32,
+      "copies": 4,
+      "fn": "<core::fmt::rt::Argument>::new_display"
+     },
+     {
+      "crate": "base64",
+      "lines": 24,
+      "copies": 4,
+      "fn": "<core::core_arch::simd::Simd>::splat"
+     },
+     {
+      "crate": "base64",
+      "lines": 449,
+      "copies": 3,
+      "fn": "base64::engine::general_purpose::decode::decode_helper"
+     }
+    ],
+    "own_by_copies": [
+     {
+      "crate": "base64",
+      "lines": 449,
+      "copies": 3,
+      "fn": "base64::engine::general_purpose::decode::decode_helper"
+     },
+     {
+      "crate": "base64",
+      "lines": 197,
+      "copies": 3,
+      "fn": "base64::engine::general_purpose::encode_helper"
+     },
+     {
+      "crate": "base64",
+      "lines": 602,
+      "copies": 2,
+      "fn": "base64::engine::simd::avx2::decode_bulk"
+     },
+     {
+      "crate": "base64",
+      "lines": 462,
+      "copies": 2,
+      "fn": "base64::engine::simd::avx2::encode_bulk"
+     },
+     {
+      "crate": "base64",
+      "lines": 4,
+      "copies": 2,
+      "fn": "<base64::decode::DecodeSliceError as core::convert::From>::from"
+     },
+     {
+      "crate": "base64",
+      "lines": 895,
+      "copies": 1,
+      "fn": "base64::engine::general_purpose::encode_scalar_tail"
+     },
+     {
+      "crate": "base64",
+      "lines": 401,
+      "copies": 1,
+      "fn": "base64::engine::general_purpose::decode_suffix::decode_suffix"
+     },
+     {
+      "crate": "base64",
+      "lines": 350,
+      "copies": 1,
+      "fn": "base64::engine::general_purpose::decode::decode_chunk_8"
+     },
+     {
+      "crate": "base64",
+      "lines": 343,
+      "copies": 1,
+      "fn": "base64::engine::general_purpose::decode::decode_complete_quads"
+     },
+     {
+      "crate": "base64",
+      "lines": 186,
+      "copies": 1,
+      "fn": "base64::engine::general_purpose::decode::decode_chunk_4"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 0.5
+  },
+  "geiger": {
+   "status": "ok",
+   "metrics": {
+    "own_unsafe": 303,
+    "deps_unsafe": 0,
+    "packages": 1,
+    "forbid_unsafe": 0
+   },
+   "top": {
+    "own": [
+     {
+      "crate": "base64",
+      "unsafe_used": 303
+     }
+    ],
+    "deps": [],
+    "failures": []
+   },
+   "seconds": 1.8
+  }
+ },
+ "commit": "0695a61d83f568f4892ac3036001925a9b5c375b",
+ "commit_date": "2026-11-19T06:25:03-07:00",
+ "workspace": ".",
+ "analyzed_crates": [
+  "base64"
+ ],
+ "duration_s": 22.2,
+ "summary": {
+  "kloc": 8.9,
+  "clippy_per_kloc": 8.09,
+  "pedantic_per_kloc": 7.53,
+  "allows_per_kloc": 0.34,
+  "too_many_arguments": 2,
+  "type_complexity": 0,
+  "too_many_lines": 1,
+  "cognitive_complexity": 2,
+  "cognitive_p90": 4.0,
+  "cyclomatic_p90": 5.0,
+  "cognitive_max": 25.0,
+  "fns_cognitive_over_pct": 0.73,
+  "mi_mean": 19.67,
+  "files_low_mi": 13,
+  "max_nesting": 6,
+  "llvm_lines_per_kloc": 973.38,
+  "copies_per_fn": 1.16,
+  "own_max_copies": 3,
+  "module_cycles": 1,
+  "modules_in_cycles": 4,
+  "reach_in_per_kloc": 1.01,
+  "workspace_crates": 1,
+  "total_deps": 108,
+  "unused_deps": 0,
+  "clone_per_kloc": 0.56,
+  "unwrap_per_kloc": 8.09,
+  "shared_mut_per_kloc": 0.0,
+  "huge_matches": 0,
+  "deep_if_let": 0,
+  "god_structs": 0,
+  "big_impls": 0,
+  "pub_item_ratio": 0.363,
+  "lifetime_soup": 0,
+  "undocumented_unsafe": 0,
+  "geiger_own_unsafe": 303,
+  "geiger_deps_unsafe": 0,
+  "hotspot_files": 1,
+  "hidden_coupling": 0,
+  "commits_1y": 10
+ },
+ "tools": {
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "clippy": "clippy 0.1.100 (20ddd01716 2026-11-25)",
+  "nightly": "rustc 1.102.0-nightly (0d885462f 2026-12-07)",
+  "rust-code-analysis": "rust-code-analysis-cli 0.0.25"
+ }
+}

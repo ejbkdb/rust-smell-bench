@@ -1,0 +1,1193 @@
+{
+ "schema": 1,
+ "repo": "bytecodealliance/rustix",
+ "url": "https://github.com/bytecodealliance/rustix",
+ "rank": 40,
+ "crates": [
+  "rustix"
+ ],
+ "ran_at": "2026-12-10T04:54:25Z",
+ "runner": "local",
+ "checks": {
+  "smells": {
+   "status": "ok",
+   "metrics": {
+    "arc_mutex": 0,
+    "arc_rwlock": 0,
+    "big_impls": 2,
+    "clone_calls": 10,
+    "code_lines": 49413,
+    "deep_if_let": 0,
+    "deep_nesting_fns": 0,
+    "expect_calls": 3,
+    "fields": 711,
+    "files": 319,
+    "god_structs": 10,
+    "huge_matches": 6,
+    "impls": 483,
+    "items": 3684,
+    "lifetime_soup_types": 2,
+    "matches": 207,
+    "max_if_let_depth": 2,
+    "max_impl_lines": 1046,
+    "max_match_arms": 41,
+    "max_nesting": 4,
+    "max_struct_fields": 31,
+    "max_type_lifetimes": 3,
+    "pub_fields": 465,
+    "pub_items": 1433,
+    "rc_refcell": 0,
+    "structs": 186,
+    "unsafe_blocks": 1032,
+    "unsafe_blocks_undocumented": 860,
+    "unsafe_fns": 498,
+    "unsafe_fns_undocumented": 362,
+    "unsafe_impls": 22,
+    "unwrap_calls": 60,
+    "shared_mut": 0,
+    "pub_item_ratio": 0.389,
+    "pub_field_ratio": 0.654,
+    "parse_errors": 0
+   },
+   "top": {
+    "big_impls": [
+     {
+      "file": "src/backend/libc/io/errno.rs",
+      "line": 39,
+      "name": "Errno",
+      "value": 1046
+     },
+     {
+      "file": "src/net/types.rs",
+      "line": 68,
+      "name": "AddressFamily",
+      "value": 705
+     }
+    ],
+    "god_structs": [
+     {
+      "file": "src/fs/statx.rs",
+      "line": 15,
+      "name": "Statx",
+      "value": 31
+     },
+     {
+      "file": "src/backend/libc/fs/types.rs",
+      "line": 1029,
+      "name": "Stat",
+      "value": 21
+     },
+     {
+      "file": "src/backend/linux_raw/fs/types.rs",
+      "line": 663,
+      "name": "Stat",
+      "value": 20
+     },
+     {
+      "file": "src/backend/linux_raw/fs/types.rs",
+      "line": 690,
+      "name": "Stat",
+      "value": 20
+     },
+     {
+      "file": "src/backend/linux_raw/fs/types.rs",
+      "line": 718,
+      "name": "Stat",
+      "value": 19
+     },
+     {
+      "file": "src/backend/linux_raw/fs/types.rs",
+      "line": 634,
+      "name": "Stat",
+      "value": 18
+     },
+     {
+      "file": "src/backend/linux_raw/fs/types.rs",
+      "line": 744,
+      "name": "Stat",
+      "value": 18
+     },
+     {
+      "file": "src/backend/linux_raw/fs/types.rs",
+      "line": 770,
+      "name": "StatFs",
+      "value": 17
+     },
+     {
+      "file": "src/backend/libc/fs/types.rs",
+      "line": 1000,
+      "name": "Stat",
+      "value": 16
+     },
+     {
+      "file": "src/backend/linux_raw/fs/types.rs",
+      "line": 600,
+      "name": "Stat",
+      "value": 16
+     }
+    ],
+    "huge_matches": [
+     {
+      "file": "src/thread/prctl.rs",
+      "line": 408,
+      "name": "as_capability_set",
+      "value": 41
+     },
+     {
+      "file": "src/signal.rs",
+      "line": 292,
+      "name": "from_named_raw_nonzero",
+      "value": 36
+     },
+     {
+      "file": "src/signal.rs",
+      "line": 400,
+      "name": "fmt",
+      "value": 36
+     },
+     {
+      "file": "src/termios/types.rs",
+      "line": 910,
+      "name": "decode",
+      "value": 32
+     },
+     {
+      "file": "src/termios/types.rs",
+      "line": 1047,
+      "name": "encode",
+      "value": 32
+     },
+     {
+      "file": "src/termios/types.rs",
+      "line": 1336,
+      "name": "fmt",
+      "value": 24
+     }
+    ],
+    "lifetime_soup": [
+     {
+      "file": "src/net/send_recv/msg.rs",
+      "line": 188,
+      "name": "SendAncillaryBuffer",
+      "value": 3
+     },
+     {
+      "file": "src/net/send_recv/msg.rs",
+      "line": 221,
+      "name": "SendAncillaryBuffer < 'buf , 'slice , 'fd >",
+      "value": 3
+     }
+    ],
+    "undocumented_unsafe": [
+     {
+      "file": "src/backend/libc/event/syscalls.rs",
+      "line": 61,
+      "name": "eventfd",
+      "value": 1
+     },
+     {
+      "file": "src/backend/libc/event/syscalls.rs",
+      "line": 73,
+      "name": "eventfd",
+      "value": 1
+     },
+     {
+      "file": "src/backend/libc/event/syscalls.rs",
+      "line": 84,
+      "name": "eventfd",
+      "value": 1
+     },
+     {
+      "file": "src/backend/libc/event/syscalls.rs",
+      "line": 91,
+      "name": "kqueue",
+      "value": 1
+     },
+     {
+      "file": "src/backend/libc/event/syscalls.rs",
+      "line": 174,
+      "name": "poll",
+      "value": 1
+     },
+     {
+      "file": "src/backend/libc/event/syscalls.rs",
+      "line": 191,
+      "name": "poll",
+      "value": 1
+     },
+     {
+      "file": "src/backend/libc/event/syscalls.rs",
+      "line": 210,
+      "name": "poll",
+      "value": 1
+     },
+     {
+      "file": "src/backend/libc/event/syscalls.rs",
+      "line": 340,
+      "name": "port_create",
+      "value": 1
+     },
+     {
+      "file": "src/backend/libc/event/syscalls.rs",
+      "line": 395,
+      "name": "port_get",
+      "value": 1
+     },
+     {
+      "file": "src/backend/libc/event/syscalls.rs",
+      "line": 404,
+      "name": "port_get",
+      "value": 1
+     },
+     {
+      "file": "src/backend/libc/event/syscalls.rs",
+      "line": 458,
+      "name": "port_getn_query",
+      "value": 1
+     },
+     {
+      "file": "src/backend/libc/event/syscalls.rs",
+      "line": 477,
+      "name": "port_send",
+      "value": 1
+     },
+     {
+      "file": "src/backend/libc/event/syscalls.rs",
+      "line": 482,
+      "name": "pause",
+      "value": 1
+     },
+     {
+      "file": "src/backend/libc/event/syscalls.rs",
+      "line": 491,
+      "name": "epoll_create",
+      "value": 1
+     },
+     {
+      "file": "src/backend/libc/event/syscalls.rs",
+      "line": 504,
+      "name": "epoll_add",
+      "value": 1
+     }
+    ],
+    "unwrap_files": [
+     {
+      "file": "src/backend/libc/net/sockopt.rs",
+      "count": 8
+     },
+     {
+      "file": "src/backend/linux_raw/net/sockopt.rs",
+      "count": 8
+     },
+     {
+      "file": "src/backend/libc/time/syscalls.rs",
+      "count": 5
+     },
+     {
+      "file": "src/backend/linux_raw/conv.rs",
+      "count": 4
+     },
+     {
+      "file": "src/backend/linux_raw/param/auxv.rs",
+      "count": 4
+     },
+     {
+      "file": "src/termios/types.rs",
+      "count": 4
+     },
+     {
+      "file": "src/backend/libc/net/addr.rs",
+      "count": 3
+     },
+     {
+      "file": "src/backend/linux_raw/shm/syscalls.rs",
+      "count": 3
+     },
+     {
+      "file": "src/backend/libc/fs/syscalls.rs",
+      "count": 2
+     },
+     {
+      "file": "src/backend/libc/process/syscalls.rs",
+      "count": 2
+     }
+    ],
+    "clone_files": [
+     {
+      "file": "src/net/socket_addr_any.rs",
+      "count": 5
+     },
+     {
+      "file": "src/backend/libc/thread/syscalls.rs",
+      "count": 3
+     },
+     {
+      "file": "src/backend/libc/fs/syscalls.rs",
+      "count": 1
+     },
+     {
+      "file": "src/backend/libc/time/syscalls.rs",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 0.3
+  },
+  "complexity": {
+   "status": "ok",
+   "metrics": {
+    "files": 316,
+    "sloc": 72334,
+    "ploc": 49369,
+    "lloc": 5236,
+    "cloc": 17455,
+    "functions": 3272,
+    "cyclomatic_mean": 1.72,
+    "cyclomatic_p90": 3.0,
+    "cyclomatic_p99": 10.0,
+    "cyclomatic_max": 49.0,
+    "cognitive_mean": 0.34,
+    "cognitive_p90": 1.0,
+    "cognitive_p99": 5.29,
+    "cognitive_max": 26.0,
+    "fns_cognitive_over": 2,
+    "fns_cyclomatic_over": 28,
+    "fns_cognitive_over_pct": 0.06,
+    "fns_many_args": 5,
+    "mi_mean": 37.13,
+    "files_low_mi": 94,
+    "halstead_bugs": 168.7,
+    "halstead_effort_p90": 6594.54
+   },
+   "top": {
+    "cognitive": [
+     {
+      "file": "src/backend/linux_raw/vdso.rs",
+      "line": 79,
+      "name": "init_from_sysinfo_ehdr",
+      "cognitive": 26.0,
+      "cyclomatic": 49.0,
+      "sloc": 160.0,
+      "nargs": 0.0
+     },
+     {
+      "file": "src/backend/libc/fs/syscalls.rs",
+      "line": 877,
+      "name": "utimensat",
+      "cognitive": 21.0,
+      "cyclomatic": 38.0,
+      "sloc": 167.0,
+      "nargs": 4.0
+     },
+     {
+      "file": "src/backend/linux_raw/vdso.rs",
+      "line": 340,
+      "name": "sym",
+      "cognitive": 15.0,
+      "cyclomatic": 10.0,
+      "sloc": 68.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "src/backend/linux_raw/param/auxv.rs",
+      "line": 478,
+      "name": "check_elf_base",
+      "cognitive": 12.0,
+      "cyclomatic": 15.0,
+      "sloc": 59.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/backend/libc/net/sockopt.rs",
+      "line": 220,
+      "name": "set_socket_timeout",
+      "cognitive": 12.0,
+      "cyclomatic": 14.0,
+      "sloc": 64.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "src/net/socket_addr_any.rs",
+      "line": 198,
+      "name": "fmt",
+      "cognitive": 11.0,
+      "cyclomatic": 12.0,
+      "sloc": 38.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/backend/libc/net/read_sockaddr.rs",
+      "line": 180,
+      "name": "read_sockaddr_unix",
+      "cognitive": 11.0,
+      "cyclomatic": 8.0,
+      "sloc": 55.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/event/kqueue.rs",
+      "line": 27,
+      "name": "new",
+      "cognitive": 10.0,
+      "cyclomatic": 16.0,
+      "sloc": 62.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "src/backend/libc/fs/syscalls.rs",
+      "line": 1295,
+      "name": "fadvise",
+      "cognitive": 9.0,
+      "cyclomatic": 10.0,
+      "sloc": 57.0,
+      "nargs": 5.0
+     },
+     {
+      "file": "src/backend/linux_raw/param/auxv.rs",
+      "line": 366,
+      "name": "init_from_aux_iter",
+      "cognitive": 8.0,
+      "cyclomatic": 27.0,
+      "sloc": 104.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/backend/linux_raw/event/syscalls.rs",
+      "line": 107,
+      "name": "select",
+      "cognitive": 8.0,
+      "cyclomatic": 14.0,
+      "sloc": 118.0,
+      "nargs": 6.0
+     },
+     {
+      "file": "src/backend/libc/fs/syscalls.rs",
+      "line": 2280,
+      "name": "times_to_attrlist",
+      "cognitive": 8.0,
+      "cyclomatic": 11.0,
+      "sloc": 86.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/backend/linux_raw/fs/syscalls.rs",
+      "line": 1428,
+      "name": "accessat",
+      "cognitive": 8.0,
+      "cyclomatic": 10.0,
+      "sloc": 48.0,
+      "nargs": 4.0
+     },
+     {
+      "file": "src/backend/libc/pty/syscalls.rs",
+      "line": 44,
+      "name": "ptsname",
+      "cognitive": 8.0,
+      "cyclomatic": 8.0,
+      "sloc": 64.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/timespec.rs",
+      "line": 106,
+      "name": "checked_add",
+      "cognitive": 8.0,
+      "cyclomatic": 4.0,
+      "sloc": 16.0,
+      "nargs": 2.0
+     }
+    ],
+    "low_mi_files": [
+     {
+      "file": "src/signal.rs",
+      "sloc": 539.0,
+      "cyclomatic": 89.0,
+      "cognitive": 4.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/process/prctl.rs",
+      "sloc": 1167.0,
+      "cyclomatic": 127.0,
+      "cognitive": 19.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/path/arg.rs",
+      "sloc": 1050.0,
+      "cyclomatic": 215.0,
+      "cognitive": 8.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/backend/libc/process/syscalls.rs",
+      "sloc": 706.0,
+      "cyclomatic": 83.0,
+      "cognitive": 19.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/backend/libc/event/syscalls.rs",
+      "sloc": 623.0,
+      "cyclomatic": 78.0,
+      "cognitive": 17.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/backend/libc/fs/syscalls.rs",
+      "sloc": 2754.0,
+      "cyclomatic": 338.0,
+      "cognitive": 93.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/backend/libc/fs/types.rs",
+      "sloc": 1180.0,
+      "cyclomatic": 38.0,
+      "cognitive": 3.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/backend/libc/net/sockopt.rs",
+      "sloc": 1405.0,
+      "cyclomatic": 191.0,
+      "cognitive": 28.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/backend/libc/thread/syscalls.rs",
+      "sloc": 804.0,
+      "cyclomatic": 88.0,
+      "cognitive": 25.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/backend/linux_raw/conv.rs",
+      "sloc": 1037.0,
+      "cyclomatic": 272.0,
+      "cognitive": 5.0,
+      "mi": 0.0
+     }
+    ]
+   },
+   "seconds": 0.5
+  },
+  "history": {
+   "status": "ok",
+   "metrics": {
+    "days": 365,
+    "commits": 42,
+    "files_changed": 80,
+    "churn_p90": 4.0,
+    "hotspot_files": 3,
+    "top10_score_share": 0.842,
+    "hidden_coupling_pairs": 0
+   },
+   "top": {
+    "hotspots": [
+     {
+      "file": "src/backend/libc/fs/syscalls.rs",
+      "churn": 10,
+      "complexity": 93.0,
+      "score": 930.0
+     },
+     {
+      "file": "src/backend/libc/net/sockopt.rs",
+      "churn": 5,
+      "complexity": 28.0,
+      "score": 140.0
+     },
+     {
+      "file": "src/backend/libc/thread/syscalls.rs",
+      "churn": 4,
+      "complexity": 25.0,
+      "score": 100.0
+     },
+     {
+      "file": "src/backend/linux_raw/net/sockopt.rs",
+      "churn": 2,
+      "complexity": 34.0,
+      "score": 68.0
+     },
+     {
+      "file": "src/backend/linux_raw/fs/syscalls.rs",
+      "churn": 3,
+      "complexity": 22.0,
+      "score": 66.0
+     },
+     {
+      "file": "src/termios/types.rs",
+      "churn": 4,
+      "complexity": 13.0,
+      "score": 52.0
+     },
+     {
+      "file": "src/backend/libc/conv.rs",
+      "churn": 2,
+      "complexity": 20.0,
+      "score": 40.0
+     },
+     {
+      "file": "src/timespec.rs",
+      "churn": 2,
+      "complexity": 20.0,
+      "score": 40.0
+     },
+     {
+      "file": "src/backend/libc/fs/dir.rs",
+      "churn": 3,
+      "complexity": 13.0,
+      "score": 39.0
+     },
+     {
+      "file": "src/backend/libc/net/addr.rs",
+      "churn": 1,
+      "complexity": 29.0,
+      "score": 29.0
+     },
+     {
+      "file": "src/backend/linux_raw/net/addr.rs",
+      "churn": 1,
+      "complexity": 29.0,
+      "score": 29.0
+     },
+     {
+      "file": "src/backend/linux_raw/thread/syscalls.rs",
+      "churn": 1,
+      "complexity": 21.0,
+      "score": 21.0
+     },
+     {
+      "file": "src/backend/libc/process/syscalls.rs",
+      "churn": 1,
+      "complexity": 19.0,
+      "score": 19.0
+     },
+     {
+      "file": "src/fs/xattr.rs",
+      "churn": 1,
+      "complexity": 19.0,
+      "score": 19.0
+     },
+     {
+      "file": "src/backend/libc/termios/syscalls.rs",
+      "churn": 1,
+      "complexity": 18.0,
+      "score": 18.0
+     }
+    ],
+    "coupling": []
+   },
+   "seconds": 0.0
+  },
+  "depgraph": {
+   "status": "ok",
+   "metrics": {
+    "workspace_crates": 1,
+    "internal_edges": 0,
+    "max_fan_out": 0,
+    "max_fan_in": 0,
+    "crate_cycles": 0,
+    "total_deps": 107,
+    "dep_edges": 188
+   },
+   "top": {
+    "fan_out": [],
+    "fan_in": [],
+    "cycles": []
+   },
+   "seconds": 0.8
+  },
+  "unused_deps": {
+   "status": "ok",
+   "metrics": {
+    "unused": 0,
+    "machete_unused": 0,
+    "udeps_unused": 0,
+    "udeps_unused_normal": 0
+   },
+   "top": {
+    "machete": [],
+    "udeps": []
+   },
+   "seconds": 1.0
+  },
+  "clippy": {
+   "status": "ok",
+   "metrics": {
+    "warnings": 136,
+    "distinct_lints": 17,
+    "too_many_arguments": 0,
+    "type_complexity": 0,
+    "too_many_lines": 1,
+    "cognitive_complexity": 1,
+    "group_default": 2,
+    "group_pedantic": 133,
+    "group_restriction": 1,
+    "build_errors": 0,
+    "source_allows": 53,
+    "strip_allows": true
+   },
+   "top": {
+    "lints": [
+     {
+      "lint": "cast_possible_wrap",
+      "count": 41,
+      "group": "pedantic"
+     },
+     {
+      "lint": "missing_errors_doc",
+      "count": 23,
+      "group": "pedantic"
+     },
+     {
+      "lint": "elidable_lifetime_names",
+      "count": 13,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_possible_truncation",
+      "count": 12,
+      "group": "pedantic"
+     },
+     {
+      "lint": "must_use_candidate",
+      "count": 12,
+      "group": "pedantic"
+     },
+     {
+      "lint": "doc_markdown",
+      "count": 9,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_sign_loss",
+      "count": 8,
+      "group": "pedantic"
+     },
+     {
+      "lint": "uninlined_format_args",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "semicolon_if_nothing_returned",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "ptr_cast_constness",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "wildcard_imports",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "used_underscore_items",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cognitive_complexity",
+      "count": 1,
+      "group": "restriction"
+     },
+     {
+      "lint": "too_many_lines",
+      "count": 1,
+      "group": "pedantic"
+     },
+     {
+      "lint": "manual_filter",
+      "count": 1,
+      "group": "default"
+     },
+     {
+      "lint": "unnecessary_cast",
+      "count": 1,
+      "group": "default"
+     },
+     {
+      "lint": "missing_panics_doc",
+      "count": 1,
+      "group": "pedantic"
+     }
+    ],
+    "too_many_lines": [
+     {
+      "file": "build.rs",
+      "line": 8,
+      "message": "this function has too many lines (119/80)"
+     }
+    ],
+    "cognitive_complexity": [
+     {
+      "file": "build.rs",
+      "line": 8,
+      "message": "the function has a cognitive complexity of (18/15)"
+     }
+    ],
+    "source_allows": [
+     {
+      "lint": "undocumented_unsafe_blocks",
+      "count": 21
+     },
+     {
+      "lint": "useless_conversion",
+      "count": 7
+     },
+     {
+      "lint": "needless_pass_by_ref_mut",
+      "count": 4
+     },
+     {
+      "lint": "non_canonical_partial_ord_impl",
+      "count": 3
+     },
+     {
+      "lint": "doc_markdown",
+      "count": 2
+     },
+     {
+      "lint": "missing_transmute_annotations",
+      "count": 2
+     },
+     {
+      "lint": "int_plus_one",
+      "count": 2
+     },
+     {
+      "lint": "module_name_repetitions",
+      "count": 2
+     },
+     {
+      "lint": "too_many_arguments",
+      "count": 2
+     },
+     {
+      "lint": "should_implement_trait",
+      "count": 2
+     },
+     {
+      "lint": "useless_transmute",
+      "count": 1
+     },
+     {
+      "lint": "unnecessary_cast",
+      "count": 1
+     },
+     {
+      "lint": "needless_lifetimes",
+      "count": 1
+     },
+     {
+      "lint": "needless_update",
+      "count": 1
+     },
+     {
+      "lint": "type_complexity",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 1.3
+  },
+  "modules": {
+   "status": "ok",
+   "metrics": {
+    "modules": 32,
+    "items": 361,
+    "module_edges": 38,
+    "cycles": 1,
+    "modules_in_cycles": 2,
+    "largest_cycle": 2,
+    "max_fan_out": 5,
+    "max_fan_in": 6,
+    "reach_in_edges": 200,
+    "crates_analyzed": 1
+   },
+   "top": {
+    "cycles": [
+     {
+      "crate": "rustix",
+      "modules": [
+       "rustix::backend::io::errno",
+       "rustix::io"
+      ],
+      "size": 2
+     }
+    ],
+    "fan_out": [
+     {
+      "crate": "rustix",
+      "module": "rustix::backend::conv",
+      "fan_out": 5
+     },
+     {
+      "crate": "rustix",
+      "module": "rustix::backend::io::syscalls",
+      "fan_out": 5
+     },
+     {
+      "crate": "rustix",
+      "module": "rustix::ioctl::opcode",
+      "fan_out": 4
+     },
+     {
+      "crate": "rustix",
+      "module": "rustix::backend::io::errno",
+      "fan_out": 3
+     },
+     {
+      "crate": "rustix",
+      "module": "rustix::io",
+      "fan_out": 3
+     }
+    ],
+    "reach_in": [
+     {
+      "crate": "rustix",
+      "from": "rustix::backend::arch::asm",
+      "to": "rustix::backend::reg::A0",
+      "vis": "pub(super)"
+     },
+     {
+      "crate": "rustix",
+      "from": "rustix::backend::arch::asm",
+      "to": "rustix::backend::reg::A1",
+      "vis": "pub(super)"
+     },
+     {
+      "crate": "rustix",
+      "from": "rustix::backend::arch::asm",
+      "to": "rustix::backend::reg::A2",
+      "vis": "pub(super)"
+     },
+     {
+      "crate": "rustix",
+      "from": "rustix::backend::arch::asm",
+      "to": "rustix::backend::reg::A3",
+      "vis": "pub(super)"
+     },
+     {
+      "crate": "rustix",
+      "from": "rustix::backend::arch::asm",
+      "to": "rustix::backend::reg::A4",
+      "vis": "pub(super)"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 7.8
+  },
+  "llvm_lines": {
+   "status": "ok",
+   "metrics": {
+    "llvm_lines": 6541,
+    "copies": 310,
+    "functions": 217,
+    "copies_per_fn": 1.43,
+    "max_copies": 9,
+    "own_lines": 1535,
+    "own_copies": 142,
+    "own_max_copies": 3
+   },
+   "top": {
+    "by_copies": [
+     {
+      "crate": "rustix",
+      "lines": 69,
+      "copies": 9,
+      "fn": "core::ptr::drop_glue"
+     },
+     {
+      "crate": "rustix",
+      "lines": 128,
+      "copies": 4,
+      "fn": "<core::slice::iter::Iter as core::iter::traits::iterator::Iterator>::next"
+     },
+     {
+      "crate": "rustix",
+      "lines": 84,
+      "copies": 4,
+      "fn": "<core::result::Result as core::ops::try_trait::Try>::branch"
+     },
+     {
+      "crate": "rustix",
+      "lines": 555,
+      "copies": 3,
+      "fn": "bitflags::parser::from_str"
+     },
+     {
+      "crate": "rustix",
+      "lines": 441,
+      "copies": 3,
+      "fn": "bitflags::parser::to_writer"
+     }
+    ],
+    "own_by_copies": [
+     {
+      "crate": "rustix",
+      "lines": 84,
+      "copies": 3,
+      "fn": "<rustix::backend::io::types::_::InternalBitFlags as core::fmt::Debug>::fmt"
+     },
+     {
+      "crate": "rustix",
+      "lines": 27,
+      "copies": 3,
+      "fn": "<rustix::backend::io::types::_::InternalBitFlags as core::fmt::Binary>::fmt"
+     },
+     {
+      "crate": "rustix",
+      "lines": 27,
+      "copies": 3,
+      "fn": "<rustix::backend::io::types::_::InternalBitFlags as core::fmt::Display>::fmt"
+     },
+     {
+      "crate": "rustix",
+      "lines": 27,
+      "copies": 3,
+      "fn": "<rustix::backend::io::types::_::InternalBitFlags as core::fmt::LowerHex>::fmt"
+     },
+     {
+      "crate": "rustix",
+      "lines": 27,
+      "copies": 3,
+      "fn": "<rustix::backend::io::types::_::InternalBitFlags as core::fmt::Octal>::fmt"
+     },
+     {
+      "crate": "rustix",
+      "lines": 27,
+      "copies": 3,
+      "fn": "<rustix::backend::io::types::_::InternalBitFlags as core::fmt::UpperHex>::fmt"
+     },
+     {
+      "crate": "rustix",
+      "lines": 24,
+      "copies": 3,
+      "fn": "<rustix::backend::io::types::_::InternalBitFlags as core::str::traits::FromStr>::from_str"
+     },
+     {
+      "crate": "rustix",
+      "lines": 24,
+      "copies": 3,
+      "fn": "<rustix::backend::io::types::_::InternalBitFlags>::iter"
+     },
+     {
+      "crate": "rustix",
+      "lines": 15,
+      "copies": 3,
+      "fn": "<rustix::backend::io::types::_::InternalBitFlags>::is_empty"
+     },
+     {
+      "crate": "rustix",
+      "lines": 12,
+      "copies": 3,
+      "fn": "<rustix::backend::io::types::_::InternalBitFlags as core::convert::From>::from"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 0.9
+  },
+  "geiger": {
+   "status": "ok",
+   "metrics": {
+    "own_unsafe": 310,
+    "deps_unsafe": 322,
+    "packages": 6,
+    "forbid_unsafe": 0
+   },
+   "top": {
+    "own": [
+     {
+      "crate": "rustix",
+      "unsafe_used": 310
+     }
+    ],
+    "deps": [
+     {
+      "package": "linux-raw-sys",
+      "unsafe_used": 322
+     },
+     {
+      "package": "bitflags",
+      "unsafe_used": 0
+     },
+     {
+      "package": "errno",
+      "unsafe_used": 0
+     },
+     {
+      "package": "libc",
+      "unsafe_used": 0
+     },
+     {
+      "package": "serde_core",
+      "unsafe_used": 0
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 2.2
+  }
+ },
+ "commit": "2d70724a038a44ecce58610e2b0fab47faa438d0",
+ "commit_date": "2026-11-30T14:50:23-08:00",
+ "workspace": ".",
+ "analyzed_crates": [
+  "rustix"
+ ],
+ "duration_s": 16.6,
+ "summary": {
+  "kloc": 72.3,
+  "clippy_per_kloc": 1.88,
+  "pedantic_per_kloc": 1.84,
+  "allows_per_kloc": 0.73,
+  "too_many_arguments": 0,
+  "type_complexity": 0,
+  "too_many_lines": 1,
+  "cognitive_complexity": 1,
+  "cognitive_p90": 1.0,
+  "cyclomatic_p90": 3.0,
+  "cognitive_max": 26.0,
+  "fns_cognitive_over_pct": 0.06,
+  "mi_mean": 37.13,
+  "files_low_mi": 94,
+  "max_nesting": 4,
+  "llvm_lines_per_kloc": 90.43,
+  "copies_per_fn": 1.43,
+  "own_max_copies": 3,
+  "module_cycles": 1,
+  "modules_in_cycles": 2,
+  "reach_in_per_kloc": 2.76,
+  "workspace_crates": 1,
+  "total_deps": 107,
+  "unused_deps": 0,
+  "clone_per_kloc": 0.14,
+  "unwrap_per_kloc": 0.87,
+  "shared_mut_per_kloc": 0.0,
+  "huge_matches": 6,
+  "deep_if_let": 0,
+  "god_structs": 10,
+  "big_impls": 2,
+  "pub_item_ratio": 0.389,
+  "lifetime_soup": 2,
+  "undocumented_unsafe": 860,
+  "geiger_own_unsafe": 310,
+  "geiger_deps_unsafe": 322,
+  "hotspot_files": 3,
+  "hidden_coupling": 0,
+  "commits_1y": 42
+ },
+ "tools": {
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "clippy": "clippy 0.1.100 (20ddd01716 2026-11-25)",
+  "nightly": "rustc 1.102.0-nightly (0d885462f 2026-12-07)",
+  "rust-code-analysis": "rust-code-analysis-cli 0.0.25"
+ }
+}

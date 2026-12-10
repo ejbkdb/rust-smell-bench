@@ -1,0 +1,1039 @@
+{
+ "schema": 1,
+ "repo": "serde-rs/json",
+ "url": "https://github.com/serde-rs/json",
+ "rank": 21,
+ "crates": [
+  "serde_json"
+ ],
+ "ran_at": "2026-12-10T04:53:50Z",
+ "runner": "local",
+ "checks": {
+  "smells": {
+   "status": "ok",
+   "metrics": {
+    "arc_mutex": 0,
+    "arc_rwlock": 0,
+    "big_impls": 3,
+    "clone_calls": 1,
+    "code_lines": 12799,
+    "deep_if_let": 0,
+    "deep_nesting_fns": 2,
+    "expect_calls": 5,
+    "fields": 97,
+    "files": 37,
+    "god_structs": 0,
+    "huge_matches": 1,
+    "impls": 233,
+    "items": 590,
+    "lifetime_soup_types": 0,
+    "matches": 293,
+    "max_if_let_depth": 2,
+    "max_impl_lines": 1150,
+    "max_match_arms": 27,
+    "max_nesting": 5,
+    "max_struct_fields": 5,
+    "max_type_lifetimes": 2,
+    "pub_fields": 15,
+    "pub_items": 236,
+    "rc_refcell": 0,
+    "structs": 78,
+    "unsafe_blocks": 12,
+    "unsafe_blocks_undocumented": 7,
+    "unsafe_fns": 1,
+    "unsafe_fns_undocumented": 0,
+    "unsafe_impls": 0,
+    "unwrap_calls": 8,
+    "shared_mut": 0,
+    "pub_item_ratio": 0.4,
+    "pub_field_ratio": 0.155,
+    "parse_errors": 0
+   },
+   "top": {
+    "big_impls": [
+     {
+      "file": "src/de.rs",
+      "line": 142,
+      "name": "Deserializer < R >",
+      "value": 1150
+     },
+     {
+      "file": "src/value/mod.rs",
+      "line": 293,
+      "name": "Value",
+      "value": 625
+     },
+     {
+      "file": "src/de.rs",
+      "line": 1507,
+      "name": "& mut Deserializer < R >",
+      "value": 529
+     }
+    ],
+    "deep_nesting": [
+     {
+      "file": "src/de.rs",
+      "line": 1102,
+      "name": "ignore_value",
+      "value": 5
+     },
+     {
+      "file": "src/de.rs",
+      "line": 1295,
+      "name": "ignore_raw_value",
+      "value": 5
+     }
+    ],
+    "huge_matches": [
+     {
+      "file": "src/error.rs",
+      "line": 361,
+      "name": "fmt",
+      "value": 27
+     }
+    ],
+    "undocumented_unsafe": [
+     {
+      "file": "src/raw.rs",
+      "line": 134,
+      "name": "from_already_validated_borrowed",
+      "value": 1
+     },
+     {
+      "file": "src/raw.rs",
+      "line": 143,
+      "name": "from_already_validated_owned",
+      "value": 1
+     },
+     {
+      "file": "src/raw.rs",
+      "line": 147,
+      "name": "into_owned",
+      "value": 1
+     },
+     {
+      "file": "src/read.rs",
+      "line": 779,
+      "name": "parse_str",
+      "value": 1
+     },
+     {
+      "file": "src/read.rs",
+      "line": 1072,
+      "name": "push_wtf8_codepoint",
+      "value": 1
+     },
+     {
+      "file": "src/ser.rs",
+      "line": 2250,
+      "name": "to_string",
+      "value": 1
+     },
+     {
+      "file": "src/ser.rs",
+      "line": 2269,
+      "name": "to_string_pretty",
+      "value": 1
+     }
+    ],
+    "unwrap_files": [
+     {
+      "file": "src/value/ser.rs",
+      "count": 3
+     },
+     {
+      "file": "src/raw.rs",
+      "count": 2
+     },
+     {
+      "file": "src/read.rs",
+      "count": 2
+     },
+     {
+      "file": "src/ser.rs",
+      "count": 2
+     },
+     {
+      "file": "src/lexical/bhcomp.rs",
+      "count": 1
+     },
+     {
+      "file": "src/lexical/parse.rs",
+      "count": 1
+     },
+     {
+      "file": "src/map.rs",
+      "count": 1
+     },
+     {
+      "file": "src/number.rs",
+      "count": 1
+     }
+    ],
+    "clone_files": [
+     {
+      "file": "src/map.rs",
+      "count": 1
+     }
+    ]
+   },
+   "seconds": 0.1
+  },
+  "complexity": {
+   "status": "ok",
+   "metrics": {
+    "files": 37,
+    "sloc": 18609,
+    "ploc": 12799,
+    "lloc": 1915,
+    "cloc": 4106,
+    "functions": 1088,
+    "cyclomatic_mean": 2.28,
+    "cyclomatic_p90": 5.0,
+    "cyclomatic_p99": 12.13,
+    "cyclomatic_max": 45.0,
+    "cognitive_mean": 0.83,
+    "cognitive_p90": 2.0,
+    "cognitive_p99": 10.13,
+    "cognitive_max": 27.0,
+    "fns_cognitive_over": 4,
+    "fns_cyclomatic_over": 21,
+    "fns_cognitive_over_pct": 0.37,
+    "fns_many_args": 3,
+    "mi_mean": 22.05,
+    "files_low_mi": 19,
+    "halstead_bugs": 58.8,
+    "halstead_effort_p90": 7182.42
+   },
+   "top": {
+    "cognitive": [
+     {
+      "file": "src/de.rs",
+      "line": 1295,
+      "name": "ignore_raw_value",
+      "cognitive": 27.0,
+      "cyclomatic": 45.0,
+      "sloc": 117.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 1102,
+      "name": "ignore_value",
+      "cognitive": 20.0,
+      "cyclomatic": 41.0,
+      "sloc": 111.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/read.rs",
+      "line": 981,
+      "name": "parse_unicode_escape",
+      "cognitive": 18.0,
+      "cyclomatic": 14.0,
+      "sloc": 74.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 2104,
+      "name": "next_key_seed",
+      "cognitive": 16.0,
+      "cyclomatic": 13.0,
+      "sloc": 40.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 2108,
+      "name": "has_next_key",
+      "cognitive": 14.0,
+      "cyclomatic": 11.0,
+      "sloc": 29.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 269,
+      "name": "peek_invalid_type",
+      "cognitive": 13.0,
+      "cyclomatic": 19.0,
+      "sloc": 49.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 639,
+      "name": "f64_from_parts",
+      "cognitive": 13.0,
+      "cyclomatic": 9.0,
+      "sloc": 34.0,
+      "nargs": 4.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 2051,
+      "name": "next_element_seed",
+      "cognitive": 12.0,
+      "cyclomatic": 11.0,
+      "sloc": 37.0,
+      "nargs": 3.0
+     },
+     {
+      "file": "src/read.rs",
+      "line": 714,
+      "name": "starts_with_ascii_token",
+      "cognitive": 12.0,
+      "cyclomatic": 6.0,
+      "sloc": 28.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 2571,
+      "name": "next",
+      "cognitive": 11.0,
+      "cyclomatic": 12.0,
+      "sloc": 45.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/lexical/algorithm.rs",
+      "line": 18,
+      "name": "fast_path",
+      "cognitive": 11.0,
+      "cyclomatic": 9.0,
+      "sloc": 53.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 2055,
+      "name": "has_next_element",
+      "cognitive": 10.0,
+      "cyclomatic": 9.0,
+      "sloc": 26.0,
+      "nargs": 1.0
+     },
+     {
+      "file": "src/lexical/math.rs",
+      "line": 388,
+      "name": "imul_pow5",
+      "cognitive": 10.0,
+      "cyclomatic": 6.0,
+      "sloc": 53.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 1511,
+      "name": "deserialize_any",
+      "cognitive": 9.0,
+      "cyclomatic": 20.0,
+      "sloc": 75.0,
+      "nargs": 2.0
+     },
+     {
+      "file": "src/de.rs",
+      "line": 462,
+      "name": "parse_integer",
+      "cognitive": 9.0,
+      "cyclomatic": 12.0,
+      "sloc": 46.0,
+      "nargs": 2.0
+     }
+    ],
+    "low_mi_files": [
+     {
+      "file": "src/error.rs",
+      "sloc": 557.0,
+      "cyclomatic": 103.0,
+      "cognitive": 23.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/ser.rs",
+      "sloc": 2285.0,
+      "cyclomatic": 397.0,
+      "cognitive": 56.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/number.rs",
+      "sloc": 820.0,
+      "cyclomatic": 155.0,
+      "cognitive": 40.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/raw.rs",
+      "sloc": 843.0,
+      "cyclomatic": 125.0,
+      "cognitive": 12.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/de.rs",
+      "sloc": 2834.0,
+      "cyclomatic": 581.0,
+      "cognitive": 303.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/read.rs",
+      "sloc": 1170.0,
+      "cyclomatic": 232.0,
+      "cognitive": 96.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/map.rs",
+      "sloc": 1189.0,
+      "cyclomatic": 134.0,
+      "cognitive": 8.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/lexical/math.rs",
+      "sloc": 883.0,
+      "cyclomatic": 111.0,
+      "cognitive": 59.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/value/mod.rs",
+      "sloc": 1069.0,
+      "cyclomatic": 112.0,
+      "cognitive": 35.0,
+      "mi": 0.0
+     },
+     {
+      "file": "src/value/ser.rs",
+      "sloc": 1063.0,
+      "cyclomatic": 222.0,
+      "cognitive": 26.0,
+      "mi": 0.0
+     }
+    ]
+   },
+   "seconds": 0.3
+  },
+  "history": {
+   "status": "ok",
+   "metrics": {
+    "days": 365,
+    "commits": 38,
+    "files_changed": 12,
+    "churn_p90": 7.9,
+    "hotspot_files": 0,
+    "top10_score_share": 0.995,
+    "hidden_coupling_pairs": 0
+   },
+   "top": {
+    "hotspots": [
+     {
+      "file": "src/de.rs",
+      "churn": 7,
+      "complexity": 303.0,
+      "score": 2121.0
+     },
+     {
+      "file": "src/read.rs",
+      "churn": 5,
+      "complexity": 96.0,
+      "score": 480.0
+     },
+     {
+      "file": "src/number.rs",
+      "churn": 8,
+      "complexity": 40.0,
+      "score": 320.0
+     },
+     {
+      "file": "src/lexical/math.rs",
+      "churn": 2,
+      "complexity": 59.0,
+      "score": 118.0
+     },
+     {
+      "file": "src/ser.rs",
+      "churn": 1,
+      "complexity": 56.0,
+      "score": 56.0
+     },
+     {
+      "file": "src/error.rs",
+      "churn": 2,
+      "complexity": 23.0,
+      "score": 46.0
+     },
+     {
+      "file": "src/raw.rs",
+      "churn": 3,
+      "complexity": 12.0,
+      "score": 36.0
+     },
+     {
+      "file": "src/value/mod.rs",
+      "churn": 1,
+      "complexity": 35.0,
+      "score": 35.0
+     },
+     {
+      "file": "src/value/ser.rs",
+      "churn": 1,
+      "complexity": 26.0,
+      "score": 26.0
+     },
+     {
+      "file": "src/lexical/algorithm.rs",
+      "churn": 1,
+      "complexity": 23.0,
+      "score": 23.0
+     },
+     {
+      "file": "src/map.rs",
+      "churn": 2,
+      "complexity": 8.0,
+      "score": 16.0
+     },
+     {
+      "file": "src/lib.rs",
+      "churn": 13,
+      "complexity": 0.0,
+      "score": 0.0
+     }
+    ],
+    "coupling": []
+   },
+   "seconds": 0.0
+  },
+  "depgraph": {
+   "status": "ok",
+   "metrics": {
+    "workspace_crates": 1,
+    "internal_edges": 0,
+    "max_fan_out": 0,
+    "max_fan_in": 0,
+    "crate_cycles": 0,
+    "total_deps": 45,
+    "dep_edges": 79
+   },
+   "top": {
+    "fan_out": [],
+    "fan_in": [],
+    "cycles": []
+   },
+   "seconds": 0.5
+  },
+  "unused_deps": {
+   "status": "ok",
+   "metrics": {
+    "unused": 0,
+    "machete_unused": 0,
+    "udeps_unused": 0,
+    "udeps_unused_normal": 0
+   },
+   "top": {
+    "machete": [],
+    "udeps": []
+   },
+   "seconds": 3.7
+  },
+  "clippy": {
+   "status": "ok",
+   "metrics": {
+    "warnings": 263,
+    "distinct_lints": 23,
+    "too_many_arguments": 0,
+    "type_complexity": 0,
+    "too_many_lines": 2,
+    "cognitive_complexity": 0,
+    "group_default": 2,
+    "group_pedantic": 252,
+    "group_perf": 1,
+    "group_style": 8,
+    "build_errors": 0,
+    "source_allows": 98,
+    "strip_allows": true
+   },
+   "top": {
+    "lints": [
+     {
+      "lint": "doc_markdown",
+      "count": 65,
+      "group": "pedantic"
+     },
+     {
+      "lint": "must_use_candidate",
+      "count": 62,
+      "group": "pedantic"
+     },
+     {
+      "lint": "missing_errors_doc",
+      "count": 32,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_lossless",
+      "count": 31,
+      "group": "pedantic"
+     },
+     {
+      "lint": "elidable_lifetime_names",
+      "count": 26,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_precision_loss",
+      "count": 6,
+      "group": "pedantic"
+     },
+     {
+      "lint": "uninlined_format_args",
+      "count": 5,
+      "group": "pedantic"
+     },
+     {
+      "lint": "cast_sign_loss",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "manual_range_contains",
+      "count": 4,
+      "group": "style"
+     },
+     {
+      "lint": "cast_possible_truncation",
+      "count": 4,
+      "group": "pedantic"
+     },
+     {
+      "lint": "items_after_statements",
+      "count": 3,
+      "group": "pedantic"
+     },
+     {
+      "lint": "should_implement_trait",
+      "count": 2,
+      "group": "style"
+     },
+     {
+      "lint": "cast_possible_wrap",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "single_match_else",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "too_many_lines",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "redundant_else",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "match_like_matches_macro",
+      "count": 2,
+      "group": "style"
+     },
+     {
+      "lint": "return_self_not_must_use",
+      "count": 2,
+      "group": "pedantic"
+     },
+     {
+      "lint": "explicit_auto_deref",
+      "count": 2,
+      "group": "default"
+     },
+     {
+      "lint": "checked_conversions",
+      "count": 2,
+      "group": "pedantic"
+     }
+    ],
+    "too_many_lines": [
+     {
+      "file": "src/de.rs",
+      "line": 1102,
+      "message": "this function has too many lines (102/80)"
+     },
+     {
+      "file": "src/value/de.rs",
+      "line": 24,
+      "message": "this function has too many lines (104/80)"
+     }
+    ],
+    "source_allows": [
+     {
+      "lint": "float_cmp",
+      "count": 4
+     },
+     {
+      "lint": "assertions_on_result_states",
+      "count": 3
+     },
+     {
+      "lint": "cast_precision_loss",
+      "count": 3
+     },
+     {
+      "lint": "excessive_precision",
+      "count": 3
+     },
+     {
+      "lint": "let_underscore_untyped",
+      "count": 3
+     },
+     {
+      "lint": "shadow_unrelated",
+      "count": 3
+     },
+     {
+      "lint": "too_many_lines",
+      "count": 3
+     },
+     {
+      "lint": "uninlined_format_args",
+      "count": 3
+     },
+     {
+      "lint": "unreadable_literal",
+      "count": 3
+     },
+     {
+      "lint": "unseparated_literal_suffix",
+      "count": 3
+     },
+     {
+      "lint": "needless_lifetimes",
+      "count": 3
+     },
+     {
+      "lint": "items_after_statements",
+      "count": 2
+     },
+     {
+      "lint": "cast_lossless",
+      "count": 2
+     },
+     {
+      "lint": "cast_possible_truncation",
+      "count": 2
+     },
+     {
+      "lint": "cast_possible_wrap",
+      "count": 2
+     }
+    ]
+   },
+   "seconds": 3.8
+  },
+  "modules": {
+   "status": "ok",
+   "metrics": {
+    "modules": 20,
+    "items": 770,
+    "module_edges": 26,
+    "cycles": 2,
+    "modules_in_cycles": 4,
+    "largest_cycle": 2,
+    "max_fan_out": 4,
+    "max_fan_in": 8,
+    "reach_in_edges": 16,
+    "crates_analyzed": 1
+   },
+   "top": {
+    "cycles": [
+     {
+      "crate": "serde_json",
+      "modules": [
+       "serde_json::de",
+       "serde_json::number"
+      ],
+      "size": 2
+     },
+     {
+      "crate": "serde_json",
+      "modules": [
+       "serde_json::map",
+       "serde_json::value"
+      ],
+      "size": 2
+     }
+    ],
+    "fan_out": [
+     {
+      "crate": "serde_json",
+      "module": "serde_json::value",
+      "fan_out": 4
+     },
+     {
+      "crate": "serde_json",
+      "module": "serde_json::de",
+      "fan_out": 3
+     },
+     {
+      "crate": "serde_json",
+      "module": "serde_json::read",
+      "fan_out": 3
+     },
+     {
+      "crate": "serde_json",
+      "module": "serde_json::value::de",
+      "fan_out": 3
+     },
+     {
+      "crate": "serde_json",
+      "module": "serde_json::map",
+      "fan_out": 2
+     }
+    ],
+    "reach_in": [
+     {
+      "crate": "serde_json",
+      "from": "serde_json::de",
+      "to": "serde_json::error::ErrorCode",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "serde_json",
+      "from": "serde_json::de",
+      "to": "serde_json::read",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "serde_json",
+      "from": "serde_json::de::Deserializer::error",
+      "to": "serde_json::error::ErrorCode",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "serde_json",
+      "from": "serde_json::de::Deserializer::peek_error",
+      "to": "serde_json::error::ErrorCode",
+      "vis": "pub(crate)"
+     },
+     {
+      "crate": "serde_json",
+      "from": "serde_json::error",
+      "to": "serde_json::io",
+      "vis": "pub(crate)"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 8.2
+  },
+  "llvm_lines": {
+   "status": "ok",
+   "metrics": {
+    "llvm_lines": 33537,
+    "copies": 1134,
+    "functions": 837,
+    "copies_per_fn": 1.35,
+    "max_copies": 41,
+    "own_lines": 12062,
+    "own_copies": 435,
+    "own_max_copies": 19
+   },
+   "top": {
+    "by_copies": [
+     {
+      "crate": "serde_json",
+      "lines": 384,
+      "copies": 41,
+      "fn": "core::ptr::drop_glue"
+     },
+     {
+      "crate": "serde_json",
+      "lines": 137,
+      "copies": 19,
+      "fn": "<serde_json::value::Value as core::convert::From>::from"
+     },
+     {
+      "crate": "serde_json",
+      "lines": 124,
+      "copies": 16,
+      "fn": "<serde_json::value::Value as core::cmp::PartialEq>::eq"
+     },
+     {
+      "crate": "serde_json",
+      "lines": 111,
+      "copies": 13,
+      "fn": "<&mut serde_json::value::Value as core::cmp::PartialEq>::eq"
+     },
+     {
+      "crate": "serde_json",
+      "lines": 111,
+      "copies": 13,
+      "fn": "<&serde_json::value::Value as core::cmp::PartialEq>::eq"
+     }
+    ],
+    "own_by_copies": [
+     {
+      "crate": "serde_json",
+      "lines": 137,
+      "copies": 19,
+      "fn": "<serde_json::value::Value as core::convert::From>::from"
+     },
+     {
+      "crate": "serde_json",
+      "lines": 124,
+      "copies": 16,
+      "fn": "<serde_json::value::Value as core::cmp::PartialEq>::eq"
+     },
+     {
+      "crate": "serde_json",
+      "lines": 167,
+      "copies": 11,
+      "fn": "<serde_json::number::Number as core::convert::From>::from"
+     },
+     {
+      "crate": "serde_json",
+      "lines": 202,
+      "copies": 5,
+      "fn": "serde_json::read::error"
+     },
+     {
+      "crate": "serde_json",
+      "lines": 618,
+      "copies": 3,
+      "fn": "<serde_json::read::SliceRead>::parse_str_bytes"
+     },
+     {
+      "crate": "serde_json",
+      "lines": 338,
+      "copies": 2,
+      "fn": "serde_json::ser::format_escaped_str_contents"
+     },
+     {
+      "crate": "serde_json",
+      "lines": 304,
+      "copies": 2,
+      "fn": "<serde_json::value::Value as serde_core::ser::Serialize>::serialize"
+     },
+     {
+      "crate": "serde_json",
+      "lines": 151,
+      "copies": 2,
+      "fn": "serde_json::de::from_trait"
+     },
+     {
+      "crate": "serde_json",
+      "lines": 140,
+      "copies": 2,
+      "fn": "<serde_json::de::MapAccess as serde_core::de::MapAccess>::next_key_seed"
+     },
+     {
+      "crate": "serde_json",
+      "lines": 122,
+      "copies": 2,
+      "fn": "<serde_json::de::MapKey as serde_core::de::Deserializer>::deserialize_any"
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 4.5
+  },
+  "geiger": {
+   "status": "ok",
+   "metrics": {
+    "own_unsafe": 75,
+    "deps_unsafe": 2921,
+    "packages": 5,
+    "forbid_unsafe": 0
+   },
+   "top": {
+    "own": [
+     {
+      "crate": "serde_json",
+      "unsafe_used": 75
+     }
+    ],
+    "deps": [
+     {
+      "package": "memchr",
+      "unsafe_used": 2138
+     },
+     {
+      "package": "zmij",
+      "unsafe_used": 629
+     },
+     {
+      "package": "itoa",
+      "unsafe_used": 149
+     },
+     {
+      "package": "serde_core",
+      "unsafe_used": 5
+     }
+    ],
+    "failures": []
+   },
+   "seconds": 4.6
+  }
+ },
+ "commit": "fb0e0849a5f39efdf2847519d762fd130ec9f290",
+ "commit_date": "2026-12-06T19:07:56-08:00",
+ "workspace": ".",
+ "analyzed_crates": [
+  "serde_json"
+ ],
+ "duration_s": 27.4,
+ "summary": {
+  "kloc": 18.6,
+  "clippy_per_kloc": 14.13,
+  "pedantic_per_kloc": 13.54,
+  "allows_per_kloc": 5.27,
+  "too_many_arguments": 0,
+  "type_complexity": 0,
+  "too_many_lines": 2,
+  "cognitive_complexity": 0,
+  "cognitive_p90": 2.0,
+  "cyclomatic_p90": 5.0,
+  "cognitive_max": 27.0,
+  "fns_cognitive_over_pct": 0.37,
+  "mi_mean": 22.05,
+  "files_low_mi": 19,
+  "max_nesting": 5,
+  "llvm_lines_per_kloc": 1802.19,
+  "copies_per_fn": 1.35,
+  "own_max_copies": 19,
+  "module_cycles": 2,
+  "modules_in_cycles": 4,
+  "reach_in_per_kloc": 0.86,
+  "workspace_crates": 1,
+  "total_deps": 45,
+  "unused_deps": 0,
+  "clone_per_kloc": 0.05,
+  "unwrap_per_kloc": 0.7,
+  "shared_mut_per_kloc": 0.0,
+  "huge_matches": 1,
+  "deep_if_let": 0,
+  "god_structs": 0,
+  "big_impls": 3,
+  "pub_item_ratio": 0.4,
+  "lifetime_soup": 0,
+  "undocumented_unsafe": 7,
+  "geiger_own_unsafe": 75,
+  "geiger_deps_unsafe": 2921,
+  "hotspot_files": 0,
+  "hidden_coupling": 0,
+  "commits_1y": 38
+ },
+ "tools": {
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "clippy": "clippy 0.1.100 (20ddd01716 2026-11-25)",
+  "nightly": "rustc 1.102.0-nightly (0d885462f 2026-12-07)",
+  "rust-code-analysis": "rust-code-analysis-cli 0.0.25"
+ }
+}
