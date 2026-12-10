@@ -13,6 +13,29 @@ ROW_RE = re.compile(r"^\s*(\d+)\s+\(([\d.]+)%,\s*[\d.]+%\)\s+(\d+)\s+\(([\d.]+)%
 TOTAL_RE = re.compile(r"^\s*(\d+)\s+(\d+)\s+\(TOTAL\)")
 
 
+HASH_RE = re.compile(r"\[[0-9a-f]{8,}\]")
+
+
+def normalize(name: str) -> str:
+    """Group monomorphizations the way older llvm-lines did: drop v0-mangling crate hashes
+    (`core[dae7..]`) and generic arguments (`::<f32>`, `Iter<T>`)."""
+    name = HASH_RE.sub("", name)
+    out, depth = [], 0
+    for i, ch in enumerate(name):
+        if ch == "<":
+            # a generic list follows an identifier or `::`; a qualified path `<T as Tr>` does not
+            prev = name[:i].rstrip()
+            if depth or (prev and (prev[-1].isalnum() or prev[-1] in "_:")):
+                depth += 1
+                continue
+        elif ch == ">" and depth:
+            depth -= 1
+            continue
+        if not depth:
+            out.append(ch)
+    return "".join(out).replace("::::", "::").removesuffix("::")
+
+
 def parse(out: str, crate: str, allow_empty: bool = False) -> dict:
     total_lines = total_copies = 0
     rows = []
@@ -20,7 +43,13 @@ def parse(out: str, crate: str, allow_empty: bool = False) -> dict:
         if m := TOTAL_RE.match(line):
             total_lines, total_copies = int(m.group(1)), int(m.group(2))
         elif m := ROW_RE.match(line):
-            rows.append({"lines": int(m.group(1)), "copies": int(m.group(3)), "fn": m.group(5).strip()})
+            rows.append({"lines": int(m.group(1)), "copies": int(m.group(3)), "fn": normalize(m.group(5).strip())})
+    grouped: dict[str, dict] = {}
+    for r in rows:
+        g = grouped.setdefault(r["fn"], {"lines": 0, "copies": 0, "fn": r["fn"]})
+        g["lines"] += r["lines"]
+        g["copies"] += r["copies"]
+    rows = list(grouped.values())
     if not rows:
         if not allow_empty:
             raise CheckError("no llvm-lines rows")

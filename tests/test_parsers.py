@@ -66,6 +66,23 @@ class Parsers(unittest.TestCase):
         self.assertEqual((r["llvm_lines"], r["copies"], r["functions"]), (8261, 322, 3))
         self.assertEqual((r["own_lines"], r["own_copies"], r["own_max_copies"]), (160, 9, 8))
 
+    def test_llvm_lines_v0_mangling(self):
+        out = """  Lines               Copies             Function name
+  -----               ------             -------------
+  7820                321                (TOTAL)
+    12 (0.2%, 88.9%)    1 (0.3%, 61.1%)  smelly[8f49dfd0a9fcd9f8]::generic_sum::<f32>
+    12 (0.2%, 89.0%)    1 (0.3%, 61.4%)  smelly[8f49dfd0a9fcd9f8]::generic_sum::<f64>
+     7 (0.1%, 96.1%)    1 (0.3%, 80.1%)  smelly[8f49dfd0a9fcd9f8]::generic_sum::<f32>::{closure#0}
+    97 (1.2%, 30.4%)    1 (0.3%,  3.4%)  <core[dae7ea8d17805511]::slice::iter::Iter<f32> as core[dae7ea8d17805511]::iter::traits::iterator::Iterator>::fold::<f64, F>
+    97 (1.2%, 31.6%)    1 (0.3%,  3.7%)  <core[dae7ea8d17805511]::slice::iter::Iter<f64> as core[dae7ea8d17805511]::iter::traits::iterator::Iterator>::fold::<f64, G>
+"""
+        r = llvm_lines.parse(out, "smelly")
+        names = {x["fn"]: x["copies"] for x in r["_by_copies"]}
+        self.assertEqual(names["smelly::generic_sum"], 2)
+        self.assertEqual(names["smelly::generic_sum::{closure#0}"], 1)
+        self.assertEqual(names["<core::slice::iter::Iter as core::iter::traits::iterator::Iterator>::fold"], 2)
+        self.assertEqual(r["own_max_copies"], 2)
+
     def test_depgraph(self):
         dot = 'digraph {\n    0 [ label = "a" shape = box]\n    1 [ label = "b" shape = box]\n    0 -> 1 [ ]\n}\n'
         names, edges = depgraph.parse_dot(dot)
