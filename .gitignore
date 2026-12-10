@@ -1,0 +1,7 @@
+/work/
+/out/
+target/
+__pycache__/
+*.pyc
+fixtures/smelly/Cargo.lock
+/.cache/

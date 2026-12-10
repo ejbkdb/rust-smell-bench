@@ -1,0 +1,5 @@
+# Deliberately smelly workspace used by tests/test_checks.py.
+# Every check in bench/checks must find at least one issue here.
+[workspace]
+resolver = "2"
+members = ["smelly", "smelly-util"]

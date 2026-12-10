@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rust Smell Bench</title>
+<meta name="description" content="Code-smell benchmarks for the most-used Rust crates: clippy, complexity, structure, Rust-specific smells, unsafe and history.">
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #666666;
+  --grid: #e7e7e7; --axis: #c2c2c2; --ring: rgba(11,11,11,0.10);
+  --series: #257de0; --accent-wash: #cce3fd;
+  --good: #0aac23; --warning: #fbb315; --critical: #dc3c3d;
+  --h0: #ffffff; --h1: #cce3fd; --h2: #9dc8f7; --h3: #6aabf1; --h4: #338ced; --h5: #1b64be; --h6: #0f4a96;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+    --grid: #303030; --axis: #474747; --ring: rgba(255,255,255,0.10);
+    --series: #338ced; --accent-wash: #0e3d7e;
+    --h0: #191919; --h1: #0e3d7e; --h2: #0f4a96; --h3: #1757ac; --h4: #1b64be; --h5: #2370cd; --h6: #338ced;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+  --grid: #303030; --axis: #474747; --ring: rgba(255,255,255,0.10);
+  --series: #338ced; --accent-wash: #0e3d7e;
+  --h0: #191919; --h1: #0e3d7e; --h2: #0f4a96; --h3: #1757ac; --h4: #1b64be; --h5: #2370cd; --h6: #338ced;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1280px; margin: 0 auto; padding: 24px 16px 64px; }
+header h1 { font-size: 22px; margin: 0 0 4px; }
+header p { margin: 0; color: var(--ink-2); }
+a { color: var(--series); }
+.card { background: var(--surface); border: 1px solid var(--ring); border-radius: 10px; padding: 16px; margin-top: 16px; }
+.card h2 { font-size: 15px; margin: 0 0 2px; }
+.card .sub { color: var(--ink-2); font-size: 13px; margin: 0 0 12px; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 4px; }
+.tab { border: 1px solid var(--ring); background: transparent; color: var(--ink); border-radius: 999px;
+  padding: 4px 12px; cursor: pointer; font: inherit; font-size: 13px; }
+.tab[aria-selected="true"] { background: var(--ink); color: var(--surface); }
+select { font: inherit; font-size: 13px; padding: 4px 8px; border-radius: 6px; border: 1px solid var(--ring);
+  background: var(--surface); color: var(--ink); max-width: 100%; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 13px; }
+th, td { padding: 6px 8px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--grid); }
+th { color: var(--ink-2); font-weight: 600; cursor: pointer; user-select: none; position: sticky; top: 0; background: var(--surface); }
+th:first-child, td:first-child { text-align: left; position: sticky; left: 0; background: var(--surface); z-index: 1; }
+th .arrow { opacity: .7; }
+td.num { font-variant-numeric: tabular-nums; }
+tr.row { cursor: pointer; }
+tr.row:hover td:first-child { text-decoration: underline; }
+tr.row.sel td:first-child { font-weight: 700; }
+.rank { color: var(--ink-2); display: inline-block; min-width: 2.2em; }
+.stale { color: var(--ink-2); font-size: 11px; margin-left: 4px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 860px) { .grid2 { grid-template-columns: 1fr; } }
+svg text { fill: var(--ink-2); font-size: 11px; }
+svg .lbl { fill: var(--ink); font-size: 12px; }
+svg .val { fill: var(--ink); font-size: 11px; font-variant-numeric: tabular-nums; }
+.tip { position: fixed; pointer-events: none; background: var(--surface); color: var(--ink); border: 1px solid var(--ring);
+  border-radius: 8px; padding: 8px 10px; font-size: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.12); display: none; z-index: 10; max-width: 320px; }
+.tip b { font-variant-numeric: tabular-nums; }
+.status { display: inline-flex; gap: 4px; align-items: center; font-size: 12px; margin: 2px 8px 2px 0; }
+.dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+.detail h3 { font-size: 13px; margin: 14px 0 4px; }
+.detail ol { margin: 0; padding-left: 20px; font-size: 12px; }
+.detail li { margin: 2px 0; overflow-wrap: anywhere; }
+.detail code { font-size: 11.5px; }
+.muted { color: var(--ink-2); }
+.empty { color: var(--ink-2); padding: 24px 0; text-align: center; }
+footer { color: var(--ink-2); font-size: 12px; margin-top: 24px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Rust Smell Bench</h1>
+    <p id="meta">Loading…</p>
+  </header>
+
+  <section class="card">
+    <h2>Leaderboard</h2>
+    <p class="sub">Most-used crates.io repositories, one row each. Stronger shading = more of the smell, relative to the other repos in that column. Click a header to sort, a repo for details.</p>
+    <div class="controls"><div class="tabs" id="groups" role="tablist"></div></div>
+    <div class="table-wrap"><table id="board"></table></div>
+  </section>
+
+  <div class="grid2">
+    <section class="card">
+      <h2 id="bars-title">Metric by repo</h2>
+      <p class="sub" id="bars-sub"></p>
+      <div class="controls"><select id="metric" aria-label="Metric"></select></div>
+      <div id="bars"></div>
+    </section>
+    <section class="card">
+      <h2 id="trend-title">Trend</h2>
+      <p class="sub" id="trend-sub">One point per weekly run.</p>
+      <div class="controls">
+        <select id="trend-repo" aria-label="Repository"></select>
+        <select id="trend-metric" aria-label="Metric"></select>
+      </div>
+      <div id="trend"></div>
+    </section>
+  </div>
+
+  <section class="card detail" id="detail">
+    <h2>Repository detail</h2>
+    <p class="sub">Select a repo in the leaderboard.</p>
+  </section>
+
+  <footer id="footer"></footer>
+</main>
+<div class="tip" id="tip"></div>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const state = { latest: null, history: {}, group: "clippy", sort: { key: "rank", dir: 1 }, metric: null, repo: null };
+const GROUPS = [["clippy", "Clippy"], ["complexity", "Complexity"], ["generics", "Generics"], ["structure", "Structure & coupling"],
+  ["smells", "Rust smells"], ["unsafe", "Unsafe"], ["history", "History"]];
+const fmt = (v) => v == null ? "–" : typeof v === "number" ? (Math.abs(v) >= 1000 ? v.toLocaleString(undefined, { maximumFractionDigits: 0 })
+  : (+v.toFixed(2)).toString()) : String(v);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+// ---------- tooltip
+const tip = $("#tip");
+function showTip(html, ev) {
+  tip.innerHTML = html; tip.style.display = "block";
+  const r = tip.getBoundingClientRect();
+  let x = ev.clientX + 14, y = ev.clientY + 14;
+  if (x + r.width > innerWidth - 8) x = ev.clientX - r.width - 14;
+  if (y + r.height > innerHeight - 8) y = ev.clientY - r.height - 14;
+  tip.style.left = x + "px"; tip.style.top = y + "px";
+}
+const hideTip = () => { tip.style.display = "none"; };
+
+// ---------- helpers
+const metricDefs = () => state.latest.metrics;
+const def = (k) => metricDefs().find((m) => m.key === k);
+const label = (k) => def(k)?.label ?? k;
+function heatLevel(values, v, better) {
+  if (v == null || better === "none") return null;
+  const xs = values.filter((x) => x != null);
+  if (xs.length < 2) return null;
+  const min = Math.min(...xs), max = Math.max(...xs);
+  if (max === min) return 0;
+  let t = (v - min) / (max - min);
+  if (better === "higher") t = 1 - t;
+  return Math.round(t * 6);
+}
+
+// ---------- leaderboard
+function renderTabs() {
+  $("#groups").innerHTML = GROUPS.map(([g, name]) =>
+    `<button class="tab" role="tab" data-g="${g}" aria-selected="${g === state.group}">${name}</button>`).join("");
+  $("#groups").onclick = (e) => {
+    const g = e.target.dataset?.g; if (!g) return;
+    state.group = g; renderTabs(); renderBoard();
+  };
+}
+
+function renderBoard() {
+  const cols = ["kloc", ...metricDefs().filter((m) => m.group === state.group).map((m) => m.key)];
+  const repos = [...state.latest.repos];
+  const { key, dir } = state.sort;
+  repos.sort((a, b) => {
+    const va = key === "rank" ? (a.rank ?? 1e9) : key === "repo" ? a.repo : a.summary?.[key];
+    const vb = key === "rank" ? (b.rank ?? 1e9) : key === "repo" ? b.repo : b.summary?.[key];
+    if (va == null && vb == null) return 0; if (va == null) return 1; if (vb == null) return -1;
+    return (va > vb ? 1 : va < vb ? -1 : 0) * dir;
+  });
+  const colVals = Object.fromEntries(cols.map((c) => [c, state.latest.repos.map((r) => r.summary?.[c])]));
+  const arrow = (k) => state.sort.key === k ? `<span class="arrow">${state.sort.dir > 0 ? " ▲" : " ▼"}</span>` : "";
+  let html = `<thead><tr><th data-k="rank">Repository${arrow("rank")}</th>` +
+    cols.map((c) => `<th data-k="${c}" title="${esc(c)}">${esc(label(c))}${arrow(c)}</th>`).join("") + "</tr></thead><tbody>";
+  for (const r of repos) {
+    html += `<tr class="row${r.repo === state.repo ? " sel" : ""}" data-repo="${esc(r.repo)}"><td><span class="rank">${r.rank ?? ""}</span>${esc(r.repo)}` +
+      (r.stale ? `<span class="stale">(from ${esc((r.ran_at || "").slice(0, 10))})</span>` : "") +
+      (r.runner === "local" ? `<span class="stale" title="Produced on a maintainer's machine, not in CI">(local)</span>` : "") + (r.error ? `<span class="stale">(failed)</span>` : "") + "</td>";
+    for (const c of cols) {
+      const v = r.summary?.[c];
+      const lvl = c === "kloc" ? null : heatLevel(colVals[c], v, def(c)?.better);
+      const style = lvl == null ? "" : `background:var(--h${lvl});${lvl >= 4 ? "color:#fff" : ""}`;
+      html += `<td class="num" style="${style}">${fmt(v)}</td>`;
+    }
+    html += "</tr>";
+  }
+  $("#board").innerHTML = html + "</tbody>";
+  $("#board thead").onclick = (e) => {
+    const k = e.target.closest("th")?.dataset.k; if (!k) return;
+    state.sort = { key: k, dir: state.sort.key === k ? -state.sort.dir : (k === "rank" ? 1 : -1) };
+    if (k !== "rank") { state.metric = k; $("#metric").value = k; renderBars(); }
+    renderBoard();
+  };
+  $("#board tbody").onclick = (e) => {
+    const repo = e.target.closest("tr")?.dataset.repo; if (!repo) return;
+    selectRepo(repo);
+  };
+}
+
+// ---------- bars: one metric across repos
+function renderBars() {
+  const k = state.metric, d = def(k);
+  $("#bars-title").textContent = `${label(k)} by repo`;
+  $("#bars-sub").textContent = d.better === "higher" ? "Higher is better." : d.better === "lower" ? "Lower is better." : "";
+  const rows = state.latest.repos.filter((r) => r.summary?.[k] != null)
+    .map((r) => ({ repo: r.repo, v: r.summary[k] })).sort((a, b) => b.v - a.v);
+  if (!rows.length) { $("#bars").innerHTML = `<div class="empty">No data for this metric yet.</div>`; return; }
+  const W = Math.max(320, $("#bars").clientWidth || 560), rowH = 22, labW = Math.min(190, W * 0.38), valW = 56;
+  const H = rows.length * rowH + 8, max = Math.max(...rows.map((r) => r.v), 0) || 1;
+  const x = (v) => (Math.max(v, 0) / max) * (W - labW - valW - 8);
+  let s = `<svg width="${W}" height="${H}" role="img" aria-label="${esc(label(k))} by repository">`;
+  rows.forEach((r, i) => {
+    const y = i * rowH + 4, w = Math.max(x(r.v), r.v > 0 ? 2 : 0);
+    const name = r.repo.length > 28 ? r.repo.slice(0, 27) + "…" : r.repo;
+    s += `<g class="bar" data-i="${i}">
+      <rect x="0" y="${y}" width="${W}" height="${rowH}" fill="transparent"/>
+      <text class="lbl" x="${labW - 8}" y="${y + 15}" text-anchor="end">${esc(name)}</text>
+      <path d="M${labW},${y + 4} h${Math.max(w - 4, 0)} a4,4 0 0 1 4,4 v${rowH - 16} a4,4 0 0 1 -4,4 h-${Math.max(w - 4, 0)} z" fill="var(--series)" ${w ? "" : 'opacity="0"'}/>
+      <text class="val" x="${labW + w + 6}" y="${y + 15}">${fmt(r.v)}</text></g>`;
+  });
+  s += `<line x1="${labW}" x2="${labW}" y1="0" y2="${H}" stroke="var(--axis)"/></svg>`;
+  $("#bars").innerHTML = s;
+  $("#bars").querySelectorAll(".bar").forEach((g) => {
+    const r = rows[+g.dataset.i];
+    g.onmousemove = (e) => showTip(`${esc(r.repo)}<br>${esc(label(k))}: <b>${fmt(r.v)}</b>`, e);
+    g.onmouseleave = hideTip;
+    g.onclick = () => selectRepo(r.repo);
+    g.style.cursor = "pointer";
+  });
+}
+
+// ---------- trend: one repo, one metric over time
+function renderTrend() {
+  const repo = $("#trend-repo").value, k = $("#trend-metric").value;
+  const series = (state.history[repo] || []).filter((e) => e.summary?.[k] != null)
+    .map((e) => ({ date: e.date, v: e.summary[k], commit: e.commit, runner: e.runner }));
+  $("#trend-title").textContent = `${label(k)} over time`;
+  $("#trend-sub").textContent = `${repo} · one point per run`;
+  if (series.length < 2) {
+    $("#trend").innerHTML = `<div class="empty">${series.length ? `One run so far (${fmt(series[0].v)} on ${series[0].date}). The line appears after the next weekly run.` : "No data yet."}</div>`;
+    return;
+  }
+  const W = Math.max(320, $("#trend").clientWidth || 560), H = 220, m = { l: 48, r: 16, t: 12, b: 28 };
+  const ts = series.map((p) => Date.parse(p.date)), t0 = Math.min(...ts), t1 = Math.max(...ts);
+  const vs = series.map((p) => p.v); let lo = Math.min(0, ...vs), hi = Math.max(...vs); if (hi === lo) hi = lo + 1;
+  const X = (t) => m.l + ((t - t0) / (t1 - t0 || 1)) * (W - m.l - m.r);
+  const Y = (v) => H - m.b - ((v - lo) / (hi - lo)) * (H - m.t - m.b);
+  let s = `<svg width="${W}" height="${H}" role="img" aria-label="${esc(label(k))} over time for ${esc(repo)}">`;
+  for (let i = 0; i <= 4; i++) {
+    const v = lo + (hi - lo) * i / 4, y = Y(v);
+    s += `<line x1="${m.l}" x2="${W - m.r}" y1="${y}" y2="${y}" stroke="${i ? "var(--grid)" : "var(--axis)"}"/>` +
+      `<text x="${m.l - 6}" y="${y + 4}" text-anchor="end">${fmt(v)}</text>`;
+  }
+  const ticks = series.length <= 6 ? series : series.filter((_, i) => i % Math.ceil(series.length / 6) === 0);
+  ticks.forEach((p) => { s += `<text x="${X(Date.parse(p.date))}" y="${H - 8}" text-anchor="middle">${p.date.slice(5)}</text>`; });
+  s += `<path d="${series.map((p, i) => `${i ? "L" : "M"}${X(Date.parse(p.date))},${Y(p.v)}`).join("")}" fill="none" stroke="var(--series)" stroke-width="2"/>`;
+  series.forEach((p) => { s += `<circle cx="${X(Date.parse(p.date))}" cy="${Y(p.v)}" r="4" fill="var(--series)" stroke="var(--surface)" stroke-width="2"/>`; });
+  s += `<line id="xhair" y1="${m.t}" y2="${H - m.b}" stroke="var(--axis)" stroke-dasharray="3 3" visibility="hidden"/>` +
+    `<rect id="trend-hit" x="${m.l}" y="0" width="${W - m.l - m.r}" height="${H}" fill="transparent"/></svg>`;
+  $("#trend").innerHTML = s;
+  const hit = $("#trend-hit"), xh = $("#xhair");
+  hit.onmousemove = (e) => {
+    const bx = e.offsetX; let best = series[0];
+    for (const p of series) if (Math.abs(X(Date.parse(p.date)) - bx) < Math.abs(X(Date.parse(best.date)) - bx)) best = p;
+    const px = X(Date.parse(best.date)); xh.setAttribute("x1", px); xh.setAttribute("x2", px); xh.setAttribute("visibility", "visible");
+    showTip(`${best.date} · <code>${esc((best.commit || "").slice(0, 8))}</code>${best.runner === "local" ? " · local" : ""}<br>${esc(label(k))}: <b>${fmt(best.v)}</b>`, e);
+  };
+  hit.onmouseleave = () => { hideTip(); xh.setAttribute("visibility", "hidden"); };
+}
+
+// ---------- detail
+const STATUS = { ok: ["var(--good)", "✓ ok"], partial: ["var(--warning)", "◐ partial"], failed: ["var(--critical)", "✕ failed"], error: ["var(--critical)", "✕ error"] };
+const TOPS = [
+  ["complexity", "cognitive", "Most complex functions (cognitive)", (x) => `<code>${esc(x.file)}:${x.line}</code> ${esc(x.name)} · cognitive ${fmt(x.cognitive)}, cyclomatic ${fmt(x.cyclomatic)}`],
+  ["history", "hotspots", "Churn × complexity hotspots", (x) => `<code>${esc(x.file)}</code> · ${x.churn} commits × ${fmt(x.complexity)} = ${fmt(x.score)}`],
+  ["history", "coupling", "Hidden coupling (change together, unrelated modules)", (x) => `<code>${esc(x.a)}</code> ⇄ <code>${esc(x.b)}</code> · ${x.together}× (${Math.round(x.confidence * 100)}%)`],
+  ["clippy", "lints", "Top clippy lints", (x) => `${esc(x.lint)} <span class="muted">(${esc(x.group)})</span> · ${x.count}`],
+  ["clippy", "source_allows", "Lints suppressed in source", (x) => `${esc(x.lint)} · ${x.count}`],
+  ["modules", "cycles", "Module cycles", (x) => `${esc(x.crate)}: ${x.modules.map(esc).join(" → ")}`],
+  ["modules", "reach_in", "Reach-in uses of non-pub items", (x) => `<code>${esc(x.from)}</code> → <code>${esc(x.to)}</code> (${esc(x.vis)})`],
+  ["llvm_lines", "own_by_copies", "Most-monomorphized own functions", (x) => `<code>${esc(x.fn)}</code> · ${x.copies} copies, ${fmt(x.lines)} lines`],
+  ["unused_deps", "udeps", "Unused dependencies (udeps)", (x) => `${esc(x.crate)}: ${esc(x.dep)} (${esc(x.kind)})`],
+  ["unused_deps", "machete", "Unused dependencies (machete)", (x) => `${esc(x.crate)}: ${esc(x.dep)}`],
+  ["smells", "unwrap_files", "unwrap/expect by file", (x) => `<code>${esc(x.file)}</code> · ${x.count}`],
+  ["smells", "clone_files", ".clone() by file", (x) => `<code>${esc(x.file)}</code> · ${x.count}`],
+  ["smells", "god_structs", "God structs", (x) => `<code>${esc(x.file)}:${x.line}</code> ${esc(x.name)} · ${x.value} fields`],
+  ["smells", "big_impls", "Huge impl blocks", (x) => `<code>${esc(x.file)}:${x.line}</code> ${esc(x.name)} · ${x.value} lines`],
+  ["smells", "huge_matches", "Huge matches", (x) => `<code>${esc(x.file)}:${x.line}</code> in ${esc(x.name)} · ${x.value} arms`],
+  ["smells", "deep_nesting", "Deepest nesting", (x) => `<code>${esc(x.file)}:${x.line}</code> ${esc(x.name)} · depth ${x.value}`],
+  ["smells", "deep_if_let", "Deep if-let chains", (x) => `<code>${esc(x.file)}:${x.line}</code> ${esc(x.name)} · depth ${x.value}`],
+  ["smells", "lifetime_soup", "Lifetime soup", (x) => `<code>${esc(x.file)}:${x.line}</code> ${esc(x.name)} · ${x.value} lifetimes`],
+  ["smells", "undocumented_unsafe", "unsafe without SAFETY comment", (x) => `<code>${esc(x.file)}:${x.line}</code> in ${esc(x.name)}`],
+];
+
+async function selectRepo(repo) {
+  state.repo = repo; renderBoard();
+  history.replaceState(null, "", `#repo=${encodeURIComponent(repo)}`);
+  $("#trend-repo").value = repo; renderTrend();
+  const r = state.latest.repos.find((x) => x.repo === repo);
+  const el = $("#detail");
+  el.innerHTML = `<h2>${esc(repo)}</h2><p class="sub"><a href="${esc(r.url)}">${esc(r.url)}</a> · crates: ${esc((r.crates || []).join(", ") || "–")}` +
+    ` · commit <code>${esc((r.commit || "").slice(0, 10))}</code> · ran ${esc((r.ran_at || "").slice(0, 10))} ${r.runner === "local" ? "locally" : "in CI"}</p>` +
+    `<div>${Object.entries(r.status || {}).map(([k, st]) => { const [c, t] = STATUS[st] || ["var(--ink-2)", st];
+      return `<span class="status"><span class="dot" style="background:${c}"></span>${esc(k)} ${esc(t)} <span class="muted">${fmt(r.seconds?.[k])}s</span></span>`; }).join("")}</div>` +
+    `<p class="muted">Loading details…</p>`;
+  el.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  let run;
+  try { run = await (await fetch(`data/${r.run}`)).json(); } catch { el.querySelector("p.muted:last-child").textContent = "Full results not available."; return; }
+  let html = "";
+  for (const [check, key, title, line] of TOPS) {
+    const items = run.checks?.[check]?.top?.[key];
+    if (items?.length) html += `<h3>${esc(title)}</h3><ol>${items.slice(0, 10).map((x) => `<li>${line(x)}</li>`).join("")}</ol>`;
+  }
+  const errs = Object.entries(run.checks || {}).filter(([, c]) => c.error);
+  if (errs.length) html += `<h3>Errors</h3><ol>${errs.map(([k, c]) => `<li><b>${esc(k)}</b>: ${esc(c.error)}</li>`).join("")}</ol>`;
+  el.querySelector("p.muted:last-child").outerHTML = `<div class="grid2"><div>${html}</div></div>`;
+  // split long detail into two columns
+  const box = el.querySelector(".grid2 > div"), parts = [...box.children];
+  const half = Math.ceil(parts.filter((p) => p.tagName === "H3").length / 2);
+  let n = 0; const col2 = document.createElement("div");
+  for (const p of parts) { if (p.tagName === "H3") n++; if (n > half) col2.appendChild(p); }
+  box.parentNode.appendChild(col2);
+}
+
+// ---------- boot
+async function boot() {
+  try {
+    state.latest = await (await fetch("data/latest.json", { cache: "no-cache" })).json();
+    state.history = await (await fetch("data/history.json", { cache: "no-cache" })).json().catch(() => ({}));
+  } catch (e) {
+    $("#meta").textContent = "No results yet: run the bench workflow (or `bench.py all`) to generate data/latest.json.";
+    return;
+  }
+  const L = state.latest;
+  $("#meta").innerHTML = `${L.repos.length} repositories · last run ${esc(L.date)} · ` +
+    `<a href="https://github.com/${location.hostname.split(".")[0]}/${location.pathname.split("/")[1] || ""}">source</a>`;
+  const t = L.tools || {};
+  $("#footer").textContent = "Tools: " + Object.entries(t).filter(([, v]) => v).map(([k, v]) => `${k} ${String(v).replace(/^\S+ /, "")}`).join(" · ");
+  const opts = (sel) => metricDefs().filter((m) => m.key !== "kloc").map((m) =>
+    `<option value="${m.key}"${m.key === sel ? " selected" : ""}>${esc(m.label)}</option>`).join("");
+  state.metric = "clippy_per_kloc";
+  $("#metric").innerHTML = opts(state.metric);
+  $("#metric").onchange = (e) => { state.metric = e.target.value; renderBars(); };
+  $("#trend-metric").innerHTML = opts("clippy_per_kloc");
+  $("#trend-metric").onchange = renderTrend;
+  $("#trend-repo").innerHTML = L.repos.map((r) => `<option>${esc(r.repo)}</option>`).join("");
+  $("#trend-repo").onchange = renderTrend;
+  renderTabs(); renderBoard(); renderBars(); renderTrend();
+  const want = decodeURIComponent((location.hash.match(/repo=([^&]+)/) || [])[1] || "");
+  if (want && L.repos.some((r) => r.repo === want)) selectRepo(want);
+  let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { renderBars(); renderTrend(); }, 150); });
+}
+boot();
+</script>
+</body>
+</html>

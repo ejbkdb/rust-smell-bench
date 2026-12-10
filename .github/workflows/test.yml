@@ -1,0 +1,29 @@
+name: test
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["data/**", "README.md"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - name: build tools image (cached)
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: docker/Dockerfile
+          tags: rust-smell-bench-tools:ci
+          load: true
+          cache-from: type=gha,scope=tools
+          cache-to: type=gha,scope=tools,mode=max
+      - name: scanner lints
+        env: { BENCH_IMAGE: "rust-smell-bench-tools:ci", BENCH_BUILD: never }
+        run: scripts/docker.sh cargo clippy --manifest-path scanner/Cargo.toml -- -D warnings
+      - name: parser + fixture tests (one per smell)
+        env: { BENCH_IMAGE: "rust-smell-bench-tools:ci", BENCH_BUILD: never }
+        run: scripts/docker.sh python3 -m unittest discover -s tests -t . -v

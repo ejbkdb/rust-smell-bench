@@ -1,0 +1,5 @@
+*
+!.github/tools.txt
+!scanner/Cargo.toml
+!scanner/Cargo.lock
+!scanner/src

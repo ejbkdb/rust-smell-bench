@@ -1,0 +1,62 @@
+# rust-smell-bench configuration. Paths are relative to the repo root.
+
+[discover]
+# How many of the most-downloaded crates on crates.io to consider.
+# Crates that share a repository (serde + serde_derive, ...) are benchmarked once.
+top_crates = 60
+# "recent-downloads" (last 90 days) or "downloads" (all time)
+sort = "recent-downloads"
+# Stop after this many distinct repositories.
+max_repos = 40
+# Repositories to skip (owner/name). Huge generated code or non-standard layouts.
+exclude = [
+  "microsoft/windows-rs",   # millions of lines of generated bindings
+  "rust-lang/rust",
+]
+# Always include these, in addition to the top crates.
+extra = []
+
+[thresholds]
+# clippy (written to the generated clippy.toml)
+cognitive_complexity = 15
+too_many_lines = 80
+too_many_arguments = 7
+type_complexity = 250
+# rust-code-analysis per-function
+fn_cognitive = 15
+fn_cyclomatic = 10
+low_mi = 20             # Visual Studio scale (0-100); below 20 = hard to maintain
+# smell-scan
+match_arms = 20
+if_let_depth = 3
+god_fields = 15
+impl_lines = 500
+lifetimes = 3
+nesting = 4
+# history
+history_days = 365
+cochange_min_support = 5
+cochange_min_confidence = 0.5
+cochange_max_files_per_commit = 30
+
+[clippy]
+# Remove #[allow(clippy::..)] / [lints.clippy] allows from a scratch copy before linting, so the
+# benchmark measures the code rather than each project's lint policy. The number of removed
+# suppressions is reported as `source_allows`.
+strip_allows = true
+
+[limits]
+# Max library crates per repo to run per-crate tools (llvm-lines, cargo-modules, geiger) on.
+per_crate_tools_max = 3
+
+[timeouts]  # seconds
+clone = 600
+smells = 300
+complexity = 900
+history = 300
+unused_deps = 1800
+clippy = 2400
+modules = 1200
+depgraph = 300
+llvm_lines = 1800
+geiger = 1800

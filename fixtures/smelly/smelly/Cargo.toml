@@ -1,0 +1,10 @@
+[package]
+name = "smelly"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+smelly-util = { path = "../smelly-util" }
+# Unused on purpose: cargo-machete / cargo-udeps must flag it.
+itoa = "1"

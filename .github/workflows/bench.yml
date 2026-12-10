@@ -1,0 +1,156 @@
+name: bench
+on:
+  schedule:
+    - cron: "0 5 * * 1"   # Mondays 05:00 UTC
+  workflow_dispatch:
+    inputs:
+      top_crates:
+        description: How many of the most-downloaded crates.io crates to consider
+        default: "60"
+      max_repos:
+        description: Max distinct repositories
+        default: "40"
+      repos:
+        description: "Optional: comma list of owner/name to benchmark instead of discovery"
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  packages: write
+
+concurrency:
+  group: bench
+  cancel-in-progress: false
+
+jobs:
+  image:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    outputs:
+      ref: ${{ steps.ref.outputs.ref }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: ref
+        run: |
+          owner=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
+          tag=$(cat docker/Dockerfile .github/tools.txt scanner/Cargo.lock $(find scanner/src -type f | sort) | sha256sum | cut -c1-16)
+          echo "ref=ghcr.io/$owner/rust-smell-bench-tools:$tag" >> "$GITHUB_OUTPUT"
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: docker/Dockerfile
+          push: true
+          tags: ${{ steps.ref.outputs.ref }}
+          cache-from: type=gha,scope=tools
+          cache-to: type=gha,scope=tools,mode=max
+
+  discover:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.d.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: d
+        env:
+          TOP: ${{ inputs.top_crates }}
+          MAX: ${{ inputs.max_repos }}
+          REPOS: ${{ inputs.repos }}
+        run: |
+          args=(--json)
+          [ -n "$TOP" ] && args+=(--top "$TOP")
+          [ -n "$MAX" ] && args+=(--max-repos "$MAX")
+          [ -n "$REPOS" ] && args+=(--repos "$REPOS")
+          matrix=$(python3 bench/bench.py discover "${args[@]}")
+          echo "$matrix" | python3 -m json.tool
+          echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
+
+  bench:
+    needs: [image, discover]
+    name: ${{ matrix.repo }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: read
+      packages: read
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJson(needs.discover.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: free disk space, use /mnt for clones and builds
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          sudo mkdir -p /mnt/bench && sudo chown "$(id -u):$(id -g)" /mnt/bench
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: run checks (same image as local runs)
+        continue-on-error: true
+        env:
+          BENCH_IMAGE: ${{ needs.image.outputs.ref }}
+          BENCH_BUILD: never
+          BENCH_CACHE: /mnt/bench
+          REPO: ${{ matrix.repo }}
+          URL: ${{ matrix.url }}
+          CRATES: ${{ matrix.crates }}
+          RANK: ${{ matrix.rank }}
+        run: |
+          docker pull -q "$BENCH_IMAGE"
+          scripts/docker.sh python3 bench/bench.py run --repo "$REPO" --url "$URL" --crates "$CRATES" --rank "$RANK" --out out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: result-${{ strategy.job-index }}
+          path: out/*.json
+          retention-days: 7
+          if-no-files-found: ignore
+
+  publish:
+    needs: [discover, bench]
+    if: always() && needs.discover.result == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: result-*
+          merge-multiple: true
+          path: out
+      - name: aggregate
+        run: python3 bench/bench.py aggregate --results out --data data --readme README.md
+      - name: commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data README.md
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "bench: results $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push
+      - name: build site
+        run: |
+          mkdir -p _site
+          cp -r site/. _site/
+          cp -r data _site/data
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
